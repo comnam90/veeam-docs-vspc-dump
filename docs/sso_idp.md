@@ -3,8 +3,8 @@ title: "Managing Identity Providers"
 product: "vspc"
 doc_type: "provider_admin"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_admin/sso_idp.html"
-last_updated: "2/10/2026"
-product_version: "9.1.0.30636"
+last_updated: "5/13/2026"
+product_version: "9.2.0.33215"
 ---
 
 # Managing Identity Providers
@@ -14,7 +14,7 @@ Veeam Service Provider Console allows you to create and manage IdP configuration
 
 Required Privileges
 
-To perform the following tasks, a user must have  the following role assigned: Portal Administrator.
+To perform the following tasks, a user must have the following role assigned: Portal Administrator.
 
 Adding Identity Providers
 
@@ -103,12 +103,12 @@ Alternatively, you can right-click the necessary identity provider and choose Ed
 
 The Edit Identity Provider wizard will open.
 
-1. Modify identity provider settings as described in [Adding Identity Providers](#add_idp).
+1. At the Provider Info step of the wizard, modify the IdP name.
 2. Click Finish.
 
 Disabling Identity Providers
 
-Although you can add multiple identity providers, only one of them can be enabled at the same time. If you add a second identity provider, you cannot complete its configuration until another identity provider is enabled. To disable an identity provider:
+Although you can add multiple identity providers, only one of them can be enabled at the same time. If you add a second identity provider, you cannot complete its configuration until another identity provider is disabled. To disable an identity provider:
 
 1. Log in to Veeam Service Provider Console.
 
