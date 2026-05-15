@@ -3,8 +3,8 @@ title: "Managing Identity Providers"
 product: "vspc"
 doc_type: "provider_user"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_user/sso_idp.html"
-last_updated: "2/10/2026"
-product_version: "9.1.0.30636"
+last_updated: "5/13/2026"
+product_version: "9.2.0.33215"
 ---
 
 # Managing Identity Providers
@@ -113,7 +113,7 @@ The Edit Identity Provider wizard will open.
 
 Disabling Identity Providers
 
-Although you can add multiple identity providers, only one of them can be enabled at the same time. If you add a second identity provider, you cannot complete its configuration until another identity provider is enabled. To disable an identity provider:
+Although you can add multiple identity providers, only one of them can be enabled at the same time. If you add a second identity provider, you cannot complete its configuration until another identity provider is disabled. To disable an identity provider:
 
 1. Log in to Veeam Service Provider Console.
 
