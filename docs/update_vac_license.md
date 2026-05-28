@@ -3,8 +3,8 @@ title: "Updating Veeam Service Provider Console License"
 product: "vspc"
 doc_type: "provider_admin"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_admin/update_vac_license.html"
-last_updated: "5/13/2026"
-product_version: "9.2.0.33215"
+last_updated: "5/27/2026"
+product_version: "9.2.1.33875"
 ---
 
 # Updating Veeam Service Provider Console License

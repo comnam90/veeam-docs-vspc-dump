@@ -3,8 +3,8 @@ title: "Computers Protected by Veeam Backup & Replication"
 product: "vspc"
 doc_type: "provider_user"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_user/export_unmanaged_agent_job_details.html"
-last_updated: "5/13/2026"
-product_version: "9.2.0.33215"
+last_updated: "5/27/2026"
+product_version: "9.2.1.33875"
 ---
 
 # Computers Protected by Veeam Backup & Replication

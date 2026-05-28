@@ -3,8 +3,8 @@ title: "Modifying Backup Report Configuration"
 product: "vspc"
 doc_type: "provider_admin"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_admin/modify_backup_report_configuration.html"
-last_updated: "5/13/2026"
-product_version: "9.2.0.33215"
+last_updated: "5/27/2026"
+product_version: "9.2.1.33875"
 ---
 
 # Modifying Backup Report Configuration

@@ -3,8 +3,8 @@ title: "Step 7. Choose Backup Destination"
 product: "vspc"
 doc_type: "provider_user"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_user/choose_backup_destination.html"
-last_updated: "5/13/2026"
-product_version: "9.2.0.33215"
+last_updated: "5/27/2026"
+product_version: "9.2.1.33875"
 ---
 
 # Step 7. Choose Backup Destination

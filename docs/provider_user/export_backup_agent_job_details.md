@@ -3,8 +3,8 @@ title: "Viewing and Exporting Managed Veeam Backup Agent Job Details"
 product: "vspc"
 doc_type: "provider_user"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_user/export_backup_agent_job_details.html"
-last_updated: "5/13/2026"
-product_version: "9.2.0.33215"
+last_updated: "5/27/2026"
+product_version: "9.2.1.33875"
 ---
 
 # Viewing and Exporting Managed Veeam Backup Agent Job Details

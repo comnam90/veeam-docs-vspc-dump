@@ -3,8 +3,8 @@ title: "Enabling ConnectWise Manage Integration"
 product: "vspc"
 doc_type: "provider_admin"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_admin/cwm_enable_integration.html"
-last_updated: "5/13/2026"
-product_version: "9.2.0.33215"
+last_updated: "5/27/2026"
+product_version: "9.2.1.33875"
 ---
 
 # Enabling ConnectWise Manage Integration

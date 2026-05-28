@@ -3,8 +3,8 @@ title: "Managing Veeam Backup & Replication Servers"
 product: "vspc"
 doc_type: "provider_user"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_user/manage_backup_servers.html"
-last_updated: "5/13/2026"
-product_version: "9.2.0.33215"
+last_updated: "5/27/2026"
+product_version: "9.2.1.33875"
 ---
 
 # Managing Veeam Backup & Replication Servers

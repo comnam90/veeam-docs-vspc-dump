@@ -3,8 +3,8 @@ title: "Assigning Custom Tags to Veeam Backup Agents"
 product: "vspc"
 doc_type: "provider_user"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_user/assign_vba_tag.html"
-last_updated: "5/13/2026"
-product_version: "9.2.0.33215"
+last_updated: "5/27/2026"
+product_version: "9.2.1.33875"
 ---
 
 # Assigning Custom Tags to Veeam Backup Agents
