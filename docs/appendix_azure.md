@@ -3,8 +3,8 @@ title: "Configuring SSO for Microsoft Entra ID"
 product: "vspc"
 doc_type: "provider_admin"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_admin/appendix_azure.html"
-last_updated: "2/10/2026"
-product_version: "9.1.0.30636"
+last_updated: "6/16/2026"
+product_version: "9.2.1.33875"
 ---
 
 # Configuring SSO for Microsoft Entra ID
@@ -124,7 +124,7 @@ Make sure to specify your Veeam Service Provider Console company name in the use
 [![Configure Mapping Rule](images/azure_mapping_rule.webp)](images/azure_mapping_rule.webp "Configure Mapping Rule")
 
 1. Review the configured mapping rule and click Finish.
-2. In the configuration menu on the left, click Security and open the Single Sign-On tab.
+2. In the configuration menu on the left, click Roles & Users and open the Single Sign-On tab.
 3. From the Configuration drop-down list, select Test Login.
 
 Veeam Service Provider Console will complete the identity provider configuration and perform a trial authorization.
