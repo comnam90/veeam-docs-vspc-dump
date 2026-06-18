@@ -3,7 +3,7 @@ title: "Configuring Companies Integration"
 product: "vspc"
 doc_type: "provider_admin"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_admin/pulse_companies.html"
-last_updated: "6/12/2026"
+last_updated: "6/16/2026"
 product_version: "9.2.1.33875"
 ---
 
