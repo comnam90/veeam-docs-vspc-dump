@@ -3,8 +3,8 @@ title: "Deploying Linux Management Agents"
 product: "vspc"
 doc_type: "provider_admin"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_admin/deploy_management_agents_lin.html"
-last_updated: "11/21/2025"
-product_version: "9.1.0.30636"
+last_updated: "6/16/2026"
+product_version: "9.2.1.33875"
 ---
 
 # Deploying Linux Management Agents
@@ -65,6 +65,12 @@ where:
 For hosted management agents, specify FQDN or IP address of Veeam Service Provider Console portal.
 
 * <port> — the port  that is used to transfer data to Veeam Service Provider Console.
+
+By default, Linux management agents use the following ports:
+
+* For agents deployed in the client infrastructure: port 6180
+* For agents deployed in the hosted infrastructure: port 9999
+
 * [optional] <thumbprint> — thumbprint of the security certificate that is installed on the Veeam Service Provider Console server.
 
 |  |

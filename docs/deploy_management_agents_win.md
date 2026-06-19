@@ -3,7 +3,7 @@ title: "Deploying Windows Management Agents"
 product: "vspc"
 doc_type: "provider_admin"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_admin/deploy_management_agents_win.html"
-last_updated: "6/12/2026"
+last_updated: "6/16/2026"
 product_version: "9.2.1.33875"
 ---
 
@@ -38,11 +38,14 @@ If the icon is hidden, display hidden icons, find Veeam.MBP.Agent.Configurator i
 
 1. In the Management Agent Settings window, specify settings that the agent must use to connect to Veeam Service Provider Console.
 
-* For agents deployed in client infrastructure, including master agents that will be used for discovery:
+* For agents deployed in the client infrastructure, including master agents that will be used for discovery:
 
 1. In the Cloud gateway field, type FQDN or IP address of the cloud gateway.
 2. In the Port field, specify the port on the cloud gateway that is used to transfer data to Veeam Service Provider Console.
-3. [Optional] In the Tag field, specify the tag that must be assigned to the management agent.
+
+By default, management agents deployed in the client infrastructure use port 6180.
+
+1. [Optional] In the Tag field, specify the tag that must be assigned to the management agent.
 
 [![Configure Management Agent](images/configure_master_agent_01.webp)](images/configure_master_agent_01.webp "Configure Management Agent")
 
@@ -50,7 +53,10 @@ If the icon is hidden, display hidden icons, find Veeam.MBP.Agent.Configurator i
 
 1. In the Backup portal field, type FQDN or IP address of the Veeam Service Provider Console portal.
 2. In the Port field, specify the port that is used to transfer data to Veeam Service Provider Console.
-3. [Optional] In the Tag field, specify the tag that must be assigned to the management agent.
+
+By default, management agents deployed in the hosted infrastructure use port 9999.
+
+1. [Optional] In the Tag field, specify the tag that must be assigned to the management agent.
 
 [![Configure Management Agent](images/configure_master_agent_hosted.webp)](images/configure_master_agent_hosted.webp "Configure Management Agent")
 
