@@ -3,8 +3,8 @@ title: "Viewing and Exporting Appliance Details"
 product: "vspc"
 doc_type: "provider_admin"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_admin/clouds_view_export_appliances.html"
-last_updated: "8/19/2025"
-product_version: "9.1.0.30636"
+last_updated: "2026"
+product_version: "9.3.0.35057"
 ---
 
 # Viewing and Exporting Appliance Details
@@ -28,7 +28,6 @@ To narrow down the list of appliances, you can apply the following filters:
 * Status — limit the list of appliances by status (Healthy, Unavailable, Warning, Unknown).
 * Platform — limit the list of appliances by platform (Amazon Web Services, Microsoft Azure, Google Cloud).
 * Appliance deployment — limit the list of appliances by certificate status (Verified, Unverified).
-* Managed company — limit the list of appliances by configured client company (Assigned, Not assigned).
 
 1. To export appliance details, click Export to and choose a format of the exported data:
 
@@ -63,4 +62,5 @@ You can click the status link to view appliance certificate details.
 
 To view and export details on Veeam Backup for Public Clouds appliances managed by Veeam Backup & Replication servers, go to the Discovery > Cloud Backup Appliances tab. For details, see [Viewing and Exporting Cloud Backup Appliance Details](export_cloud_appliance_details.md).
 
+Page updated 2026-06-11
 

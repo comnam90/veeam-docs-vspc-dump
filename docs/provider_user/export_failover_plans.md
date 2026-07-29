@@ -3,8 +3,8 @@ title: "Viewing and Exporting Failover Plan Details"
 product: "vspc"
 doc_type: "provider_user"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_user/export_failover_plans.html"
-last_updated: "6/16/2026"
-product_version: "9.2.1.33875"
+last_updated: "2026"
+product_version: "9.3.0.35057"
 ---
 
 # Viewing and Exporting Failover Plan Details
@@ -60,4 +60,5 @@ To view the list of VMs in the plan, click the link in the VMs column.
 
 * Type — type of the failover plan (Local, Cloud).
 
+Page updated 2026-07-29
 

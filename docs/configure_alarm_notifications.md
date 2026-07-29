@@ -3,8 +3,8 @@ title: "Configuring Alarm Email Notifications"
 product: "vspc"
 doc_type: "provider_admin"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_admin/configure_alarm_notifications.html"
-last_updated: "6/16/2026"
-product_version: "9.2.1.33875"
+last_updated: "2026"
+product_version: "9.3.0.35057"
 ---
 
 # Configuring Alarm Email Notifications
@@ -85,4 +85,5 @@ The following image illustrates an email notification with alarm details.
 
 [![Daily Alarm Email Notification](images/cumulative_alarm_notification.webp)](images/cumulative_alarm_notification.webp "Daily Alarm Email Notification")
 
+Page updated 2026-07-29
 

@@ -3,16 +3,25 @@ title: "Creating Hyper-V Backup Jobs"
 product: "vspc"
 doc_type: "provider_admin"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_admin/create_hyperv_job.html"
-last_updated: "2/3/2026"
-product_version: "9.2.0.33215"
+last_updated: "2026"
+product_version: "9.3.0.35057"
 ---
 
 # Creating Hyper-V Backup Jobs
 
 
-You can create backup jobs that will suit VM protection requirements for managed Microsoft Hyper-V VMs.
+A Microsoft Hyper-V backup job defines a list of VMs to back up, a repository in which to store backups, guest OS processing settings and a schedule according to which new backups must be created.
+
+Before You Begin
 
 Before you configure a backup job, check prerequisites specified in the [Considerations and Limitations](https://helpcenter.veeam.com/docs/vbr/userguide/backup_job_limitations_hv.html) section of the Veeam Backup & Replication User Guide.
+
+Additionally, make sure you have enabled the following options:
+
+* Veeam Backup & Replication REST API access
+* Redirecting to the Veeam Backup & Replication web UI wizards from Veeam Service Provider Console
+
+For details, see [Configuring Remote Access](configure_access.md).
 
 |  |
 | --- |
@@ -41,6 +50,7 @@ Veeam Service Provider Console will open the Create Job window.
 
 1. Select the server on which you want to create the job and click Create.
 
-Veeam Service Provider Console will open the New Backup Job wizard from the Veeam Backup & Replication Web UI. Follow the procedure as described in the Veeam Backup & Replication User Guide, starting from [Step 2. Specify Job Name and Description](https://helpcenter.veeam.com/docs/vbr/userguide/backup_job_name_hv_web.html).
+Veeam Service Provider Console will open the New Backup Job wizard from the Veeam Backup & Replication web UI. Follow the procedure as described in the Veeam Backup & Replication User Guide, starting from [Step 2. Specify Job Name and Description](https://helpcenter.veeam.com/docs/vbr/userguide/backup_job_name_hv_web.html).
 
+Page updated 2026-07-23
 

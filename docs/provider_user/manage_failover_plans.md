@@ -3,8 +3,8 @@ title: "Managing Failover Plans"
 product: "vspc"
 doc_type: "provider_user"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_user/manage_failover_plans.html"
-last_updated: "6/16/2026"
-product_version: "9.2.1.33875"
+last_updated: "2026"
+product_version: "9.3.0.35057"
 ---
 
 # Managing Failover Plans
@@ -33,4 +33,5 @@ In This Section
 * [Undoing Failover Plans](undo_failover_plans.md)
 * [Viewing and Exporting Failover Plan Details](export_failover_plans.md)
 
+Page updated 2026-07-29
 

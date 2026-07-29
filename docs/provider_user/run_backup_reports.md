@@ -3,8 +3,8 @@ title: "Running Backup Reports"
 product: "vspc"
 doc_type: "provider_user"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_user/run_backup_reports.html"
-last_updated: "6/16/2026"
-product_version: "9.2.1.33875"
+last_updated: "2026"
+product_version: "9.3.0.35057"
 ---
 
 # Running Backup Reports
@@ -33,4 +33,5 @@ Alternatively, you can right-click the necessary report configuration and choose
 
 Veeam Service Provider Console will save a manually created backup report in the report list but will not send a report notification to recipients specified in the report configuration. To learn how to view details of generated reports, see [Viewing Backup Reports](view_backup_report.md).
 
+Page updated 2026-07-29
 

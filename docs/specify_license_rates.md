@@ -3,8 +3,8 @@ title: "Step 9. Specify Rates for Rental Licenses"
 product: "vspc"
 doc_type: "provider_admin"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_admin/specify_license_rates.html"
-last_updated: "11/17/2025"
-product_version: "9.1.0.30636"
+last_updated: "2026"
+product_version: "9.3.0.35057"
 ---
 
 # Step 9. Specify Rates for Rental Licenses
@@ -34,6 +34,10 @@ To specify charge rates for consumed license instances:
 
 [![Specify Rates for Rental Licenses](images/subscription_plan_license_vbo.webp)](images/subscription_plan_license_vbo.webp "Specify Rates for Rental Licenses")
 
+* In the Veeam ONE section, specify a charge rate for a license instance consumed by monitored Veeam ONE workloads.
+
+[![Specify Rates for Rental Licenses](images/subscription_plan_license_one.webp)](images/subscription_plan_license_one.webp "Specify Rates for Rental Licenses")
+
 * In the Veeam Data Platform section, specify license charge rates for provided backup services:
 
 1. In the tab menu, select the necessary Veeam Data Platform package.
@@ -52,7 +56,6 @@ For details on features supported in different packages, see [Veeam Data Platfor
 * In the Cloud VM field, provide a charge rate for a license instance consumed by cloud VMs protected by Veeam Backup for Public Clouds appliances with an installed Veeam Data Platform license.
 * In the Cloud file share field, provide a charge rate for a license instance consumed by cloud file shares protected by Veeam Backup for Public Clouds appliances with an installed Veeam Data Platform license.
 * In the Cloud database field, provide a charge rate for a license instance consumed by cloud databases protected by Veeam Backup for Public Clouds appliances with an installed Veeam Data Platform license.
-* In the Universal CDP field, provide a charge rate for a license instance consumed by workloads protected by Universal CDP policies.
 
 1. Repeat steps a–b for each package that you want to charge for.
 
@@ -62,10 +65,6 @@ For details on features supported in different packages, see [Veeam Data Platfor
 | Charging for hosted Veeam Backup & Replication servers that provide backup resources to client companies is available only for hosted Veeam Backup & Replication servers version 13 or later with installed Veeam Data Platform licenses. |
 
 [![Specify Rates for Rental Licenses](images/subscription_plan_license_vdp.webp)](images/subscription_plan_license_vdp.webp "Specify Rates for Rental Licenses")
-
-* In the Veeam ONE section, specify a charge rate for a license instance consumed by monitored Veeam ONE workloads.
-
-[![Specify Rates for Rental Licenses](images/subscription_plan_license_one.webp)](images/subscription_plan_license_one.webp "Specify Rates for Rental Licenses")
 
 * In the Veeam Backup & Replication section, specify license charge rates for provided backup services:
 
@@ -85,7 +84,6 @@ For details on features supported in different Veeam Backup & Replication editio
 * In the Cloud VM field, provide a charge rate for a license instance consumed by cloud VMs protected by Veeam Backup for Public Clouds appliances.
 * In the Cloud file share field, provide a charge rate for a license instance consumed by cloud file shares protected by Veeam Backup for Public Clouds appliances.
 * In the Cloud database field, provide a charge rate for a license instance consumed by cloud databases protected by Veeam Backup for Public Clouds appliances.
-* In the Universal CDP field, provide a charge rate for a license instance consumed by workloads protected by Universal CDP policies.
 
 1. Repeat steps a–b for each Veeam Backup & Replication edition that you want to charge for.
 
@@ -96,4 +94,5 @@ For details on features supported in different Veeam Backup & Replication editio
 
 [![Specify Rates for Rental Licenses](images/subscription_plan_license_vbr.webp)](images/subscription_plan_license_vbr.webp "Specify Rates for Rental Licenses")
 
+Page updated 2026-07-21
 

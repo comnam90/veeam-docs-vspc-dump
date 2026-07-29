@@ -3,8 +3,8 @@ title: "Resetting Password"
 product: "vspc"
 doc_type: "provider_user"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_user/reset_password.html"
-last_updated: "8/25/2025"
-product_version: "9.1.0.30636"
+last_updated: "2026"
+product_version: "9.3.0.35057"
 ---
 
 # Resetting Password
@@ -19,15 +19,15 @@ If you forget your password, you can reset it.
 
 To reset the password:
 
-1. Navigate to the Veeam Service Provider Console Login page.
+1. Navigate to the Veeam Service Provider Console sign in page.
 
 For details, see [Accessing Veeam Service Provider Console](access_vac.md).
 
-1. Click the Forgot password link.
+1. Click the Forgot Password link.
 
-Veeam Service Provider Console will open the Reset Password window.
+Veeam Service Provider Console will open the Reset password window.
 
-1. In the Reset Password window, type your user name and an email address specified in your user profile, and click Reset.
+1. In the Reset password window, type your user name and an email address specified in your user profile, and click Reset.
 
 The user name must be provided in the Company Name\User format. Alternatively, you can specify a short name for login to Veeam Service Provider Console. For details on configuring the login alias, see [Filling Company Profile](fill_tenant_profile.md).
 
@@ -48,4 +48,5 @@ Other Ways to Reset Password
 
 If you cannot obtain an email for some reason (for example, you did not specify your email address in your user profile settings), contact the Administrator of the Client Portal. The Company Administrator can reset the password for you.
 
+Page updated 2026-06-19
 

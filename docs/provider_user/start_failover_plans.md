@@ -3,8 +3,8 @@ title: "Starting Failover Plans"
 product: "vspc"
 doc_type: "provider_user"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_user/start_failover_plans.html"
-last_updated: "6/16/2026"
-product_version: "9.2.1.33875"
+last_updated: "2026"
+product_version: "9.3.0.35057"
 ---
 
 # Starting Failover Plans
@@ -42,4 +42,5 @@ Veeam Service Provider Console will search for the closest restore point prior t
 
 1. Click Start.
 
+Page updated 2026-07-29
 

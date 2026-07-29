@@ -3,8 +3,8 @@ title: "Step 3. Specify User Credentials"
 product: "vspc"
 doc_type: "provider_admin"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_admin/specify_reseller_credentials.html"
-last_updated: "2/24/2026"
-product_version: "9.2.0.33215"
+last_updated: "2026"
+product_version: "9.3.0.35057"
 ---
 
 # Step 3. Specify User Credentials
@@ -12,7 +12,8 @@ product_version: "9.2.0.33215"
 
 At the User Info step of the wizard, specify the following settings:
 
-1. In the Username, Password and Confirm password fields, specify user credentials of a Service Provider Global Administrator.
+1. In the Login alias field, specify a short name for login to the backup portal.
+2. In the Username, Password and Confirm password fields, specify user credentials of a Service Provider Global Administrator.
 
 The reseller will use these credentials to access the Veeam Service Provider Console Reseller Portal. For details on the Service Provider Global Administrator, see section [User Roles and Permissions](https://helpcenter.veeam.com/docs/vac/reseller/portal_user_roles_permissions.html#service-provider-global-administrator) of the Guide for Resellers.
 
@@ -21,4 +22,5 @@ The reseller will use these credentials to access the Veeam Service Provider Con
 
 [![Create Reseller Account](images/create_reseller_account.webp)](images/create_reseller_account.webp "Create Reseller Account")
 
+Page updated 2026-06-18
 

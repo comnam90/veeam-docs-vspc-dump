@@ -3,8 +3,8 @@ title: "Viewing and Exporting Job Details"
 product: "vspc"
 doc_type: "provider_user"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_user/export_vbo_objects.html"
-last_updated: "6/16/2026"
-product_version: "9.2.1.33875"
+last_updated: "2026"
+product_version: "9.3.0.35057"
 ---
 
 # Viewing and Exporting Job Details
@@ -54,4 +54,5 @@ Each job in the list is described with a set of properties. By default, some pro
 * Last Run — amount of time since the latest job session started.
 * Next Run — date and time of the next scheduled job run.
 
+Page updated 2026-07-29
 

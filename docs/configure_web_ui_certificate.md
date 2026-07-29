@@ -3,8 +3,8 @@ title: "Configuring Web UI Certificate"
 product: "vspc"
 doc_type: "provider_admin"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_admin/configure_web_ui_certificate.html"
-last_updated: "5/4/2026"
-product_version: "9.2.0.33215"
+last_updated: "2026"
+product_version: "9.3.0.35057"
 ---
 
 # Configuring Web UI Certificate
@@ -20,14 +20,25 @@ Importing Certificate from Certificate Store
 To establish a secure connection with client applications, a Veeam Service Provider Console Web UI certificate must be a multi-domain TLS certificate signed by a CA and located in the Microsoft Windows certificate store. The certificate must meet the following requirements:
 
 * The certificate subject is equal to the fully qualified domain name (FQDN) of the Veeam Service Provider Console server. For example: CN = vac.domain.local.
-* The Subject Alternative Name field must contain the FQDN of the Veeam Service Provider Console server (for example: DNS:vac.domain.local) and all FQDNs used to access Veeam Service Provider Console web portal, Reseller Portal and Client Portal. For details on Client Portal, see [Guide for End Users](https://helpcenter.veeam.com/docs/vac/provider_user/about.html?ver=9.2). For details on Reseller Portal, see [Guide for Resellers](https://helpcenter.veeam.com/docs/vac/reseller/about.html?ver=9.2).
+* The Subject Alternative Name field must contain the FQDN of the Veeam Service Provider Console server (for example: DNS:vac.domain.local) and all FQDNs used to access Veeam Service Provider Console web portal, Reseller Portal and Client Portal. For details on Client Portal, see [Guide for End Users](https://helpcenter.veeam.com/docs/vac/provider_user/about.html?ver=9.3). For details on Reseller Portal, see [Guide for Resellers](https://helpcenter.veeam.com/docs/vac/reseller/about.html?ver=9.3).
 
 * The minimum key size is 2048 bits. 4096 bits is recommended.
 
-* The following key usage extensions are enabled in the certificate: Digital Signature, Non-Repudiation, Key Encipherment, Data Encipherment.
+If the certificate uses an ECDSA key, the key must use the P-256, P-384, or P-521 curve.
+
+* The following key usage extensions are enabled in the certificate:
+
+* For a certificate with an RSA key: Digital Signature, Non-Repudiation, Key Encipherment, Data Encipherment.
+* For a certificate with an ECDSA key: Digital Signature, Key Agreement (if the certificate is used for ECDH key exchange).
+
 * The enhanced key usage must be Server Authentication (1.3.6.1.5.5.7.3.1).
 
 Alternatively, you can configure multiple port bindings with multiple certificates in your IIS Manager. For details, see [Microsoft Docs](https://docs.microsoft.com/en-us/iis/get-started/whats-new-in-iis-8/iis-80-centralized-ssl-certificate-support-ssl-scalability-and-manageability).
+
+|  |
+| --- |
+| Note: |
+| Veeam Service Provider Console does not check the certificate curve or key usage extensions during import. Make sure the certificate meets the requirements before import. |
 
 To import a certificate from the Microsoft Windows certificate store, do the following on the machine where Veeam Service Provider Console Web UI component is installed:
 
@@ -59,4 +70,5 @@ Related Topics
 
 [Certificate Validation Errors](appendix_errors.md)
 
+Page updated 2026-07-23
 

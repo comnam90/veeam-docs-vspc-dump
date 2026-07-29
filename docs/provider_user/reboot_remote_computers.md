@@ -3,8 +3,8 @@ title: "Rebooting Remote Computers"
 product: "vspc"
 doc_type: "provider_user"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_user/reboot_remote_computers.html"
-last_updated: "6/16/2026"
-product_version: "9.2.1.33875"
+last_updated: "2026"
+product_version: "9.3.0.35057"
 ---
 
 # Rebooting Remote Computers
@@ -59,4 +59,5 @@ Alternatively, you can right-click the necessary backup server, choose Server Ac
 
 1. In the displayed window, click Yes to confirm reboot of the backup server.
 
+Page updated 2026-07-29
 

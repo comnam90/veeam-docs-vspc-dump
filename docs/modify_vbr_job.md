@@ -3,8 +3,8 @@ title: "Modifying Backup Job Settings"
 product: "vspc"
 doc_type: "provider_admin"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_admin/modify_vbr_job.html"
-last_updated: "1/27/2026"
-product_version: "9.2.0.33215"
+last_updated: "2026"
+product_version: "9.3.0.35057"
 ---
 
 # Modifying Backup Job Settings
@@ -33,4 +33,5 @@ For details on backup job settings, see [Creating Backup Jobs](create_backup_job
 
 1. Save changes.
 
+Page updated 2026-07-23
 

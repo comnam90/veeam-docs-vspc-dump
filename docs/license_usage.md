@@ -3,8 +3,8 @@ title: "Overview"
 product: "vspc"
 doc_type: "provider_admin"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_admin/license_usage.html"
-last_updated: "11/14/2025"
-product_version: "9.1.0.30636"
+last_updated: "2026"
+product_version: "9.3.0.35057"
 ---
 
 # Overview
@@ -28,7 +28,6 @@ For each Veeam backup agent type, the view details the number of licensed agents
 * Veeam Backup & Replication — show the number of workloads protected by Veeam Backup & Replication. The view shows the number of workstation agents (computers that run Veeam backup agents in the Workstation mode), server agents (computers that run Veeam backup agents in the Server mode), VMs, file shares, cloud VMs and enterprise applications. Note that the view does not show workloads protected by hosted Veeam Backup & Replication servers.
 * Veeam ONE — show the number of workloads monitored by Veeam ONE servers. The view shows the number of workstation agents (computers that run Veeam backup agents in the Workstation mode), server agents (computers that run Veeam backup agents in the Server mode), VMs, file shares and cloud VMs.
 * Veeam Backup for Microsoft 365 — show the number of protected Veeam Backup for Microsoft 365 users.
-
 * License Status widget shows the number of Veeam Cloud Connect, Veeam Backup & Replication, Veeam ONE and Veeam Backup for Microsoft 365 servers managed in Veeam Service Provider Console.
 
 Click a chart bar to drill down to the list of servers with a specific license status.
@@ -100,4 +99,5 @@ To show the necessary product and object type, use the list at the top of the wi
 * Cloud File Shares — show the number of Amazon Web Services, Microsoft Azure and Google Cloud file shares protected by Veeam Backup for Public Clouds appliances managed by Veeam Backup & Replication.
 * Enterprise Application — show the number of enterprise applications (SAP HANA, Oracle RMAN, SAP on Oracle) protected by Veeam Backup & Replication.
 
+Page updated 2026-06-12
 
