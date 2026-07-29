@@ -3,8 +3,8 @@ title: "File Shares"
 product: "vspc"
 doc_type: "provider_user"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_user/export_file_share_jobs.html"
-last_updated: "6/16/2026"
-product_version: "9.2.1.33875"
+last_updated: "2026"
+product_version: "9.3.0.35057"
 ---
 
 # File Shares
@@ -83,4 +83,5 @@ Click this property to see the names of backup up items and applied file masks.
 * Transferred Files — percentage of changed files, that were successfully transferred to target during the latest job session.
 * Duration — time taken to complete the latest job session.
 
+Page updated 2026-07-29
 
