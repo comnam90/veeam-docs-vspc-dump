@@ -3,8 +3,8 @@ title: "Step 10. Specify Backup Server Settings"
 product: "vspc"
 doc_type: "provider_user"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_user/specify_backup_server_settings_lin.html"
-last_updated: "6/16/2026"
-product_version: "9.2.1.33875"
+last_updated: "2026"
+product_version: "9.3.0.35057"
 ---
 
 # Step 10. Specify Backup Server Settings
@@ -29,4 +29,5 @@ By default, Veeam Agent for Linux uses port 10006.
 
 [![Specify Backup Server Settings](images/job_template_backup_server_lin.webp)](images/job_template_backup_server_lin.webp "Specify Backup Server Settings")
 
+Page updated 2026-07-29
 
