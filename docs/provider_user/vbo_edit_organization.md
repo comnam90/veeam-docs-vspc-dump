@@ -3,8 +3,8 @@ title: "Modifying Microsoft 365 Organizations"
 product: "vspc"
 doc_type: "provider_user"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_user/vbo_edit_organization.html"
-last_updated: "6/16/2026"
-product_version: "9.2.1.33875"
+last_updated: "2026"
+product_version: "9.3.0.35057"
 ---
 
 # Modifying Microsoft 365 Organizations
@@ -31,4 +31,5 @@ Veeam Service Provider Console will launch the Edit Organization wizard.
 1. Modify organization settings as described in [Registering Microsoft 365 Organizations](vbo_register_organization.md).
 2. Save changes.
 
+Page updated 2026-07-29
 
