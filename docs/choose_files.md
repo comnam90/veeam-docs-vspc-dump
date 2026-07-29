@@ -3,8 +3,8 @@ title: "Step 7. Choose Folders to Back Up"
 product: "vspc"
 doc_type: "provider_admin"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_admin/choose_files.html"
-last_updated: "4/15/2026"
-product_version: "9.2.0.33215"
+last_updated: "2026"
+product_version: "9.3.0.35057"
 ---
 
 # Step 7. Choose Folders to Back Up
@@ -62,4 +62,5 @@ Note that if you include an entire volume in the backup, Veeam backup agent will
 | Note: |
 | Veeam backup agent automatically adds to the list of exclusions the following Microsoft Windows objects for all computer users: temporary files folder, Recycle Bin, Microsoft Windows pagefile, hibernate file and VSS snapshot files from the System Volume Information folder. |
 
+Page updated 2026-07-16
 
