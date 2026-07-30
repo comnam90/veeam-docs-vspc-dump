@@ -3,8 +3,8 @@ title: "Disabling and Enabling Veeam Backup Agent Jobs"
 product: "vspc"
 doc_type: "provider_user"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_user/disable_enable_agent_jobs.html"
-last_updated: "6/16/2026"
-product_version: "9.2.1.33875"
+last_updated: "2026"
+product_version: "9.3.0.35057"
 ---
 
 # Disabling and Enabling Veeam Backup Agent Jobs
@@ -50,4 +50,5 @@ Alternatively, you can right-click the necessary Veeam backup agent and choose S
 
 Veeam Service Provider Console will enable all scheduled backup jobs on selected Veeam backup agents.
 
+Page updated 2026-07-30
 
