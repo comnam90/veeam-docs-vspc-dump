@@ -3,8 +3,8 @@ title: "Restarting Veeam Backup Agents"
 product: "vspc"
 doc_type: "provider_user"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_user/restart_backup_agents.html"
-last_updated: "6/16/2026"
-product_version: "9.2.1.33875"
+last_updated: "2026"
+product_version: "9.3.0.35057"
 ---
 
 # Restarting Veeam Backup Agents
@@ -31,4 +31,5 @@ For details, see [Accessing Veeam Service Provider Console](access_vac.md).
 
 Alternatively, you can right-click the necessary Veeam backup agent and choose Backup Agent > Restart.
 
+Page updated 2026-07-30
 
