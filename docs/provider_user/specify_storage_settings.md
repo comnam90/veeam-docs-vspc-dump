@@ -3,8 +3,8 @@ title: "Step 8. Specify Local Storage Settings"
 product: "vspc"
 doc_type: "provider_user"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_user/specify_storage_settings.html"
-last_updated: "6/16/2026"
-product_version: "9.2.1.33875"
+last_updated: "2026"
+product_version: "9.3.0.35057"
 ---
 
 # Step 8. Specify Local Storage Settings
@@ -50,4 +50,5 @@ For details, see [Specify Advanced Job Settings](specify_advanced_job_settings.m
 
 [![Choose Backup Destination](images/job_template_local_storage.webp)](images/job_template_local_storage.webp "Choose Backup Destination")
 
+Page updated 2026-07-30
 
