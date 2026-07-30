@@ -3,8 +3,8 @@ title: "Deleting Backup Reports"
 product: "vspc"
 doc_type: "provider_admin"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_admin/delete_backup_reports.html"
-last_updated: "6/16/2026"
-product_version: "9.2.1.33875"
+last_updated: "2026"
+product_version: "9.3.0.35057"
 ---
 
 # Deleting Backup Reports
@@ -32,4 +32,5 @@ Alternatively, you can right-click the necessary report and choose Remove.
 
 1. In the displayed window, click Yes to confirm removal.
 
+Page updated 2026-07-30
 
