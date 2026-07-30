@@ -3,8 +3,8 @@ title: "Removing Veeam Backup Agent Jobs"
 product: "vspc"
 doc_type: "provider_user"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_user/remove_agent_job.html"
-last_updated: "6/16/2026"
-product_version: "9.2.1.33875"
+last_updated: "2026"
+product_version: "9.3.0.35057"
 ---
 
 # Removing Veeam Backup Agent Jobs
@@ -26,7 +26,7 @@ For details, see [Accessing Veeam Service Provider Console](access_vac.md).
 
 1. In the menu on the left, click Backup Jobs.
 2. Open the Computers tab and navigate to Managed by Console.
-3. Choose the necessary computer in the list and click a link in the Backup Policy, Successful Jobs or Running Jobs column.
+3. Select the necessary computer in the list and click a link in the Backup Policy, Successful Jobs or Running Jobs column.
 4. In the Agent Backup Job window, select one or more jobs that you want to remove and click Delete Job.
 
 Alternatively, you can right-click the necessary backup job and choose Delete Job.
@@ -51,7 +51,7 @@ For details, see [Accessing Veeam Service Provider Console](access_vac.md).
 
 1. In the menu on the left, click Managed Computers.
 2. Open the Discovered Computers tab or Backup Agents tab.
-3. Choose the necessary computer in the list and click a link in the Backup Policy column.
+3. Select the necessary computer in the list and click a link in the Backup Policy column.
 4. In the Assigned Backup Policies window, select one of more jobs that you want to remove and click Delete Job.
 
 Alternatively, you can right-click the necessary backup job and choose Delete Job.
@@ -66,4 +66,5 @@ Note that you cannot delete backup files for jobs with enabled immutability.
 
 * To delete only the backup job and keep the backup files in the cloud, in the Delete Backup Job window, click Delete Job.
 
+Page updated 2026-07-30
 
