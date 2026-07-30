@@ -3,8 +3,8 @@ title: "Setting Master Agent for Discovery"
 product: "vspc"
 doc_type: "provider_user"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_user/set_master_agent.html"
-last_updated: "6/16/2026"
-product_version: "9.2.1.33875"
+last_updated: "2026"
+product_version: "9.3.0.35057"
 ---
 
 # Setting Master Agent for Discovery
@@ -79,4 +79,5 @@ Alternatively, you can right-click the necessary management agent, choose Manage
 
 1. In the list of discovered computers, make sure that the Agent Role value for the selected computer changed to Master.
 
+Page updated 2026-07-30
 
