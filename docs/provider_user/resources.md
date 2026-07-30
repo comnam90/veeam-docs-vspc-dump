@@ -3,8 +3,8 @@ title: "Resources"
 product: "vspc"
 doc_type: "provider_user"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_user/resources.html"
-last_updated: "6/16/2026"
-product_version: "9.2.1.33875"
+last_updated: "2026"
+product_version: "9.3.0.35057"
 ---
 
 # Resources
@@ -72,4 +72,5 @@ By default, the widget shows information for all hardware plans by which the com
 
 The widgets of this view allow you to reveal potential problems with overprovisioning of cloud resources: if the amount of allocated resources is greater than 100%, the chart will display an error.
 
+Page updated 2026-07-30
 
