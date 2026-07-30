@@ -3,8 +3,8 @@ title: "Integration with ConnectWise Manage"
 product: "vspc"
 doc_type: "provider_admin"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_admin/integration_cwm.html"
-last_updated: "6/16/2026"
-product_version: "9.2.1.33875"
+last_updated: "2026"
+product_version: "9.3.0.35057"
 ---
 
 # Integration with ConnectWise Manage
@@ -44,4 +44,5 @@ In This Section
 * [Configuring Automated Ticketing](cwm_ticketing.md)
 * [Refreshing Data](cwm_refresh_data.md)
 
+Page updated 2026-07-30
 
