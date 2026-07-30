@@ -3,8 +3,8 @@ title: "Enabling Read-Only Access Mode"
 product: "vspc"
 doc_type: "provider_user"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_user/enable_read_only_mode.html"
-last_updated: "6/16/2026"
-product_version: "9.2.1.33875"
+last_updated: "2026"
+product_version: "9.3.0.35057"
 ---
 
 # Enabling Read-Only Access Mode
@@ -75,4 +75,5 @@ To display all Veeam backup agents running in the read-only access mode, click F
 
 Alternatively, you can right-click the necessary Veeam backup agent, choose Backup Agent UI and select Switch to Full Admin Access.
 
+Page updated 2026-07-30
 
