@@ -3,8 +3,8 @@ title: "Step 15. Choose Local Backup Cache Location"
 product: "vspc"
 doc_type: "provider_user"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_user/choose_cache_location.html"
-last_updated: "6/16/2026"
-product_version: "9.2.1.33875"
+last_updated: "2026"
+product_version: "9.3.0.35057"
 ---
 
 # Step 15. Choose Local Backup Cache Location
@@ -32,4 +32,5 @@ For details on backup cache, see section [Backup Cache](https://helpcenter.veeam
 
 [![Specify Backup Cache Settings](images/job_template_backup_cache.webp)](images/job_template_backup_cache.webp "Specify Backup Cache Settings")
 
+Page updated 2026-07-30
 
