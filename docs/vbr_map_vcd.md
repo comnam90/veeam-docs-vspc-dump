@@ -3,8 +3,8 @@ title: "Mapping VMware Cloud Director Organizations"
 product: "vspc"
 doc_type: "provider_admin"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_admin/vbr_map_vcd.html"
-last_updated: "9/1/2025"
-product_version: "9.1.0.30636"
+last_updated: "2026"
+product_version: "9.3.0.35057"
 ---
 
 # Mapping VMware Cloud Director Organizations
@@ -23,7 +23,7 @@ Select this method if names of companies you manage in Veeam Service Provider Co
 |  |
 | --- |
 | Note: |
-| Note that if a VMware Cloud Director organization is mapped to a Veeam Service Provider Console company and a job created outside of Veeam Service Provider Console processes only workloads that belong to this VMware Cloud Director organization, this job will be assigned to the mapped company automatically. |
+| If a VMware Cloud Director organization is mapped to a Veeam Service Provider Console company and a job created outside of Veeam Service Provider Console processes only workloads that belong to this VMware Cloud Director organization, this job will be assigned to the mapped company automatically. |
 
 Mapping Companies Automatically
 
@@ -36,9 +36,11 @@ For details, see [Accessing Veeam Service Provider Console](access_vac.md).
 1. At the top right corner of the Veeam Service Provider Console window, click Configuration.
 2. In the configuration menu on the left, click Catalog.
 3. Click the Veeam Backup & Replication plugin tile.
-4. In the menu on the left, click Mappings.
+4. In the menu on the left, click Scope and navigate to VCloud Director Organizations.
 
-Veeam Service Provider Console will display a list of all managed VMware Cloud Director organizations.
+Veeam Service Provider Console will display a list of managed VMware Cloud Director organizations on hosted Veeam Backup & Replication servers assigned to client companies.
+
+Note that the list will not include organizations on hosted backup servers dedicated to one company.
 
 1. At the top of the list, click Automap.
 
@@ -59,9 +61,11 @@ For details, see [Accessing Veeam Service Provider Console](access_vac.md).
 1. At the top right corner of the Veeam Service Provider Console window, click Configuration.
 2. In the configuration menu on the left, click Catalog.
 3. Click the Veeam Backup & Replication plugin tile.
-4. In the menu on the left, click Mappings.
+4. In the menu on the left, click Scope and navigate to VCloud Director Organizations.
 
-Veeam Service Provider Console will display the list of all managed VMware Cloud Director organizations.
+Veeam Service Provider Console will display the list of managed VMware Cloud Director organizations on hosted Veeam Backup & Replication servers assigned to client companies.
+
+Note that the list will not include organizations on hosted backup servers dedicated to one company.
 
 1. From the list of companies, select an unmapped VMware Cloud Director organization.
 
@@ -79,4 +83,5 @@ To narrow down the list of companies, you can apply the following filters:
 
 1. Repeat steps 6–9 for all companies you want to map.
 
+Page updated 2026-06-26
 

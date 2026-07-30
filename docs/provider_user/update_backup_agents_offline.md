@@ -3,8 +3,8 @@ title: "Upgrading Veeam Backup Agents in Offline Mode"
 product: "vspc"
 doc_type: "provider_user"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_user/update_backup_agents_offline.html"
-last_updated: "6/16/2026"
-product_version: "9.2.1.33875"
+last_updated: "2026"
+product_version: "9.3.0.35057"
 ---
 
 # Upgrading Veeam Backup Agents in Offline Mode
@@ -154,4 +154,5 @@ After the upgrade procedure completes, the value in this column will be set to U
 
 In some cases, after upgrade you may need to perform additional operations. For example, if the setup detects a pending computer reboot, the Backup Agent Version column will display a warning notifying that reboot is required. To complete the upgrade procedure, you can initiate computer reboot in Veeam Service Provider Console. For details, see [Rebooting Remote Computers](reboot_remote_computers.md).
 
+Page updated 2026-07-30
 

@@ -3,8 +3,8 @@ title: "Step 7. Choose Backup Destination"
 product: "vspc"
 doc_type: "provider_user"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_user/choose_backup_destination_lin.html"
-last_updated: "6/16/2026"
-product_version: "9.2.1.33875"
+last_updated: "2026"
+product_version: "9.3.0.35057"
 ---
 
 # Step 7. Choose Backup Destination
@@ -25,4 +25,5 @@ At the Destination step of the wizard, select a target location for the created 
 
 [![Choose Backup Destination](images/job_template_destination_lin.webp)](images/job_template_destination_lin.webp "Choose Backup Destination")
 
+Page updated 2026-07-30
 

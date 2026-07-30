@@ -3,8 +3,8 @@ title: "Managing Veeam Backup & Replication"
 product: "vspc"
 doc_type: "provider_user"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_user/manage_vbr.html"
-last_updated: "6/16/2026"
-product_version: "9.2.1.33875"
+last_updated: "2026"
+product_version: "9.3.0.35057"
 ---
 
 # Managing Veeam Backup & Replication
@@ -26,4 +26,5 @@ To administer data protection operations in managed virtual infrastructures, you
 
 To prevent data loss in case of an accident or a major failure, you can manage failover plans configured on managed Veeam Backup & Replication servers.
 
+Page updated 2026-07-30
 

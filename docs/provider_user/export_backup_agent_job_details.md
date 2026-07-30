@@ -3,8 +3,8 @@ title: "Viewing and Exporting Managed Veeam Backup Agent Job Details"
 product: "vspc"
 doc_type: "provider_user"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_user/export_backup_agent_job_details.html"
-last_updated: "6/16/2026"
-product_version: "9.2.1.33875"
+last_updated: "2026"
+product_version: "9.3.0.35057"
 ---
 
 # Viewing and Exporting Managed Veeam Backup Agent Job Details
@@ -99,4 +99,5 @@ Note that for jobs targeted to scale-out backup repositories the value in this c
 * Backup Mode — backup operation mode (Entire computer, File level, Volume level).
 * Backup Target — target location for the backup files (Local, Offsite).
 
+Page updated 2026-07-30
 

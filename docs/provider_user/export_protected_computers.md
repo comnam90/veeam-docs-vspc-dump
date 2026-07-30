@@ -3,8 +3,8 @@ title: "Viewing and Exporting Protected Computer Details"
 product: "vspc"
 doc_type: "provider_user"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_user/export_protected_computers.html"
-last_updated: "6/16/2026"
-product_version: "9.2.1.33875"
+last_updated: "2026"
+product_version: "9.3.0.35057"
 ---
 
 # Viewing and Exporting Protected Computer Details
@@ -54,7 +54,7 @@ The file with exported data will be saved to the default download location on yo
 Each protected computer in the list is described with a set of properties. By default, some properties in the list are hidden. To display additional properties, click the ellipsis on the right of the list header and choose properties that must be displayed.
 
 * Name — name of a protected computer.
-* Tag — custom tag assigned to a computer.
+* Agent Label — label assigned to a computer.
 
 * Backups — number of backup jobs configured for a computer.
 
@@ -93,6 +93,8 @@ You can view and export the following details on Veeam backup agent jobs:
 * Job Name — name of a data protection job.
 * (For backup jobs) Operation Mode — Veeam backup agent job operation mode (Server, Workstation).
 * (For backup jobs) Backup Type — backup operation type (Entire computer, Volume-level, File-level).
+* Backup Status — backup operation status (Available, Removing, Failed to Remove).
+* Malware State — restore point infection status (Clean, Infected, Suspicious, Unknown).
 * Restore Points — number of restore points available in the backup chain for a computer.
 
 You can click this property to view details of each restore point. For details, see [Restore Point Details](#restore_point).
@@ -131,4 +133,5 @@ You can export restore points details. To do this, click Export to and choose a 
 
 The file with exported data will be saved to the default download location on your computer.
 
+Page updated 2026-07-30
 

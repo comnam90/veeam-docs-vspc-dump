@@ -3,8 +3,8 @@ title: "Configuring Companies Integration"
 product: "vspc"
 doc_type: "provider_admin"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_admin/vbo_companies.html"
-last_updated: "6/16/2026"
-product_version: "9.2.1.33875"
+last_updated: "2026"
+product_version: "9.3.0.35057"
 ---
 
 # Configuring Companies Integration
@@ -37,4 +37,5 @@ Use this method if you want to register Microsoft 365 organizations in Veeam Bac
 
 Use this method if you have company accounts registered in Veeam Service Provider Console and you want to map them to Veeam Backup for Microsoft 365 organization accounts.
 
+Page updated 2026-07-30
 

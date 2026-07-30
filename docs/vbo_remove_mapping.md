@@ -3,8 +3,8 @@ title: "Removing Mapping"
 product: "vspc"
 doc_type: "provider_admin"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_admin/vbo_remove_mapping.html"
-last_updated: "6/16/2026"
-product_version: "9.2.1.33875"
+last_updated: "2026"
+product_version: "9.3.0.35057"
 ---
 
 # Removing Mapping
@@ -36,4 +36,5 @@ Veeam Service Provider Console will display the list of all organizations manage
 2. At the top of the list, click Remove Mapping.
 3. In the confirmation window, click OK.
 
+Page updated 2026-07-30
 

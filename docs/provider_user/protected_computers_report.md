@@ -3,8 +3,8 @@ title: "Protected Computers Backup Report"
 product: "vspc"
 doc_type: "provider_user"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_user/protected_computers_report.html"
-last_updated: "6/16/2026"
-product_version: "9.2.1.33875"
+last_updated: "2026"
+product_version: "9.3.0.35057"
 ---
 
 # Protected Computers Backup Report
@@ -27,4 +27,5 @@ If a job is assigned to a company by the service provider, some details on prote
 [![View Report Details](images/generated_protected_computers_report.webp)](images/generated_protected_computers_report.webp "View Report Details")
 [![View Report Details](images/generated_protected_computers_report_table.webp)](images/generated_protected_computers_report_table.webp "View Report Details")
 
+Page updated 2026-07-30
 

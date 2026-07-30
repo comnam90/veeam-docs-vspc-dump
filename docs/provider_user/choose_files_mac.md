@@ -3,8 +3,8 @@ title: "Step 4. Choose Folders to Back Up"
 product: "vspc"
 doc_type: "provider_user"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_user/choose_files_mac.html"
-last_updated: "6/16/2026"
-product_version: "9.2.1.33875"
+last_updated: "2026"
+product_version: "9.3.0.35057"
 ---
 
 # Step 4. Choose Folders to Back Up
@@ -44,4 +44,5 @@ Repeat this step for all files and folders that you want to exclude from the bac
 
 [![Choose Folders to Back Up](images/job_template_files_mac.webp)](images/job_template_files_mac.webp "Choose Folders to Back Up")
 
+Page updated 2026-07-30
 

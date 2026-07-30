@@ -3,8 +3,8 @@ title: "Step 9. Specify Backup Repository Settings"
 product: "vspc"
 doc_type: "provider_user"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_user/specify_backup_repository_settings_mac.html"
-last_updated: "6/16/2026"
-product_version: "9.2.1.33875"
+last_updated: "2026"
+product_version: "9.3.0.35057"
 ---
 
 # Step 9. Specify Backup Repository Settings
@@ -49,4 +49,5 @@ For details, see [Specify Advanced Job Settings](specify_advanced_job_settings_m
 
 [![Specify Backup Repository Settings](images/job_template_backup_repository_mac.webp)](images/job_template_backup_repository_mac.webp "Specify Backup Repository Settings")
 
+Page updated 2026-07-30
 

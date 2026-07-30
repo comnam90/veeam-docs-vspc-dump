@@ -3,8 +3,8 @@ title: "Deleting License"
 product: "vspc"
 doc_type: "provider_admin"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_admin/delete_license.html"
-last_updated: "6/16/2026"
-product_version: "9.2.1.33875"
+last_updated: "2026"
+product_version: "9.3.0.35057"
 ---
 
 # Deleting License
@@ -18,4 +18,5 @@ In This Section
 * [Deleting Veeam ONE License](delete_one_license.md)
 * [Revoking Veeam Backup Agent Licenses](revoke_licenses.md)
 
+Page updated 2026-07-30
 

@@ -3,8 +3,8 @@ title: "Configuring Server Certificate"
 product: "vspc"
 doc_type: "provider_admin"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_admin/configure_server_certificate.html"
-last_updated: "12/15/2025"
-product_version: "9.1.0.30636"
+last_updated: "2026"
+product_version: "9.3.0.35057"
 ---
 
 # Configuring Server Certificate
@@ -32,14 +32,19 @@ To establish a secure connection with Veeam Service Provider Console management 
 
 * The minimum key size is 2048 bits. 4096 bits is recommended.
 
-* The following key usage extensions are enabled in the certificate: Digital Signature, Non-Repudiation, Key Encipherment, Data Encipherment.
+If the certificate uses an ECDSA key, the key must use the P-256, P-384, or P-521 curve.
+
+* The following key usage extensions are enabled in the certificate:
+
+* For a certificate with an RSA key: Digital Signature, Non-Repudiation, Key Encipherment, Data Encipherment.
+* For a certificate with an ECDSA key: Digital Signature, Key Agreement (if the certificate is used for ECDH key exchange).
 
 * The enhanced key usage must be Server Authentication (1.3.6.1.5.5.7.3.1).
 
 |  |
 | --- |
 | Note: |
-| It is recommended to use different TLS certificates for Veeam Cloud Connect and Veeam Service Provider Console server in distributed deployments. Using the same certificate on multiple machines may compromise the private key of the certificate. |
+| * It is recommended to use different TLS certificates for Veeam Cloud Connect and Veeam Service Provider Console server in distributed deployments. Using the same certificate on multiple machines may compromise the private key of the certificate. * Veeam Service Provider Console does not check the certificate curve or key usage extensions during import. Make sure the certificate meets the requirements before import. |
 
 To import a certificate from the Microsoft Windows certificate store, do the following on the machine where Veeam Service Provider Console Server component is installed:
 
@@ -101,4 +106,5 @@ Related Topics
 
 [Certificate Validation Errors](appendix_errors.md)
 
+Page updated 2026-07-23
 

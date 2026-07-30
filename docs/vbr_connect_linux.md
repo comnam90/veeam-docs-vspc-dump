@@ -3,14 +3,14 @@ title: "Connecting Linux Veeam Backup & Replication Servers"
 product: "vspc"
 doc_type: "provider_admin"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_admin/vbr_connect_linux.html"
-last_updated: "4/29/2026"
-product_version: "9.2.0.33215"
+last_updated: "2026"
+product_version: "9.3.0.35057"
 ---
 
 # Connecting Linux Veeam Backup & Replication Servers
 
 
-To deploy a management agent on the Linux Veeam Backup & Replication server (Veeam Software Appliance), you must enable remote data collection in the Veeam Host Management Console. For details, see [Configuring Backup Infrastructure Settings](https://helpcenter.veeam.com/docs/vbr/userguide/hmc_configure_infrastructure.html?ver=13) in the Veeam Backup & Replication User Guide.
+To deploy a management agent on the Linux Veeam Backup & Replication server (, you must enable remote data collection in the Veeam Host Management Console. For details, see [Configuring Backup Infrastructure Settings](https://helpcenter.veeam.com/docs/vbr/userguide/hmc_configure_infrastructure.html?ver=13) in the Veeam Backup & Replication User Guide.
 
 |  |
 | --- |
@@ -26,7 +26,7 @@ For details, see [Accessing Veeam Service Provider Console](access_vac.md).
 1. At the top right corner of the Veeam Service Provider Console window, click Configuration.
 2. In the configuration menu on the left, click Catalog.
 3. Click the Veeam Backup & Replication plugin tile.
-4. In the menu on the left, click Infrastructure.
+4. In the menu on the left, click Backup Servers and navigate to Hosted
 5. At the top of the server list, click Add and select Linux Backup Server.
 
 Veeam Service Provider Console will launch the New Linux Backup Server wizard.
@@ -67,7 +67,7 @@ For details, see [Accessing Veeam Service Provider Console](access_vac.md).
 1. At the top right corner of the Veeam Service Provider Console window, click Configuration.
 2. In the configuration menu on the left, click Catalog.
 3. Click the Veeam Backup & Replication plugin tile.
-4. In the menu on the left, click Infrastructure and find the necessary Veeam Backup & Replication server in the list.
+4. In the menu on the left, click Backup Servers and find the necessary Veeam Backup & Replication server in the list.
 5. Check the value in the Agent Deployment column.
 
 If installation was successful, the Agent Deployment status must be Success.
@@ -76,4 +76,5 @@ If installation was successful, the Agent Deployment status must be Success.
 
 If the server was connected successfully but the Agent Deployment status is Error, click Clear Logs to update the status.
 
+Page updated 2026-06-22
 
