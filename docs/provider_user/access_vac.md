@@ -3,8 +3,8 @@ title: "Accessing Veeam Service Provider Console"
 product: "vspc"
 doc_type: "provider_user"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_user/access_vac.html"
-last_updated: "8/15/2025"
-product_version: "9.1.0.30636"
+last_updated: "2026"
+product_version: "9.3.0.35057"
 ---
 
 # Accessing Veeam Service Provider Console
@@ -20,15 +20,15 @@ https://vspc.cloudprovider.com:1280
 
 If you have an SSO account, navigate to your personal login URL that you have specified during identity provider configuration.
 
-1. In the Enter Company\User and Enter password fields, specify credentials of an authorized user.
+1. In the Company\User and Password fields, specify credentials of an authorized user.
 
 The user name must be provided in the Company Name\User format. Alternatively, you can specify a short name for login to Veeam Service Provider Console. For details on configuring the login alias, see [Filling Company Profile](fill_tenant_profile.md).
 
 If you are the only company user, and log in for the first time, use Company Owner credentials. Company Owner credentials are available in a welcome email notification that must be sent to you by the service provider. For details on users and privileges, see [Managing Portal Users](manage_users.md).
 
-If you have an SSO account, instead of specifying credentials you can click Log in with SSO. You will be forwarded to the identity provider authorization page.
+If you have an SSO account, instead of specifying credentials you can click Sign In with SSO. You will be forwarded to the identity provider authorization page.
 
-1. Click Log in.
+1. Click Sign In.
 
 If Veeam Service Provider Console displays a list of Veeam Cloud Connect servers and asks you to specify the server you want to log in, contact your service provider for details on the necessary Veeam Cloud Connect server.
 
@@ -38,12 +38,13 @@ If Veeam Service Provider Console displays a list of Veeam Cloud Connect servers
 
 [![Provide Verification Code](images/login_mfa.webp)](images/login_mfa.webp "Provide Verification Code")
 
-Logging Out
+Signing Out
 
-To log out of Veeam Service Provider Console, at the top right corner of the Veeam Service Provider Console window click your user name and choose Log Out.
+To sign out of Veeam Service Provider Console, at the top right corner of the Veeam Service Provider Console window click your user name and choose Sign Out.
 
 In This Section
 
 [Resetting Password](reset_password.md)
 
+Page updated 2026-07-27
 
