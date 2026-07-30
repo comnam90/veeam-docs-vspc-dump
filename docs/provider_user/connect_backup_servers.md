@@ -3,8 +3,8 @@ title: "Connecting Veeam Backup & Replication Servers"
 product: "vspc"
 doc_type: "provider_user"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_user/connect_backup_servers.html"
-last_updated: "6/16/2026"
-product_version: "9.2.1.33875"
+last_updated: "2026"
+product_version: "9.3.0.35057"
 ---
 
 # Connecting Veeam Backup & Replication Servers
@@ -102,4 +102,5 @@ The management agent on the Veeam Backup Enterprise Manager server must be deplo
 | Note: |
 | You do not need to install the management agent if Veeam Backup Enterprise Manager is co-installed with a managed Veeam Backup & Replication. Veeam Service Provider Console will manage both products trough a single management agent. |
 
+Page updated 2026-07-30
 
