@@ -3,8 +3,8 @@ title: "Starting, Stopping and Retrying Jobs"
 product: "vspc"
 doc_type: "provider_user"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_user/start_stop_restart_jobs.html"
-last_updated: "6/16/2026"
-product_version: "9.2.1.33875"
+last_updated: "2026"
+product_version: "9.3.0.35057"
 ---
 
 # Starting, Stopping and Retrying Jobs
@@ -79,4 +79,5 @@ For details, see [Accessing Veeam Service Provider Console](access_vac.md).
 
 Alternatively, you can right-click the necessary job and select Actions > Retry.
 
+Page updated 2026-07-31
 
