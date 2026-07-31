@@ -3,8 +3,8 @@ title: "Deleting Alarms"
 product: "vspc"
 doc_type: "provider_user"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_user/delete_alarms.html"
-last_updated: "6/16/2026"
-product_version: "9.2.1.33875"
+last_updated: "2026"
+product_version: "9.3.0.35057"
 ---
 
 # Deleting Alarms
@@ -51,4 +51,5 @@ Note that when you delete Veeam ONE alarms in Veeam Service Provider Console, th
 
 1. In the confirmation window, click Yes to confirm removal.
 
+Page updated 2026-07-31
 
