@@ -3,8 +3,8 @@ title: "Services"
 product: "vspc"
 doc_type: "provider_admin"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_admin/services.html"
-last_updated: "8/25/2025"
-product_version: "9.1.0.30636"
+last_updated: "2026"
+product_version: "9.3.0.35057"
 ---
 
 # Services
@@ -32,7 +32,7 @@ Veeam Backup & Replication Management
 | Managed VMs | Per VM | Charged by the number of managed VMs.  A managed VM is a VM that has a backup or replica restore point. |
 | Managed VMs with CDP enabled | Per VM | Charged by the number of managed VMs included in CDP policies. |
 | Unstructured data | Per GB or TB | Charged by:   * size of source file share or object storage * amount of consumed space on backup repository * amount of consumed space on archive repository |
-| Backup repository space | Per GB or TB | Can be charged by:   * amount of allocated space on backup repositories * amount of consumed space on backup repositories |
+| Backup repository space | Per GB or TB | Can be charged by:   * amount of allocated space on backup repositories * amount of consumed space on backup repositories * amount of consumed space on backup repositories grouped under one label |
 
 Veeam Backup Agents Management
 
@@ -94,4 +94,5 @@ If you use a Rental license for Veeam Service Provider Console, you can charge t
 
 For details on objects that consume rental licenses, see [Licensed Objects](licensed_objects.md).
 
+Page updated 2026-07-21
 
