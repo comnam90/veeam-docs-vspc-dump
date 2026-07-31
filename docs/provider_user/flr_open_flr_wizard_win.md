@@ -3,8 +3,8 @@ title: "Step 1. Open File-Level Restore Portal"
 product: "vspc"
 doc_type: "provider_user"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_user/flr_open_flr_wizard_win.html"
-last_updated: "6/16/2026"
-product_version: "9.2.1.33875"
+last_updated: "2026"
+product_version: "9.3.0.35057"
 ---
 
 # Step 1. Open File-Level Restore Portal
@@ -53,4 +53,5 @@ The file-level restore portal will open in a new tab.
 
 ![Step 1. Open File-Level Restore Portal](images/flr_agent.webp)
 
+Page updated 2026-07-31
 

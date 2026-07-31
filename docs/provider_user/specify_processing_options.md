@@ -3,8 +3,8 @@ title: "Step 16. Specify Guest OS Processing Options"
 product: "vspc"
 doc_type: "provider_user"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_user/specify_processing_options.html"
-last_updated: "6/16/2026"
-product_version: "9.2.1.33875"
+last_updated: "2026"
+product_version: "9.3.0.35057"
 ---
 
 # Step 16. Specify Guest OS Processing Options
@@ -187,4 +187,5 @@ For details on file system indexing, see section [File System Indexing](https://
 
 [![Specify Guest OS File Indexing Settings](images/job_template_indexing.webp)](images/job_template_indexing.webp "Specify Guest OS File Indexing Settings")
 
+Page updated 2026-07-31
 

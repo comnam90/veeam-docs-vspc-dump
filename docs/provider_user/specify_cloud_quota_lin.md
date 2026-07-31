@@ -3,8 +3,8 @@ title: "Step 13. Specify Cloud Repository Quota"
 product: "vspc"
 doc_type: "provider_user"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_user/specify_cloud_quota_lin.html"
-last_updated: "6/16/2026"
-product_version: "9.2.1.33875"
+last_updated: "2026"
+product_version: "9.3.0.35057"
 ---
 
 # Step 13. Specify Cloud Repository Quota
@@ -33,4 +33,5 @@ If you select this option, Veeam Service Provider Console will store backups on 
 
 [![Specify Cloud Repository Quota](images/job_template_cloud_repository_quota_lin.webp)](images/job_template_cloud_repository_quota_lin.webp "Specify Cloud Repository Quota")
 
+Page updated 2026-07-31
 

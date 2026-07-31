@@ -3,8 +3,8 @@ title: "Deploying Mac Management Agents"
 product: "vspc"
 doc_type: "provider_admin"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_admin/deploy_management_agents_mac.html"
-last_updated: "6/16/2026"
-product_version: "9.2.1.33875"
+last_updated: "2026"
+product_version: "9.3.0.35057"
 ---
 
 # Deploying Mac Management Agents
@@ -35,7 +35,7 @@ Note that for Veeam Service Provider Console management agent to deploy Veeam Ag
 |  |
 | --- |
 | Tip: |
-| You can install Veeam Service Provider Console management agent and Veeam Agent for Mac using the command line interface. For details on installation command-line syntax, see section [Veeam Service Provider Console Management Agent for Mac](https://helpcenter.veeam.com/docs/vac/deployment/silent_install_agent_mac.html?ver=9.2) of the Deployment Guide. |
+| You can install Veeam Service Provider Console management agent and Veeam Agent for Mac using the command line interface. For details on installation command-line syntax, see section [Veeam Service Provider Console Management Agent for Mac](https://helpcenter.veeam.com/docs/vac/deployment/silent_install_agent_mac.html?ver=9.3) of the Deployment Guide. |
 
 If you have downloaded the management agent setup file from Veeam Service Provider Console and the management agent is assigned to a company, it will connect to Veeam Service Provider Console automatically. Otherwise, you must configure the management agent manually.
 
@@ -59,8 +59,8 @@ For hosted management agents, specify FQDN or IP address of Veeam Service Provid
 
 By default, Mac management agents use the following ports:
 
-* For agents deployed in the client infrastructure: port 6180
-* For agents deployed in the hosted infrastructure: port 9999
+1. For agents deployed in the client infrastructure: port 6180
+2. For agents deployed in the hosted infrastructure: port 9999
 
 * [optional] <thumbprint> — thumbprint of the security certificate that is installed on the Veeam Service Provider Console server.
 
@@ -77,6 +77,7 @@ After you verify the certificate, management agent will restart and apply connec
 
 1. Wait for the agent to connect to Veeam Service Provider Console.
 
-After you have configured the management agent, it is recommended to specify a custom tag for the managed computer. For details, see [Assigning Custom Tags to Veeam Backup Agents](assign_vba_tag.md#unix).
+After you have configured the management agent, it is recommended to specify an agent label for the managed computer. For details, see [Assigning Agent Labels to Veeam Backup Agents](assign_vba_label.md#unix).
 
+Page updated 2026-07-21
 
