@@ -3,8 +3,8 @@ title: "Assigning Jobs to Companies"
 product: "vspc"
 doc_type: "provider_admin"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_admin/assign_vbr_jobs.html"
-last_updated: "11/14/2025"
-product_version: "9.1.0.30636"
+last_updated: "2026"
+product_version: "9.3.0.35057"
 ---
 
 # Assigning Jobs to Companies
@@ -15,6 +15,10 @@ If a client company does not have a Veeam Backup & Replication server and you do
 If you assign to company a job that has a child job (such as a SQL database log backup, Oracle database log backup or PostgreSQL database log backup), both the parent and the child jobs will be assigned to the selected company.
 
 Note that if a job processes only workloads that belong to one VMware Cloud Director organization and the organization is mapped to a Veeam Service Provider Console company, this job will be assigned to the mapped company automatically.
+
+Required Privileges
+
+To perform this task, a user must have one of the following roles assigned: Portal Administrator, Portal Operator
 
 Assigning Jobs to Companies
 
@@ -43,4 +47,5 @@ Alternatively, you can right-click the necessary job and select Assign to Compan
 
 1. Click Apply.
 
+Page updated 2026-07-17
 
