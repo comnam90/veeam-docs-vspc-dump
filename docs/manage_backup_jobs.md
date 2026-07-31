@@ -3,14 +3,14 @@ title: "Managing Veeam Backup & Replication Jobs"
 product: "vspc"
 doc_type: "provider_admin"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_admin/manage_backup_jobs.html"
-last_updated: "11/26/2025"
-product_version: "9.1.0.30636"
+last_updated: "2026"
+product_version: "9.3.0.35057"
 ---
 
 # Managing Veeam Backup & Replication Jobs
 
 
-You can manage Veeam Backup & Replication jobs configured on client and hosted  backup servers, and assign jobs created on hosted servers to client companies. Veeam Service Provider Console supports the following jobs:
+You can manage Veeam Backup & Replication jobs configured on client and hosted backup servers, and assign jobs created on hosted servers to client companies. Veeam Service Provider Console supports the following jobs:
 
 * VM protection jobs:
 
@@ -56,10 +56,6 @@ Required Privileges
 
 To perform this task, a user must have one of the following roles assigned: Portal Administrator, Site Administrator, Portal Operator.
 
-Only Portal Administrator can create and edit Hyper-V backup jobs, backup copy jobs, and jobs on client Veeam Backup & Replication servers.
-
-Only Portal Administrator and Portal Operator can assign jobs to client companies.
-
 In This Section
 
 * [Creating Backup Jobs](create_backup_jobs.md)
@@ -68,6 +64,8 @@ In This Section
 * [Starting, Stopping and Retrying Jobs](start_stop_restart_jobs.md)
 * [Disabling and Enabling Jobs](disable_enable_jobs.md)
 * [Restoring Veeam Backup & Replication Workloads](restore_vbr.md)
+* [Deleting Backup Files](delete_backup_files.md)
 * [Downloading Job Logs and Session Report](download_job_logs.md)
 
+Page updated 2026-07-17
 
