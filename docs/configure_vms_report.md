@@ -3,8 +3,8 @@ title: "Creating Protected VMs Report"
 product: "vspc"
 doc_type: "provider_admin"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_admin/configure_vms_report.html"
-last_updated: "3/4/2026"
-product_version: "9.2.0.33215"
+last_updated: "2026"
+product_version: "9.3.0.35057"
 ---
 
 # Creating Protected VMs Report
@@ -71,7 +71,7 @@ RPO defines a period between backup sessions, or, in other words, a period for w
 
 1. In the Platform section, specify a platform type for VMs that must be analyzed in the report (All, Virtual Infrastructure, Public Cloud).
 
-If you have selected the Virtual Infrastructure type, you can select which platforms must be analyzed in the report (vSphere, Hyper-V, AHV, oVirt KVM, Proxmox VE, SC HyperCore, HPE Morpheus VM Essentials).
+If you have selected the Virtual Infrastructure type, you can select which platforms must be analyzed in the report (vSphere, Hyper-V, AHV, oVirt KVM, Proxmox VE, SC HyperCore, HPE Morpheus VM Essentials, Xen, Sangfor aSV, Red Hat OpenShift Virtualization).
 
 1. In the Job type list, select what type of Veeam Backup & Replication jobs must be analyzed in the report (All, Backup, Replication, Archive, Snapshot, Replica snapshot).
 2. In the Exclusion mask (names) field, specify a mask for excluding VMs from the report scope.
@@ -114,4 +114,5 @@ To receive the report, the user must configure an email address in the user prof
 
 [![Review Report Configuration](images/backup_report_review_vm.webp)](images/backup_report_review_vm.webp "Review Report Configuration")
 
+Page updated 2026-06-09
 
