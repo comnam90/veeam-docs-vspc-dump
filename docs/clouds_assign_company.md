@@ -3,16 +3,14 @@ title: "Assigning Company to Appliance"
 product: "vspc"
 doc_type: "provider_admin"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_admin/clouds_assign_company.html"
-last_updated: "8/19/2025"
-product_version: "9.1.0.30636"
+last_updated: "2026"
+product_version: "9.3.0.35057"
 ---
 
 # Assigning Company to Appliance
 
 
 If you want to allow client company to store protected Veeam Backup for Public Clouds workloads in your cloud backup infrastructure, you can assign an appliance to a managed client company. Company to which the appliance is assigned will be able to create and manage Veeam Backup for Public Clouds jobs and perform restore of backed up files.
-
-Note that you can assign company only to verified appliances. For details, see [Verifying Appliances](clouds_verify_certificate.md).
 
 To assign a company to appliance:
 
@@ -38,4 +36,5 @@ To create a new user account, click New and specify account credentials.
 
 ![Assigning Company to Appliance](images/aws_assign_company.webp "Assign Company to Appliance")
 
+Page updated 2026-05-28
 
