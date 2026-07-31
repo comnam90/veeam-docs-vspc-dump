@@ -3,8 +3,8 @@ title: "Allocating Hosted Veeam Backup & Replication Server Resources"
 product: "vspc"
 doc_type: "provider_admin"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_admin/allocate_hosted_vbr_resources.html"
-last_updated: "8/25/2025"
-product_version: "9.1.0.30636"
+last_updated: "2026"
+product_version: "9.3.0.35057"
 ---
 
 # Allocating Hosted Veeam Backup & Replication Server Resources
@@ -19,11 +19,16 @@ In the Veeam Backup & Replication Servers window, you can allocate hosted Veeam 
 
 To allocate Veeam Backup & Replication server resources to the company:
 
+1. Select the server access type:
+
+* Shared server — select this option if you want to share hosted Veeam Backup & Replication server resources between multiple companies.
+* Dedicated server — select this option if you want to allocate hosted Veeam Backup & Replication server only to the created company.
+
 1. Click Add.
 2. From the Veeam Backup & Replication server list, select a Veeam Backup & Replication server.
 3. In the Friendly name field, specify a friendly name for the server.
 
-If you have already allocated this server to another company, the friendly name will be filled automatically. If you change the friendly name, the change will apply to all companies to which this server is allocated.
+If you have already allocated a shared server to another company, the friendly name will be filled automatically. If you change the friendly name, the change will apply to all companies to which this server is allocated.
 
 |  |
 | --- |
@@ -34,8 +39,11 @@ If you have already allocated this server to another company, the friendly name 
 
 You can add only one Veeam Backup & Replication server for the company.
 
-After you allocate a Veeam Backup & Replication server to a company, you can assign Veeam Backup & Replication repositories to the company. To allocate Veeam Backup & Replication repository resources to the company, at the Services step of the wizard, click the Configure link in the Backup repository field. For details, see [Allocating Hosted Veeam Backup & Replication Repository Resources](allocate_hosted_vbr_repository.md).
+After you allocate a shared Veeam Backup & Replication server to a company, you can allocate Veeam Backup & Replication repositories to the company. To allocate Veeam Backup & Replication repository resources to the company, at the Services step of the wizard, click the Configure link in the Backup repository field. For details, see [Allocating Hosted Veeam Backup & Replication Repository Resources](allocate_hosted_vbr_repository.md).
+
+If you allocated a dedicated server, the company will automatically have access to all repository resources of that server.
 
 [![Allocate Hosted Backup Resources](images/create_company_vbr_server.webp)](images/create_company_vbr_server.webp "Allocate Hosted Backup Resources")
 
+Page updated 2026-07-16
 
