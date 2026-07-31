@@ -3,8 +3,8 @@ title: "Accessing Veeam Service Provider Console"
 product: "vspc"
 doc_type: "provider_admin"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_admin/access_vac.html"
-last_updated: "8/15/2025"
-product_version: "9.1.0.30636"
+last_updated: "2026"
+product_version: "9.3.0.35057"
 ---
 
 # Accessing Veeam Service Provider Console
@@ -28,14 +28,14 @@ If you log in for the first time, you can use credentials of the local Administr
 
 If you installed Veeam Service Provider Console using a distributed deployment scenario, this must be an account on the machine where the Veeam Service Provider Console Server component runs.
 
-If you have an SSO account, instead of specifying credentials you can click Log in with SSO. You will be forwarded to the identity provider authorization page. For details, see [Configuring Single Sign-On Authentication](sso.md).
+If you have an SSO account, instead of specifying credentials you can click Sign in with SSO. You will be forwarded to the identity provider authorization page. For details, see [Configuring Single Sign-On Authentication](sso.md).
 
 |  |
 | --- |
 | Note: |
 | Veeam Service Provider Console Administrator Portal uses Windows account credentials for authentication. If you forgot your password, contact your Windows administrator to reset your Windows account password. |
 
-1. Click Log in.
+1. Click Sign In.
 
 [![Log In](images/login.webp)](images/login.webp "Log In")
 
@@ -43,10 +43,11 @@ If you have an SSO account, instead of specifying credentials you can click Log 
 
 [![Provide Verification Code](images/login_mfa.webp)](images/login_mfa.webp "Provide Verification Code")
 
-1. Click Log in.
+1. Click Sign In.
 
-Logging Out
+Signing Out
 
-To log out of Veeam Service Provider Console, at the top right corner of the Veeam Service Provider Console window, click your user name and choose Log Out.
+To sign out of Veeam Service Provider Console, at the top right corner of the Veeam Service Provider Console window, click your user name and choose Sign Out.
 
+Page updated 2026-06-18
 
