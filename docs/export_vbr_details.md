@@ -3,8 +3,8 @@ title: "Viewing and Exporting Veeam Backup & Replication Server Details"
 product: "vspc"
 doc_type: "provider_admin"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_admin/export_vbr_details.html"
-last_updated: "10/15/2025"
-product_version: "9.1.0.30636"
+last_updated: "2026"
+product_version: "9.3.0.35057"
 ---
 
 # Viewing and Exporting Veeam Backup & Replication Server Details
@@ -67,7 +67,8 @@ In some cases, after enabling multi-factor authentication for the Veeam Backup &
 
 * Available Updates — update status of Veeam Backup & Replication server (Up-to-date, Upgrade available, Patch available, Manual upgrade required).
 
-* Tag — tag assigned to a Veeam Backup & Replication server.
+* Agent Label — public label assigned to the Veeam Service Provider Console management agent deployed on a Veeam Backup & Replication server.
+* Label — provider label assigned to the Veeam Service Provider Console management agent deployed on a Veeam Backup & Replication server.
 * Type — type of a backup server (Veeam Backup & Replication, Veeam Backup Enterprise Manager).
 * Cluster Status — status of the High Availability cluster to which a Veeam Backup & Replication server belongs.
 * Last Heartbeat — time period since a Veeam Service Provider Console management agent sent the latest heartbeat to Veeam Service Provider Console.
@@ -93,4 +94,5 @@ You can click a link in the Upgrade File Download Status column to view the down
 
 * IP Address — IP address of a computer on which Veeam Backup & Replication server is deployed.
 
+Page updated 2026-07-13
 
