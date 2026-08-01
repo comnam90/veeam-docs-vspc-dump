@@ -3,8 +3,8 @@ title: "Installing Veeam Backup Agents Manually"
 product: "vspc"
 doc_type: "provider_user"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_user/install_agents_manually.html"
-last_updated: "6/16/2026"
-product_version: "9.2.1.33875"
+last_updated: "2026"
+product_version: "9.3.0.35057"
 ---
 
 # Installing Veeam Backup Agents Manually
@@ -119,4 +119,5 @@ You can use the installation wizard or install the software in the unattended mo
 
 For details, see [Activating Veeam Backup Agents](activate_backup_agents.md).
 
+Page updated 2026-07-31
 
