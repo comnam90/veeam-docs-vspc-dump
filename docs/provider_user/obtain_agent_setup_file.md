@@ -3,8 +3,8 @@ title: "Obtaining Management Agent Setup File"
 product: "vspc"
 doc_type: "provider_user"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_user/obtain_agent_setup_file.html"
-last_updated: "6/16/2026"
-product_version: "9.2.1.33875"
+last_updated: "2026"
+product_version: "9.3.0.35057"
 ---
 
 # Obtaining Management Agent Setup File
@@ -91,4 +91,5 @@ Company users can download the preconfigured management agent setup file using a
 
 Note that management agent setup files provided in the default welcome email have an expiry period of 2 days.
 
+Page updated 2026-07-31
 
