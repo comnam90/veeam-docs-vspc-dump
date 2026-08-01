@@ -3,8 +3,8 @@ title: "Creating Backup Copy Jobs"
 product: "vspc"
 doc_type: "provider_user"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_user/create_vbo_copy_job.html"
-last_updated: "6/16/2026"
-product_version: "9.2.1.33875"
+last_updated: "2026"
+product_version: "9.3.0.35057"
 ---
 
 # Creating Backup Copy Jobs
@@ -21,4 +21,5 @@ To create a backup copy job, complete the following steps:
 3. [Configure the backup copy schedule](vbo_copy_job_schedule.md).
 4. [Review the backup copy job settings](vbo_copy_job_summary.md).
 
+Page updated 2026-07-31
 
