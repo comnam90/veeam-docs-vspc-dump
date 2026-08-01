@@ -3,8 +3,8 @@ title: "Managing Locations"
 product: "vspc"
 doc_type: "provider_user"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_user/manage_locations.html"
-last_updated: "10/25/2024"
-product_version: "9.1.0.30636"
+last_updated: "2026"
+product_version: "9.3.0.35057"
 ---
 
 # Managing Locations
@@ -34,7 +34,7 @@ You can use locations to filter the scope of monitoring data.
 
 Monitoring dashboards in the Client Portal allow you either to filter or sort monitoring data by location, so that you could concentrate on details pertaining to specific offices or business units within your company.
 
-For details on monitoring dashboards, see [Monitoring](summary.md).
+For details on monitoring dashboards, see [Monitoring](monitoring.md).
 
 Veeam Service Provider Console alarms also come with support for locations. Veeam Service Provider Console includes predefined alarms that allow you to track the amount of cloud repository space consumed by each location, and alert on unprotected VMs in company offices. To fine-tune alerting, you can also customize alarms to suit the needs of different offices, and assign these alarms to specific locations.
 
@@ -47,4 +47,5 @@ In This Section
 * [Modifying Locations](modify_locations.md)
 * [Removing Locations](remove_locations.md)
 
+Page updated 2026-06-11
 
