@@ -3,8 +3,8 @@ title: "Managing Microsoft 365 Organizations"
 product: "vspc"
 doc_type: "provider_user"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_user/vbo_organizations.html"
-last_updated: "6/16/2026"
-product_version: "9.2.1.33875"
+last_updated: "2026"
+product_version: "9.3.0.35057"
 ---
 
 # Managing Microsoft 365 Organizations
@@ -21,4 +21,5 @@ In This Section
 * [Removing Microsoft 365 Organizations](vbo_remove_organization.md)
 * [Viewing and Exporting Organization Details](vbo_export_organization.md)
 
+Page updated 2026-07-31
 
