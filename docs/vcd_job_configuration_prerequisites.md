@@ -3,8 +3,8 @@ title: "Before You Begin"
 product: "vspc"
 doc_type: "provider_admin"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_admin/vcd_job_configuration_prerequisites.html"
-last_updated: "10/22/2025"
-product_version: "9.1.0.30636"
+last_updated: "2026"
+product_version: "9.3.0.35057"
 ---
 
 # Before You Begin
@@ -16,4 +16,7 @@ Before you configure a backup job:
 * Allocate Veeam Backup & Replication resources to the company for which you plan to create a backup job. For details, see [Step 5. Allocate Service Quota](allocate_hosted_quota.md).
 * Map VMware Cloud Director organizations to the company for which you plan to create a backup job. For details, see [Mapping VMware Cloud Director Organizations](vbr_map_vcd.md).
 
+* [For Portal Administrator] Enable redirecting to the Veeam Backup & Replication web UI wizards from Veeam Service Provider Console. For details, see [Configuring Remote Access](configure_access.md).
+
+Page updated 2026-07-17
 
