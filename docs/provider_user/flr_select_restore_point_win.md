@@ -3,8 +3,8 @@ title: "Step 2. Select Restore Point and Files to Restore"
 product: "vspc"
 doc_type: "provider_user"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_user/flr_select_restore_point_win.html"
-last_updated: "6/16/2026"
-product_version: "9.2.1.33875"
+last_updated: "2026"
+product_version: "9.3.0.35057"
 ---
 
 # Step 2. Select Restore Point and Files to Restore
@@ -71,4 +71,5 @@ Note that symbolic link files will be skipped during the restore.
 
 [![Search Files and Folders](images/flr_search_win.webp)](images/flr_search_win.webp "Search Files and Folders")
 
+Page updated 2026-07-31
 

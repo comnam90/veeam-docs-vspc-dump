@@ -3,8 +3,8 @@ title: "Step 6. Configure Backup Schedule"
 product: "vspc"
 doc_type: "provider_user"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_user/vbo_job_schedule.html"
-last_updated: "6/16/2026"
-product_version: "9.2.1.33875"
+last_updated: "2026"
+product_version: "9.3.0.35057"
 ---
 
 # Step 6. Configure Backup Schedule
@@ -40,4 +40,5 @@ If the job exceeds the allowed window, it will be automatically terminated.
 
 [![Configure Backup Schedule](images/vbo_job_schedule.webp)](images/vbo_job_schedule.webp "Configure Backup Schedule")
 
+Page updated 2026-07-31
 

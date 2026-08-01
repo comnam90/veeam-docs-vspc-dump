@@ -3,8 +3,8 @@ title: "Downloading Veeam Service Provider Console Logs from Veeam ONE Plugin"
 product: "vspc"
 doc_type: "provider_admin"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_admin/one_logs.html"
-last_updated: "6/16/2026"
-product_version: "9.2.1.33875"
+last_updated: "2026"
+product_version: "9.3.0.35057"
 ---
 
 # Downloading Veeam Service Provider Console Logs from Veeam ONE Plugin
@@ -40,4 +40,5 @@ For details, see [Accessing Veeam Service Provider Console](access_vac.md).
 
 The file with exported data will be saved to the default download location on your computer.
 
+Page updated 2026-07-31
 

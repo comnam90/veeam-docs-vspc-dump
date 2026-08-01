@@ -3,8 +3,8 @@ title: "Computers Protected by Veeam Backup & Replication"
 product: "vspc"
 doc_type: "provider_admin"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_admin/export_protected_computers_vbr.html"
-last_updated: "8/15/2025"
-product_version: "9.1.0.30636"
+last_updated: "2026"
+product_version: "9.3.0.35057"
 ---
 
 # Computers Protected by Veeam Backup & Replication
@@ -28,7 +28,7 @@ Veeam Service Provider Console will display a list of all managed Veeam backup a
 * Operation mode — limit the list of computers by Veeam backup agent operation mode (Server, Workstation).
 * Cloud copy — limit the list of computers by cloud copy existence (Yes, No).
 
-* Malware state — limit the list of computers by restore point infection status (Clean, Infected, Suspicios, Unknown).
+* Malware state — limit the list of computers by restore point infection status (Clean, Infected, Suspicious, Unknown).
 
 * Backup type — limit the list of computers by backup operation type (Entire computer, Volume-level, File-level).
 * Guest OS — limit the list of protected computers by guest OS (Windows, Linux, macOS).
@@ -50,8 +50,6 @@ Each protected computer in the list is described with a set of properties. By de
 * Server Name — name of a backup server that manages Veeam backup agent.
 
 * Malware State — antivirus scan result of the created restore points.
-
-Note that to view the antivirus scan result, you must configure integration with the Veeam ONE server that monitors the backup server. For details, see [Integration with Veeam ONE](integration_one.md).
 
 * Backups — number of backup jobs configured for a computer.
 
@@ -79,11 +77,11 @@ You can view and export the following details on Veeam backup agent jobs:
 
 * Job Name — name of a data protection job.
 * (For backup jobs) Operation Mode — Veeam backup agent job operation mode (Server, Workstation).
-* (For backup jobs) Backup Type — backup operation type (Entire computer, Volume level, File level).
+* (For backup jobs) Backup Type — backup operation type.
+
+* Backup Status — backup operation status (Available, Removing, Failed to Remove).
 
 * Malware State — antivirus scan result of the created restore points.
-
-Note that to view the antivirus scan result, you must configure integration with the Veeam ONE server that monitors the backup server. For details, see [Integration with Veeam ONE](integration_one.md).
 
 * Restore Points — number of restore points available in the backup chain for a computer.
 
@@ -103,8 +101,6 @@ You can view the following details on backed up data:
 
 * Malware State — antivirus scan result of the restore point.
 
-Note that to view the antivirus scan result, you must configure integration with the Veeam ONE server that monitors the backup server. For details, see [Integration with Veeam ONE](integration_one.md).
-
 * Backed Up Data — size of the data included in the backup increment.
 * Restore Point Size — size of the restore point.
 
@@ -115,4 +111,5 @@ You can export restore points details. To do this, click Export to and choose a 
 
 The file with exported data will be saved to the default download location on your computer.
 
+Page updated 2026-07-23
 

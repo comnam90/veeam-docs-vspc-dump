@@ -3,8 +3,8 @@ title: "Modifying Veeam Backup Agent Jobs"
 product: "vspc"
 doc_type: "provider_admin"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_admin/modify_agent_job.html"
-last_updated: "3/2/2026"
-product_version: "9.1.0.30636"
+last_updated: "2026"
+product_version: "9.3.0.35057"
 ---
 
 # Modifying Veeam Backup Agent Jobs
@@ -65,4 +65,5 @@ For details on backup job settings, see [Configuring Backup Policies](configure_
 
 1. Save changes.
 
+Page updated 2026-06-19
 
