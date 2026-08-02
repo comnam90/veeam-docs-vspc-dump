@@ -3,8 +3,8 @@ title: "Veeam Service Provider Console Management Capabilities"
 product: "vspc"
 doc_type: "provider_user"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_user/capability.html"
-last_updated: "10/25/2024"
-product_version: "9.1.0.30636"
+last_updated: "2026"
+product_version: "9.3.0.35057"
 ---
 
 # Veeam Service Provider Console Management Capabilities
@@ -17,9 +17,9 @@ Veeam Service Provider Console Management Capabilities
 | Functionality | Veeam Backup & Replication | Veeam backup agents Managed by Backup Server | Veeam backup agents Managed by Console | Veeam ONE | Veeam Backup for Microsoft 365 | Veeam Backup for AWS/Microsoft Azure/Google Cloud Managed by Veeam Cloud Connect | Veeam Backup for AWS/Microsoft Azure/Google Cloud Managed by Veeam Backup & Replication |
 | Deploy using Veeam Service Provider Console | N/A | N/A | Full | N/A | N/A | N/A | N/A |
 | Update using Veeam Service Provider Console | N/A | N/A | Full | N/A | N/A | N/A | N/A |
-| Job creation | N/A | N/A | Full | N/A | Full | Full | N/A |
+| Job creation | Full | Full | Full | N/A | Full | Full | N/A |
 | Job management | Full | Full | Full | N/A | Full | Full | Full |
-| Restore | N/A | N/A | Full | N/A | Full | Full | N/A |
+| Restore | Full | Full | Full | N/A | Full | Full | N/A |
 | Viewing and exporting data | Full | Full | Full | Full | Full | Full | Full |
 | Logging | Full | Full | Full | Full | Full | N/A | N/A |
 | Licensing | Full | Full | Full | Full | Full | Full | Full |
@@ -32,4 +32,5 @@ Veeam Service Provider Console Management Capabilities
 
 2 For Veeam Backup for Google Cloud, some REST API methods are in the Preview mode.
 
+Page updated 2026-07-27
 

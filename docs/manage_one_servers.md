@@ -3,8 +3,8 @@ title: "Managing Veeam ONE Servers"
 product: "vspc"
 doc_type: "provider_admin"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_admin/manage_one_servers.html"
-last_updated: "6/16/2025"
-product_version: "9.1.0.30636"
+last_updated: "2026"
+product_version: "9.3.0.35057"
 ---
 
 # Managing Veeam ONE Servers
@@ -17,7 +17,8 @@ In This Section
 * [Installing Veeam ONE Servers](one_install.md)
 * [Applying Patches to Veeam ONE Servers](one_patch.md)
 * [Upgrading Veeam ONE Servers](one_upgrade.md)
-* [Assigning Custom Tags to Veeam ONE Servers](one_assign_tag.md)
+* [Assigning Agent Labels to Veeam ONE Servers](one_assign_label.md)
 * [Resetting Veeam ONE Installation ID](one_reset_id.md)
 
+Page updated 2026-07-08
 

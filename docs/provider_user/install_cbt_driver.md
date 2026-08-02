@@ -3,8 +3,8 @@ title: "Managing CBT Driver"
 product: "vspc"
 doc_type: "provider_user"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_user/install_cbt_driver.html"
-last_updated: "6/16/2026"
-product_version: "9.2.1.33875"
+last_updated: "2026"
+product_version: "9.3.0.35057"
 ---
 
 # Managing CBT Driver
@@ -81,4 +81,5 @@ Alternatively, you can right-click the necessary Veeam backup agent, choose Back
 
 You can reboot the remote computer in Veeam Service Provider Console, as described in [Rebooting Remote Computers](reboot_remote_computers.md).
 
+Page updated 2026-07-31
 

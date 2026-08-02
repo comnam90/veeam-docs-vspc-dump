@@ -3,8 +3,8 @@ title: "Starting and Stopping Veeam Backup Agent Jobs"
 product: "vspc"
 doc_type: "provider_user"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_user/start_stop_agent_jobs.html"
-last_updated: "6/16/2026"
-product_version: "9.2.1.33875"
+last_updated: "2026"
+product_version: "9.3.0.35057"
 ---
 
 # Starting and Stopping Veeam Backup Agent Jobs
@@ -64,4 +64,5 @@ To stop specific Veeam backup agent jobs:
 
 Alternatively, you can right-click the necessary backup job and choose Actions > Stop.
 
+Page updated 2026-07-31
 

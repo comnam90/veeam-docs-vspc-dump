@@ -3,8 +3,8 @@ title: "Viewing and Exporting Discovery Results"
 product: "vspc"
 doc_type: "provider_user"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_user/view_discovery_results.html"
-last_updated: "6/16/2026"
-product_version: "9.2.1.33875"
+last_updated: "2026"
+product_version: "9.3.0.35057"
 ---
 
 # Viewing and Exporting Discovery Results
@@ -56,7 +56,7 @@ External Discovery means that a computer was not discovered with a discovery rul
 * Platform — computer platform type (Physical, Virtual, Cloud, Undefined).
 * Hostname — computer name.
 * Cloud Tenant — cloud tenant to which a computer belongs.
-* Tag — tag assigned to Veeam management agent.
+* Agent Label — label assigned to a Veeam Service Provider Console management agent.
 * Type — computer type.
 * Guest OS — guest OS installed on a computer.
 * Application — applications installed on a computer.
@@ -108,4 +108,5 @@ For details, see [Accessing Veeam Service Provider Console](access_vac.md).
 
 The file with exported data will be saved to the default download location on your computer.
 
+Page updated 2026-07-31
 

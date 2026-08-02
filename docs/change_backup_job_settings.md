@@ -3,8 +3,8 @@ title: "Configuring Backup Job Settings for Individual Computers"
 product: "vspc"
 doc_type: "provider_admin"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_admin/change_backup_job_settings.html"
-last_updated: "3/2/2026"
-product_version: "9.1.0.30636"
+last_updated: "2026"
+product_version: "9.3.0.35057"
 ---
 
 # Configuring Backup Job Settings for Individual Computers
@@ -58,4 +58,5 @@ Select this option to use an existing policy as a template for job configuration
 | Note: |
 | * When you create backup job configuration from scratch, some configuration steps may differ from steps available for backup policies. For example, at the Cloud Repository step, you can choose a specific cloud repository as a backup target. In backup policy settings, this possibility is not available.  * If you chose a cloud repository as a destination, make sure you specify credentials of the Veeam Cloud Connect tenant or subtenant account. The list of available cloud backup repositories may differ depending on specified credentials. |
 
+Page updated 2026-06-24
 

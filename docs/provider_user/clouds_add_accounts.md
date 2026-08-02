@@ -3,8 +3,8 @@ title: "Adding Accounts"
 product: "vspc"
 doc_type: "provider_user"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_user/clouds_add_accounts.html"
-last_updated: "6/16/2026"
-product_version: "9.2.1.33875"
+last_updated: "2026"
+product_version: "9.3.0.35057"
 ---
 
 # Adding Accounts
@@ -17,4 +17,5 @@ In plugin, you can add the following accounts for Veeam Backup for Public Clouds
 * [Google Cloud](clouds_google_accounts.md)
 * [Databases](clouds_database_accounts.md)
 
+Page updated 2026-07-31
 

@@ -1,16 +1,16 @@
 ---
-title: "Upgrading Veeam Backup & Replication Servers"
+title: "Upgrading Windows Veeam Backup & Replication Servers"
 product: "vspc"
 doc_type: "provider_admin"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_admin/vbr_upgrade.html"
-last_updated: "11/21/2025"
-product_version: "9.1.0.30636"
+last_updated: "2026"
+product_version: "9.3.0.35057"
 ---
 
-# Upgrading Veeam Backup & Replication Servers
+# Upgrading Windows Veeam Backup & Replication Servers
 
 
-In Veeam Service Provider Console, you can initiate upgrade of Veeam Backup & Replication on client or hosted computers without accessing the managed backup servers.
+In Veeam Service Provider Console, you can initiate upgrade of Windows Veeam Backup & Replication on client or hosted computers without accessing the managed backup servers.
 
 For details on upgrading servers in silent mode, see section [Upgrading Veeam Backup & Replication in Silent Mode](https://helpcenter.veeam.com/docs/backup/vsphere/upgrade_vbr_answer_file.html) of the Veeam Backup & Replication User Guide.
 
@@ -47,7 +47,7 @@ In addition to requirements listed in the Veeam Backup & Replication User Guide,
 |  |
 | --- |
 | Note: |
-| Upgrade is available from Veeam Backup & Replication version 11a or later to Veeam Backup & Replication version 12 or later. Veeam Service Provider Console does not support upgrade for Veeam Backup & Replication Community Edition. |
+| * Upgrade is available from Veeam Backup & Replication version 11a or later to Veeam Backup & Replication version 12 or later. * Veeam Service Provider Console does not support upgrade for Veeam Backup & Replication Community Edition. |
 
 Before You Begin
 
@@ -200,4 +200,5 @@ If you want to install VCSP Pulse license on the upgraded server, specify empty 
 
 Note that you must specify "1" in ACCEPT\_EULA, ACCEPT\_LICENSING\_POLICY, ACCEPT\_THIRDPARTY\_LICENSES and ACCEPT\_REQUIRED\_SOFTWARE parameters to proceed with the upgrade.
 
+Page updated 2026-07-16
 
