@@ -3,8 +3,8 @@ title: "Viewing and Exporting Triggered Alarms"
 product: "vspc"
 doc_type: "provider_user"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_user/view_alarm_details.html"
-last_updated: "6/16/2026"
-product_version: "9.2.1.33875"
+last_updated: "2026"
+product_version: "9.3.0.35057"
 ---
 
 # Viewing and Exporting Triggered Alarms
@@ -71,4 +71,5 @@ For resolved and acknowledged alarms, the alarm description includes name of the
 * Monitoring Platform — name of the monitoring platform where the alarm was triggered (Veeam ONE, Veeam Service Provider Console).
 * Comment — comment for alarm resolving or acknowledging.
 
+Page updated 2026-07-31
 
