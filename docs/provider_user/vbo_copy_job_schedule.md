@@ -3,8 +3,8 @@ title: "Step 3. Configure Backup Copy Schedule"
 product: "vspc"
 doc_type: "provider_user"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_user/vbo_copy_job_schedule.html"
-last_updated: "6/16/2026"
-product_version: "9.2.1.33875"
+last_updated: "2026"
+product_version: "9.3.0.35057"
 ---
 
 # Step 3. Configure Backup Copy Schedule
@@ -32,4 +32,5 @@ If the job exceeds the allowed window, it will be automatically terminated.
 
 [![Specify Job Schedule](images/vbo_copy_job_schedule.webp)](images/vbo_copy_job_schedule.webp "Specify Job Schedule")
 
+Page updated 2026-07-31
 
