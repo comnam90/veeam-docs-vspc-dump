@@ -3,8 +3,8 @@ title: "Managing Portal Users"
 product: "vspc"
 doc_type: "provider_admin"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_admin/manage_users.html"
-last_updated: "6/16/2026"
-product_version: "9.2.1.33875"
+last_updated: "2026"
+product_version: "9.3.0.35057"
 ---
 
 # Managing Portal Users
@@ -31,4 +31,5 @@ The Client Portal is a self-service area for companies that act as consumers of 
 
 In the Administrator Portal, you can create and manage users for client companies. For details, see [Managing Company Users](manage_tenant_users.md).
 
+Page updated 2026-07-31
 
