@@ -1,13 +1,13 @@
 ---
-title: "Connecting Veeam Backup & Replication Servers"
+title: "Connecting Hosted Veeam Backup & Replication Servers"
 product: "vspc"
 doc_type: "provider_admin"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_admin/vbr_connect_servers.html"
-last_updated: "8/25/2025"
-product_version: "9.1.0.30636"
+last_updated: "2026"
+product_version: "9.3.0.35057"
 ---
 
-# Connecting Veeam Backup & Replication Servers
+# Connecting Hosted Veeam Backup & Replication Servers
 
 
 To allow Veeam Service Provider Console to communicate with a hosted Veeam Backup & Replication or Veeam Backup Enterprise Manager server, you must configure a connection to this server.
@@ -21,4 +21,5 @@ In This Section
 * [Connecting Linux Veeam Backup & Replication Servers](vbr_connect_linux.md)
 * [Connecting Linux Veeam Backup Enterprise Manager Servers](vbr_connect_linux_em.md)
 
+Page updated 2026-05-26
 
