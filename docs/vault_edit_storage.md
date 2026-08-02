@@ -3,8 +3,8 @@ title: "Modifying Storage Vaults"
 product: "vspc"
 doc_type: "provider_admin"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_admin/vault_edit_storage.html"
-last_updated: "3/17/2026"
-product_version: "9.2.0.33215"
+last_updated: "2026"
+product_version: "9.3.0.35057"
 ---
 
 # Modifying Storage Vaults
@@ -27,6 +27,7 @@ To narrow down the list of vaults, you can search vaults by name, Veeam Service 
 
 * Subscription — search vaults by subscription name.
 * Status — limit the list of vaults by status (Healthy, Warning, Error, Information, All).
+* Platform — limit the list of vaults by platform (Microsoft Azure, Amazon Web Services).
 * Subscription type — limit the list of vaults by subscription type.
 * Quota enforcement — limit the list of vaults by hard quota enforcement (Enabled, Disabled).
 * Mode — limit the list of vaults by access mode (Read-Write, Read-Only).
@@ -38,4 +39,5 @@ Veeam Service Provider Console will open the Edit Storage Vault wizard.
 1. Modify quota settings for the storage vault as described in [Creating Storage Vaults](vault_create_storage.md#quota).
 2. Save changes.
 
+Page updated 2026-06-10
 
