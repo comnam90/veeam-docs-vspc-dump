@@ -3,8 +3,8 @@ title: "Updating Veeam Service Provider Console License"
 product: "vspc"
 doc_type: "provider_admin"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_admin/update_vac_license.html"
-last_updated: "6/16/2026"
-product_version: "9.2.1.33875"
+last_updated: "2026"
+product_version: "9.3.0.35057"
 ---
 
 # Updating Veeam Service Provider Console License
@@ -24,4 +24,5 @@ Both methods require that Veeam Service Provider Console has Internet connection
 | Tip: |
 | You can also update the license in the Veeam License Management Portal and install it in Veeam Service Provider Console to replace the expired license. However, this method is not covered in this guide. |
 
+Page updated 2026-07-31
 
