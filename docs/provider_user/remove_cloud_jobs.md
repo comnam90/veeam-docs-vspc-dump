@@ -3,8 +3,8 @@ title: "Removing Veeam Backup for Public Clouds Policies"
 product: "vspc"
 doc_type: "provider_user"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_user/remove_cloud_jobs.html"
-last_updated: "6/16/2026"
-product_version: "9.2.1.33875"
+last_updated: "2026"
+product_version: "9.3.0.35057"
 ---
 
 # Removing Veeam Backup for Public Clouds Policies
@@ -35,4 +35,5 @@ Alternatively, you can right-click the necessary policy and choose Remove.
 | Important! |
 | If you delete a backup policy from Veeam Service Provider Console, the policy will be automatically deleted from the Veeam Backup for Public Clouds appliance. |
 
+Page updated 2026-07-31
 
