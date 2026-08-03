@@ -3,8 +3,8 @@ title: "Managing Veeam Backup for Public Clouds"
 product: "vspc"
 doc_type: "provider_admin"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_admin/vb_cloud_jobs.html"
-last_updated: "10/22/2024"
-product_version: "9.1.0.30636"
+last_updated: "2026"
+product_version: "9.3.0.35057"
 ---
 
 # Managing Veeam Backup for Public Clouds
@@ -27,8 +27,6 @@ Before you start managing Veeam Backup for Public Clouds policies, make sure tha
 
 For details on connecting cloud appliances in Veeam Service Provider Console, see [Adding Veeam Backup for Amazon Web Services Appliances](clouds_add_aws.md), [Adding Veeam Backup for Microsoft Azure Appliances](clouds_add_azure.md) and [Adding Veeam Backup for Google Cloud Appliances](clouds_add_google.md). For details on modifying appliance settings, see [Modifying Appliances](clouds_edit_appliances.md).
 
-For details on verifying cloud appliance certificates, see [Verifying Appliances](clouds_verify_certificate.md).
-
 Required Privileges
 
 To perform this task, a user must have one of the following roles assigned: Portal Administrator, Site Administrator, Portal Operator.
@@ -46,4 +44,5 @@ In This Section
 * [Viewing and Exporting Protected Workload Details](export_cloud_workload_details.md)
 * [Viewing and Exporting Cloud Backup Appliance Details](export_cloud_appliance_details.md)
 
+Page updated 2026-07-27
 
