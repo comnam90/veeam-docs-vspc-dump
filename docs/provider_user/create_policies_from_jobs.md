@@ -3,8 +3,8 @@ title: "Creating Backup Policies from Backup Job Configurations"
 product: "vspc"
 doc_type: "provider_user"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_user/create_policies_from_jobs.html"
-last_updated: "6/16/2026"
-product_version: "9.2.1.33875"
+last_updated: "2026"
+product_version: "9.3.0.35057"
 ---
 
 # Creating Backup Policies from Backup Job Configurations
@@ -47,4 +47,5 @@ The value in the Backup Policy column will change to the created policy name.
 
 * If you want the backup policy type to remain Custom, click No.
 
+Page updated 2026-08-03
 

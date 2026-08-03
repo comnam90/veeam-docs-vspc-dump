@@ -3,8 +3,8 @@ title: "Removing Storage Vaults"
 product: "vspc"
 doc_type: "provider_admin"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_admin/vault_remove_storage.html"
-last_updated: "3/17/2026"
-product_version: "9.2.0.33215"
+last_updated: "2026"
+product_version: "9.3.0.35057"
 ---
 
 # Removing Storage Vaults
@@ -27,6 +27,7 @@ To narrow down the list of vaults, you can search vaults by name, Veeam Service 
 
 * Subscription — search vaults by subscription name.
 * Status — limit the list of vaults by status (Healthy, Warning, Error, Information, All).
+* Platform — limit the list of vaults by platform (Microsoft Azure, Amazon Web Services).
 * Subscription type — limit the list of vaults by subscription type.
 * Quota enforcement — limit the list of vaults by hard quota enforcement (Enabled, Disabled).
 
@@ -37,4 +38,5 @@ To narrow down the list of vaults, you can search vaults by name, Veeam Service 
 
 After you remove a storage vault, all jobs targeted to this vault will fail automatically. Note that removing a storage vault can take a considerable amount of time.
 
+Page updated 2026-07-27
 

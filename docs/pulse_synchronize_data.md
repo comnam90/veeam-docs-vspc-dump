@@ -3,8 +3,8 @@ title: "Synchronizing Data"
 product: "vspc"
 doc_type: "provider_admin"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_admin/pulse_synchronize_data.html"
-last_updated: "6/16/2026"
-product_version: "9.2.1.33875"
+last_updated: "2026"
+product_version: "9.3.0.35057"
 ---
 
 # Synchronizing Data
@@ -26,4 +26,5 @@ For details, see [Accessing Veeam Service Provider Console](access_vac.md).
 
 Plugin will synchronize all data between Veeam Service Provider Console and VCSP Pulse for your company and all resellers who have configured VCSP Pulse integration.
 
+Page updated 2026-08-03
 

@@ -3,8 +3,8 @@ title: "Upgrading Veeam Backup Agents"
 product: "vspc"
 doc_type: "provider_user"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_user/update_backup_agents.html"
-last_updated: "6/16/2026"
-product_version: "9.2.1.33875"
+last_updated: "2026"
+product_version: "9.3.0.35057"
 ---
 
 # Upgrading Veeam Backup Agents
@@ -49,4 +49,5 @@ Veeam Service Provider Console offers the following methods for upgrading Veeam 
 * [You can upgrade Veeam backup agents from the Veeam Installation Server](update_backup_agents_from_web.md)
 * [You can upgrade Veeam backup agents in the offline mode](update_backup_agents_offline.md)
 
+Page updated 2026-08-03
 

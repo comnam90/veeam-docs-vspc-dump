@@ -3,8 +3,8 @@ title: "Managing Veeam Backup for Microsoft 365"
 product: "vspc"
 doc_type: "provider_user"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_user/manage_vbo_servers.html"
-last_updated: "4/23/2026"
-product_version: "9.2.0.33215"
+last_updated: "2026"
+product_version: "9.3.0.35057"
 ---
 
 # Managing Veeam Backup for Microsoft 365
@@ -44,4 +44,5 @@ To perform this task, a user must have one of the following roles assigned: Comp
 
 Location User can only view and export Veeam Backup for Microsoft 365 jobs, servers and protected workloads details.
 
+Page updated 2026-07-23
 

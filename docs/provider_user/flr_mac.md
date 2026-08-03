@@ -3,8 +3,8 @@ title: "Restoring Mac Files"
 product: "vspc"
 doc_type: "provider_user"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_user/flr_mac.html"
-last_updated: "6/16/2026"
-product_version: "9.2.1.33875"
+last_updated: "2026"
+product_version: "9.3.0.35057"
 ---
 
 # Restoring Mac Files
@@ -21,4 +21,5 @@ To restore backed up files and folders, perform the following steps:
 3. [Perform the restore action](flr_perform_restore_mac.md).
 4. [Review restored objects and restore session details](flr_audit_mac.md).
 
+Page updated 2026-08-03
 

@@ -3,8 +3,8 @@ title: "Working with Triggered Alarms"
 product: "vspc"
 doc_type: "provider_user"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_user/view_triggered_alarms.html"
-last_updated: "6/16/2026"
-product_version: "9.2.1.33875"
+last_updated: "2026"
+product_version: "9.3.0.35057"
 ---
 
 # Working with Triggered Alarms
@@ -19,4 +19,5 @@ In This Section
 * [Acknowledging Alarms](acknowledge_alarms.md)
 * [Deleting Alarms](delete_alarms.md)
 
+Page updated 2026-08-03
 

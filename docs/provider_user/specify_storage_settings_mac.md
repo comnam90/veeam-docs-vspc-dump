@@ -3,8 +3,8 @@ title: "Step 6. Specify Local Storage Settings"
 product: "vspc"
 doc_type: "provider_user"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_user/specify_storage_settings_mac.html"
-last_updated: "6/16/2026"
-product_version: "9.2.1.33875"
+last_updated: "2026"
+product_version: "9.3.0.35057"
 ---
 
 # Step 6. Specify Local Storage Settings
@@ -48,4 +48,5 @@ For details, see [Specify Advanced Job Settings](specify_advanced_job_settings_m
 
 [![Specify Local Storage Settings](images/job_template_local_storage_mac.webp)](images/job_template_local_storage_mac.webp "Specify Local Storage Settings")
 
+Page updated 2026-08-03
 

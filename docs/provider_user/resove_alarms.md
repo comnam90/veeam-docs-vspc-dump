@@ -3,8 +3,8 @@ title: "Resolving Alarms"
 product: "vspc"
 doc_type: "provider_user"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_user/resove_alarms.html"
-last_updated: "6/16/2026"
-product_version: "9.2.1.33875"
+last_updated: "2026"
+product_version: "9.3.0.35057"
 ---
 
 # Resolving Alarms
@@ -62,4 +62,5 @@ When you resolve Veeam ONE alarms in Veeam Service Provider Console, these alarm
 
 The specified alarm resolution comment will be available in the list of alarm status changes. To view the comment, click the N. of Repeats link for the triggered alarm, and then click the Comment link for the necessary status change. For details on viewing alarms, see [Viewing and Exporting Triggered Alarms](view_alarm_details.md).
 
+Page updated 2026-08-03
 
