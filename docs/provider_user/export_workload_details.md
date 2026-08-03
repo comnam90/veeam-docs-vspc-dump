@@ -3,8 +3,8 @@ title: "Viewing and Exporting Protected Workload Details"
 product: "vspc"
 doc_type: "provider_user"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_user/export_workload_details.html"
-last_updated: "6/16/2026"
-product_version: "9.2.1.33875"
+last_updated: "2026"
+product_version: "9.3.0.35057"
 ---
 
 # Viewing and Exporting Protected Workload Details
@@ -23,4 +23,5 @@ To perform this task, a user must have one of the following roles assigned: Comp
 
 Subtenant user can view and export only details on protected file shares and protected computers managed by Veeam Backup & Replication.
 
+Page updated 2026-08-03
 
