@@ -3,8 +3,8 @@ title: "Alarms"
 product: "vspc"
 doc_type: "provider_user"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_user/appendix_alarms.html"
-last_updated: "3/2/2026"
-product_version: "9.2.0.33215"
+last_updated: "2026"
+product_version: "9.3.0.35057"
 ---
 
 # Alarms
@@ -82,6 +82,7 @@ Alarms
 | Scale-out backup repository offload session state | This alarm checks whether a scale-out backup repository offload, download, archiving, or retrieval data transfer session failed or finished with a warning. | Job | Yes |
 | Server agent backups stored in cloud repository | This alarm checks whether the number of server agent backups stored in a cloud repository exceeds the maximum allowed limit. | Cloud repository | Yes |
 | SureBackup job session state | This alarm checks whether one or more verification checks specified in the SureBackup job failed. | VM job (SureBackup) | Yes |
+| Veeam Backup & Replication health check session state | This alarm checks whether a Veeam Backup & Replication health check session failed or finished with a warning. | Job | Yes |
 | Veeam Backup & Replication version is out-of-date | This alarm checks whether Veeam Service Provider Console no longer supports Veeam Backup & Replication or Veeam Cloud Connect server version and the server requires upgrade. | Backup server | Yes |
 | User cloud storage quota | This alarm tracks whether a user is running out of space on a cloud repository. | User | Yes |
 | Veeam Vault storage quota | This alarm checks whether a Veeam Data Cloud Vault tenant is running out of space on a storage vault. | Company | Yes |
@@ -98,4 +99,5 @@ Alarms
 | WAN accelerator version is out-of-date | This alarm checks whether the version of a WAN accelerator matches the version of Veeam Backup & Replication installed on a backup server. | WAN accelerator | Yes |
 | Workstation agent backups stored in cloud repository | This alarm checks whether the number of workstation agent backups stored in a cloud repository exceeds the maximum allowed limit. | Cloud repository | Yes |
 
+Page updated 2026-06-03
 
