@@ -3,8 +3,8 @@ title: "Viewing Backup Reports"
 product: "vspc"
 doc_type: "provider_user"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_user/view_backup_report.html"
-last_updated: "6/16/2026"
-product_version: "9.2.1.33875"
+last_updated: "2026"
+product_version: "9.3.0.35057"
 ---
 
 # Viewing Backup Reports
@@ -51,4 +51,5 @@ In Veeam Service Provider Console you can view the following backup reports:
 * [Protected Microsoft 365 Objects](vbo_sla_compliance_report.md)
 * [Protected Cloud Networks](protected_networks_report.md)
 
+Page updated 2026-08-03
 
