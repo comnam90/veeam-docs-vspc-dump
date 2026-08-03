@@ -3,8 +3,8 @@ title: "Protected Microsoft 365 Objects Backup Report"
 product: "vspc"
 doc_type: "provider_user"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_user/vbo_sla_compliance_report.html"
-last_updated: "6/16/2026"
-product_version: "9.2.1.33875"
+last_updated: "2026"
+product_version: "9.3.0.35057"
 ---
 
 # Protected Microsoft 365 Objects Backup Report
@@ -23,4 +23,5 @@ The Protected Microsoft 365 Objects report analyzes the efficiency of Microsoft 
 [![Protected Microsoft 365 Objects Report](images/generated_protected_vbo_report.webp)](images/generated_protected_vbo_report.webp "Protected Microsoft 365 Objects Report")
 [![Protected Microsoft 365 Objects Report](images/generated_protected_vbo_report_table.webp)](images/generated_protected_vbo_report_table.webp "Protected Microsoft 365 Objects Report")
 
+Page updated 2026-08-03
 
