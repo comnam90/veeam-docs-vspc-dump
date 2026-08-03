@@ -3,8 +3,8 @@ title: "Step 12. Specify Advanced Job Settings"
 product: "vspc"
 doc_type: "provider_user"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_user/specify_advanced_job_settings_mac.html"
-last_updated: "6/16/2026"
-product_version: "9.2.1.33875"
+last_updated: "2026"
+product_version: "9.3.0.35057"
 ---
 
 # Step 12. Specify Advanced Job Settings
@@ -86,4 +86,5 @@ For details on encryption, see section [Data Encryption](https://helpcenter.veea
 
 [![Specify Advanced Storage Settings](images/advanced_settings_storage_mac.webp)](images/advanced_settings_storage_mac.webp "Specify Advanced Storage Settings")
 
+Page updated 2026-08-03
 
