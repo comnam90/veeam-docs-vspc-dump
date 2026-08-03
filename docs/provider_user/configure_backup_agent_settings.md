@@ -3,8 +3,8 @@ title: "Configuring Global Settings for Veeam Agent for Microsoft Windows"
 product: "vspc"
 doc_type: "provider_user"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_user/configure_backup_agent_settings.html"
-last_updated: "6/16/2026"
-product_version: "9.2.1.33875"
+last_updated: "2026"
+product_version: "9.3.0.35057"
 ---
 
 # Configuring Global Settings for Veeam Agent for Microsoft Windows
@@ -70,4 +70,5 @@ After you save changes, the specified global settings will be propagated to sele
 
 [![Configure Global Settings](images/global_settings.webp)](images/global_settings.webp "Configure Global Settings")
 
+Page updated 2026-08-03
 
