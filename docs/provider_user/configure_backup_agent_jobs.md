@@ -3,8 +3,8 @@ title: "Configuring Backup Job Settings"
 product: "vspc"
 doc_type: "provider_user"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_user/configure_backup_agent_jobs.html"
-last_updated: "6/16/2026"
-product_version: "9.2.1.33875"
+last_updated: "2026"
+product_version: "9.3.0.35057"
 ---
 
 # Configuring Backup Job Settings
@@ -22,4 +22,5 @@ Backup policies are saved templates that describe backup job configuration, and 
 
 You can use this method if you need to configure a backup job on a single computer. You can configure backup job from predefined template or from scratch.
 
+Page updated 2026-08-03
 
