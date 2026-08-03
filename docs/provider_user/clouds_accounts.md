@@ -3,8 +3,8 @@ title: "Managing Veeam Backup for Public Clouds Accounts"
 product: "vspc"
 doc_type: "provider_user"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_user/clouds_accounts.html"
-last_updated: "6/16/2026"
-product_version: "9.2.1.33875"
+last_updated: "2026"
+product_version: "9.3.0.35057"
 ---
 
 # Managing Veeam Backup for Public Clouds Accounts
@@ -21,4 +21,5 @@ In This Section
 * [Removing Accounts](clouds_remove_accounts.md)
 * [Viewing and Exporting Account Details](clouds_view_accounts.md)
 
+Page updated 2026-08-03
 
