@@ -3,8 +3,8 @@ title: "Mapping Vault Tenants"
 product: "vspc"
 doc_type: "provider_admin"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_admin/vault_tenant_mapping.html"
-last_updated: "3/20/2026"
-product_version: "9.2.0.33215"
+last_updated: "2026"
+product_version: "9.3.0.35057"
 ---
 
 # Mapping Vault Tenants
@@ -61,6 +61,7 @@ To narrow down the list of tenants, you can search tenants by name, Veeam Servic
 * Status — limit the list of tenants by tenant status (Healthy, Warning, Error, Information, All).
 * Subscription type — limit the list of tenants by subscription type.
 * Mapping status — limit the list of tenants by mapping status (Mapped, Not mapped).
+* Platform — limit the list of tenants by platform (Microsoft Azure, Amazon Web Services).
 
 1. At the top of the list, click Map to.
 2. In the Company Mapping window, select the necessary company and click Map.
@@ -69,4 +70,5 @@ To narrow down the list of tenants, you can search tenants by name, Veeam Servic
 
 1. Repeat steps 7–9 for all tenants you want to map.
 
+Page updated 2026-06-10
 
