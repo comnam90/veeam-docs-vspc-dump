@@ -3,8 +3,8 @@ title: "Accessing Veeam Backup for Public Clouds Portals"
 product: "vspc"
 doc_type: "provider_admin"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_admin/clouds_access_ui.html"
-last_updated: "7/31/2025"
-product_version: "9.1.0.30636"
+last_updated: "2026"
+product_version: "9.3.0.35057"
 ---
 
 # Accessing Veeam Backup for Public Clouds Portals
@@ -14,10 +14,9 @@ You can access Veeam Backup for Amazon Web Services, Veeam Backup for Microsoft 
 
 Prerequisites
 
-Before you start working with repositories, make sure that:
+Before you access a web portal, make sure that you have configured guest OS credentials for the appliance whose web portal you want to access.
 
-* You have approved security certificate for the appliance whose web portal you want to access. For details, see [Verifying Appliances](clouds_verify_certificate.md).
-* You have configured guest OS credentials for the appliance whose web portal you want to access. You can configure guest OS accounts credentials as a part of appliance deployment process or by modifying connected appliance settings. For details on creating new guest OS accounts, see [Adding Guest OS Accounts](clouds_guest_accounts.md). For details on modifying appliance settings, see [Modifying Appliances](clouds_edit_appliances.md).
+You can configure guest OS accounts credentials as part of the appliance deployment process or by modifying connected appliance settings.For details on creating new guest OS accounts, see [Adding Guest OS Accounts](clouds_guest_accounts.md). For details on modifying appliance settings, see [Modifying Appliances](clouds_edit_appliances.md).
 
 Accessing Veeam Backup for Public Clouds Portal
 
@@ -44,4 +43,5 @@ For details on working with Veeam Backup for Veeam Backup for Public Clouds port
 * [Veeam Backup for Microsoft Azure User Guide](https://helpcenter.veeam.com/docs/vbazure/guide/overview.html)
 * [Veeam Backup for Google Cloud User Guide](https://helpcenter.veeam.com/docs/vbgc/guide/welcome.html)
 
+Page updated 2026-06-11
 
