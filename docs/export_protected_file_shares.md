@@ -3,8 +3,8 @@ title: "File Shares"
 product: "vspc"
 doc_type: "provider_admin"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_admin/export_protected_file_shares.html"
-last_updated: "8/15/2025"
-product_version: "9.1.0.30636"
+last_updated: "2026"
+product_version: "9.3.0.35057"
 ---
 
 # File Shares
@@ -46,6 +46,9 @@ You can click this property to view the list of backed up items and applied mask
 
 * Job — name of a data protection job.
 * Backup Server — name of a backup server on which backup was created.
+
+* Malware State — antivirus scan result of the restore point.
+
 * Backup Size — size of files stored in backup repository.
 * Archive Size — size of files stored in archive repository.
 * Total Backup Size — total size of backup files in backup and archive repositories.
@@ -61,4 +64,5 @@ You can click this property to view the list of backed up items and applied mask
 * Location — name of a location to which a file share server belongs.
 * Archive Repository — name of an archive repository.
 
+Page updated 2026-07-23
 
