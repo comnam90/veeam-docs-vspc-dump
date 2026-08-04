@@ -3,8 +3,8 @@ title: "Step 4. Choose Backup Mode"
 product: "vspc"
 doc_type: "provider_user"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_user/choose_backup_mode.html"
-last_updated: "6/16/2026"
-product_version: "9.2.1.33875"
+last_updated: "2026"
+product_version: "9.3.0.35057"
 ---
 
 # Step 4. Choose Backup Mode
@@ -26,4 +26,5 @@ If you want to include in the backup one or more external USB drives, select the
 
 [![Choose Backup Mode](images/job_template_backup_mode.webp)](images/job_template_backup_mode.webp "Choose Backup Mode")
 
+Page updated 2026-08-04
 
