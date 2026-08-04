@@ -3,8 +3,8 @@ title: "Modifying Backup Report Configuration"
 product: "vspc"
 doc_type: "provider_admin"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_admin/modify_backup_report_configuration.html"
-last_updated: "6/16/2026"
-product_version: "9.2.1.33875"
+last_updated: "2026"
+product_version: "9.3.0.35057"
 ---
 
 # Modifying Backup Report Configuration
@@ -36,4 +36,5 @@ You can modify all report configuration settings except the report type and comp
 
 1. Save changes.
 
+Page updated 2026-08-04
 
