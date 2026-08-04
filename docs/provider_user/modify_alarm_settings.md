@@ -3,8 +3,8 @@ title: "Modifying Alarm Settings"
 product: "vspc"
 doc_type: "provider_user"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_user/modify_alarm_settings.html"
-last_updated: "4/17/2026"
-product_version: "9.2.0.33215"
+last_updated: "2026"
+product_version: "9.3.0.35057"
 ---
 
 # Modifying Alarm Settings
@@ -90,10 +90,12 @@ Step 3. Specify Alarm Response Actions
 
 At the Actions step of the wizard, specify actions that must be performed when a new alarm is triggered, or when the status of an existing alarm changes.
 
-Veeam Service Provider Console supports two types of response actions:
+Veeam Service Provider Console supports the following response actions:
 
-* You can send an email notification to a specified email address
-* You can run a custom script
+* You can send an [email notification](#response_email) to a specified email address.
+* You can run a [custom script](#response_script).
+
+* You can send notifications through a [webhook](#response_webhook).
 
 You can modify the default alarm response action, or add new actions.
 
@@ -146,12 +148,78 @@ You can also provide the following variables separated by spaces: %AlarmName%, %
 
 [![Customize Alarm Response Actions](images/modify_alarm_actions.webp)](images/modify_alarm_actions.webp "Customize Alarm Response Actions")
 
-Step 4. Save Alarm Settings
+Sending Alarm Notifications Through a Webhook
 
-At the Knowledge Base step of the wizard, click Finish to save alarm settings.
+You can add an alarm action that will send a notification, for example, a Microsoft Teams message through a webhook when a new alarm is triggered, or when the alarm status changes.
+
+To add a webhook:
+
+1. At the top left corner of the wizard, click Add.
+2. In the Action field, choose Send webhook notification.
+3. In the Condition field, choose an alarm state that must trigger the response action:
+
+* Any state — select this option if a notification must be sent every time when the alarm status changes to Error, Warning or Info, or when a new alarm with one of these statuses is triggered.
+* Errors and warnings — select this option if a notification must be sent every time when the alarm status changes to Error or Warning, or when a new alarm with one of these statuses is triggered.
+* Errors only — select this option if a notification must be sent every time when the alarm status changes to Error, or when a new alarm with this status is triggered.
+
+1. In the Webhooks field, click Configure.
+
+Veeam Service Provider Console will open the Webhooks window.
+
+1. Select one or more webhooks from the list.
+
+For details on creating a new webhook, see [Configuring Webhooks](#configure_webhook).
+
+1. Click Apply.
+
+[![Customize Alarm Response Actions](images/modify_alarm_actions_webhook.webp)](images/modify_alarm_actions_webhook.webp "Customize Alarm Response Actions")
+
+Configuring Webhooks
+
+To configure a webhook:
+
+1. In the Webhooks window, click Add.
+
+Veeam Service Provider Console will open the Add Webhook window.
+
+1. In the Add Webhook window, specify details for the webhook:
+
+* In the Name field, specify a friendly webhook name.
+* In the URL field, specify the URL for the webhook endpoint.
+* From the Authentication type drop-down list, select the method of authentication (None, Basic authentication, Bearer token).
+
+Note that you will not be able to edit this field if you configured the webhook using REST API and set the method of authentication to Custom Header.
+
+* If you have selected basic or bearer token authentication, specify the authentication secret in the Authentication secret field.
+
+* In the Timeout field, specify the request timeout in seconds.
+* In the Description field, add a description for the webhook.
+* [Optional] To always accept the TLS certificate of the Veeam Service Provider Console server without validation, enable the Skip certificate validation option.
+
+[![Configure Webhook](images/configure_webhook.webp)](images/configure_webhook.webp "Configure Webhook")
+
+1. Click Add.
+
+Step 4. Specify Alarm Schedule
+
+At the Schedule step of the wizard, configure the alarm schedule:
+
+* From the Days drop-down list, select the days on which the alarm will be enabled (Every day, On weekdays, On these days).
+* From the Time zone drop-down list, select the time zone for the schedule.
+
+[![Customize Alarm Schedule](images/modify_alarm_schedule.webp)](images/modify_alarm_schedule.webp "Customize Alarm Schedule")
+
+Step 5. Save Alarm Settings
+
+At the Knowledge Base step of the wizard, in the Notes field, you can add notes specific to the alarm.
+
+Click Finish to save alarm settings.
+
+[![Save Alarm Settings](images/modify_alarm_ks.webp)](images/modify_alarm_ks.webp "Save Alarm Settings")
 
 In This Section
 
 [Modifying Multiple Alarms](modify_multiple_alarms.md)
 
+Page updated 2026-07-03
 
