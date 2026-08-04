@@ -3,8 +3,8 @@ title: "Managing Veeam ONE"
 product: "vspc"
 doc_type: "provider_admin"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_admin/manage_one.html"
-last_updated: "4/27/2026"
-product_version: "9.2.0.33215"
+last_updated: "2026"
+product_version: "9.3.0.35057"
 ---
 
 # Managing Veeam ONE
@@ -35,4 +35,5 @@ Read-only Users can only view and export Veeam ONE server details.
 
 Portal Operators cannot connect Veeam ONE servers in Veeam ONE plugin for Veeam Service Provider Console.
 
+Page updated 2026-07-23
 
