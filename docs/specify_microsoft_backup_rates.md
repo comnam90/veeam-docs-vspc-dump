@@ -3,8 +3,8 @@ title: "Step 7. Specify Rates for Microsoft 365 Services"
 product: "vspc"
 doc_type: "provider_admin"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_admin/specify_microsoft_backup_rates.html"
-last_updated: "10/14/2025"
-product_version: "9.1.0.30636"
+last_updated: "2026"
+product_version: "9.3.0.35057"
 ---
 
 # Step 7. Specify Rates for Microsoft 365 Services
@@ -23,7 +23,7 @@ For details on chargeable services, see [Services](services.md#vbo).
 
 For each type of provided services, you can specify the number of users that will be managed free of charge:
 
-1. Under the required services tab, click Advanced settings.
+1. On the Remote Services or Hosted Services tab, click Advanced settings.
 2. In the Subscription users and Educational users fields, specify the number of users for which you will not apply charges.
 3. Click Apply.
 
@@ -33,7 +33,7 @@ Configuring Charging Model
 
 For each type of provided services, you can select a charging model for the backup storage:
 
-1. On the required services tab, set the Separate billing for storage toggle to On.
+1. On the Remote Services or Hosted Services tab, set the Separate billing for storage toggle to On.
 2. Click Configure.
 3. In the Settings window, specify the charging model for the Microsoft 365 repository storage:
 
@@ -54,4 +54,5 @@ For a description of chargeable services, see [Services](services.md#vbo).
 
 [![Specify Storage Settings](images/subscription_plan_microsoft_configure.webp)](images/subscription_plan_microsoft_configure.webp "Specify Storage Settings")
 
+Page updated 2026-06-25
 
