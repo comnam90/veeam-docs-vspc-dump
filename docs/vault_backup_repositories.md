@@ -3,8 +3,8 @@ title: "Managing Backup Repositories"
 product: "vspc"
 doc_type: "provider_admin"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_admin/vault_backup_repositories.html"
-last_updated: "3/18/2026"
-product_version: "9.2.0.33215"
+last_updated: "2026"
+product_version: "9.3.0.35057"
 ---
 
 # Managing Backup Repositories
@@ -31,4 +31,5 @@ In This Section
 * [Modifying Backup Repositories](vault_edit_repository.md)
 * [Removing Backup Repositories](vault_remove_repository.md)
 
+Page updated 2026-06-04
 

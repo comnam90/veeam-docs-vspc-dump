@@ -3,8 +3,8 @@ title: "Accessing Remote PowerShell Console"
 product: "vspc"
 doc_type: "provider_admin"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_admin/access_ps.html"
-last_updated: "1/27/2026"
-product_version: "9.2.0.33215"
+last_updated: "2026"
+product_version: "9.3.0.35057"
 ---
 
 # Accessing Remote PowerShell Console
@@ -63,4 +63,5 @@ The new web browser tab will open.
 
 1. In the Login Window, specify credentials of a Veeam Backup & Replication server user and click Login.
 
+Page updated 2026-07-23
 

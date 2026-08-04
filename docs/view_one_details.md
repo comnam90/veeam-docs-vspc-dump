@@ -3,8 +3,8 @@ title: "Viewing and Exporting Veeam ONE Server Details"
 product: "vspc"
 doc_type: "provider_admin"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_admin/view_one_details.html"
-last_updated: "11/21/2025"
-product_version: "9.1.0.30636"
+last_updated: "2026"
+product_version: "9.3.0.35057"
 ---
 
 # Viewing and Exporting Veeam ONE Server Details
@@ -53,7 +53,8 @@ Each Veeam ONE server in the list is described with a set of properties. By defa
 
 * Update Status — status of the Veeam ONE patching or upgrading task.
 * Server Version — version of a Veeam ONE server.
-* Tag — tag assigned to a Veeam ONE server.
+* Agent Label — public label assigned to a Veeam Service Provider Console management agent deployed on the Veeam ONE server.
+* Label — provider label assigned to a Veeam Service Provider Console management agent deployed on the Veeam ONE server.
 * Alarms Data Collection — status of the alarms synchronization between Veeam ONE server and Veeam Service Provider Console (Enabled, Disabled, Error).
 * Last Heartbeat — time period since a Veeam Service Provider Console management agent sent the latest heartbeat to Veeam Service Provider Console.
 * Management Agent Status — Veeam Service Provider Console management agent status (Healthy, Warning, Error).
@@ -72,4 +73,5 @@ You can click a link in the Scheduled Updates column to reschedule the task, sta
 * IP Address — IP address of a computer on which Veeam ONE server is deployed.
 * [For Portal Administrator] Description — description of a Veeam ONE server.
 
+Page updated 2026-07-13
 

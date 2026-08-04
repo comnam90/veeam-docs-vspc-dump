@@ -3,8 +3,8 @@ title: "Configuring Email Notifications About Discovery Results"
 product: "vspc"
 doc_type: "provider_admin"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_admin/configure_discovery_notification.html"
-last_updated: "6/16/2026"
-product_version: "9.2.1.33875"
+last_updated: "2026"
+product_version: "9.3.0.35057"
 ---
 
 # Configuring Email Notifications About Discovery Results
@@ -73,4 +73,5 @@ The following image illustrates how a notification about discovery results looks
 
 [![Discovery Notification](images/discovery_notification.webp)](images/discovery_notification.webp "Discovery Notification")
 
+Page updated 2026-08-04
 

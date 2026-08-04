@@ -3,8 +3,8 @@ title: "Performing File-Level Restore"
 product: "vspc"
 doc_type: "provider_user"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_user/flr.html"
-last_updated: "6/16/2026"
-product_version: "9.2.1.33875"
+last_updated: "2026"
+product_version: "9.3.0.35057"
 ---
 
 # Performing File-Level Restore
@@ -25,4 +25,5 @@ In This Section
 * [Restoring Linux Files](flr_linux.md)
 * [Restoring Mac Files](flr_mac.md)
 
+Page updated 2026-08-04
 

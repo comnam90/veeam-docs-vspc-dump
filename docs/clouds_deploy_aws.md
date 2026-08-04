@@ -3,8 +3,8 @@ title: "Deploying New Veeam Backup for AWS Appliances"
 product: "vspc"
 doc_type: "provider_admin"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_admin/clouds_deploy_aws.html"
-last_updated: "8/19/2025"
-product_version: "9.1.0.30636"
+last_updated: "2026"
+product_version: "9.3.0.35057"
 ---
 
 # Deploying New Veeam Backup for AWS Appliances
@@ -124,4 +124,5 @@ If deployment was successful, the Deployment Status status must be Success.
 
 If the appliance was connected successfully but the Deployment Status status is Error, click Clear Logs to update the status.
 
+Page updated 2026-07-30
 

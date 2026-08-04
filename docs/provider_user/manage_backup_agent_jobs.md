@@ -3,8 +3,8 @@ title: "Managing Veeam Backup Agent Jobs"
 product: "vspc"
 doc_type: "provider_user"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_user/manage_backup_agent_jobs.html"
-last_updated: "6/16/2026"
-product_version: "9.2.1.33875"
+last_updated: "2026"
+product_version: "9.3.0.35057"
 ---
 
 # Managing Veeam Backup Agent Jobs
@@ -25,4 +25,5 @@ In This Section
 
 * [Viewing and Exporting Managed Veeam Backup Agent Job Details](export_backup_agent_job_details.md)
 
+Page updated 2026-08-04
 

@@ -3,8 +3,8 @@ title: "Connecting Veeam Backup & Replication Servers"
 product: "vspc"
 doc_type: "provider_user"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_user/connect_backup_servers.html"
-last_updated: "6/16/2026"
-product_version: "9.2.1.33875"
+last_updated: "2026"
+product_version: "9.3.0.35057"
 ---
 
 # Connecting Veeam Backup & Replication Servers
@@ -14,7 +14,7 @@ To manage Veeam Backup & Replication or Veeam Backup Enterprise Manager servers 
 
 When you connect a Veeam Backup & Replication or Veeam Backup Enterprise Manager server to Veeam Service Provider Console, a Veeam Service Provider Console management agent is deployed on this server. The management agent is responsible for transmitting commands from Veeam Service Provider Console to the backup server, performing management operations, collecting data from Veeam Backup & Replication and communicating it back to Veeam Service Provider Console. If Veeam ONE and Veeam Backup for Microsoft 365 servers are deployed on the same machine where Veeam Backup & Replication or Veeam Backup Enterprise Manager server is deployed, Veeam Service Provider Console management agent will collect data from all discovered products.
 
-To install Veeam Service Provider Console management agents on Windows servers, you can run discovery of computers in client or hosted infrastructure. Management agents will be automatically installed on all discovered computers, including computers hosting Veeam Backup & Replication servers. For details on configuring discovery rules, see [Configuring Windows Discovery Rules](discovery_windows.md).
+To install Veeam Service Provider Console management agents on Windows servers, you can run discovery of computers in managed infrastructure. Management agents will be automatically installed on all discovered computers, including computers hosting Veeam Backup & Replication servers. For details on configuring discovery rules, see [Configuring Windows Discovery Rules](discovery_windows.md).
 
 |  |
 | --- |
@@ -102,4 +102,5 @@ The management agent on the Veeam Backup Enterprise Manager server must be deplo
 | Note: |
 | You do not need to install the management agent if Veeam Backup Enterprise Manager is co-installed with a managed Veeam Backup & Replication. Veeam Service Provider Console will manage both products trough a single management agent. |
 
+Page updated 2026-08-04
 
