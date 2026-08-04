@@ -3,8 +3,8 @@ title: "Uninstalling Management Agents"
 product: "vspc"
 doc_type: "provider_user"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_user/delete_management_agents.html"
-last_updated: "6/16/2026"
-product_version: "9.2.1.33875"
+last_updated: "2026"
+product_version: "9.3.0.35057"
 ---
 
 # Uninstalling Management Agents
@@ -95,4 +95,5 @@ Alternatively, you can right-click the necessary Veeam Backup for Microsoft 365 
 
 1. In the displayed window, click Yes to confirm management agent removal.
 
+Page updated 2026-08-04
 
