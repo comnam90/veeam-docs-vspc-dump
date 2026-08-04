@@ -3,8 +3,8 @@ title: "Step 1. Launch New vSphere Backup Job Wizard"
 product: "vspc"
 doc_type: "provider_admin"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_admin/vbr_job_launch_wizard.html"
-last_updated: "2/3/2026"
-product_version: "9.2.0.33215"
+last_updated: "2026"
+product_version: "9.3.0.35057"
 ---
 
 # Step 1. Launch New vSphere Backup Job Wizard
@@ -26,7 +26,7 @@ Veeam Service Provider Console will open the Create Job window.
 
 1. Select the server on which you want to create the job and click Create.
 
-For servers running Veeam Backup & Replication version 13.0.1 or later: Veeam Service Provider Console will open the New Backup Job wizard from the Veeam Backup & Replication Web UI (for Portal Administrator) or the New vSphere Backup Job wizard (for Site Administrator, Portal Operator).
+For servers running Veeam Backup & Replication version 13.0.1 or later: Veeam Service Provider Console will open the New Backup Job wizard from the Veeam Backup & Replication web UI (for Portal Administrator) or the New vSphere Backup Job wizard (for Site Administrator, Portal Operator).
 
 [For Portal Administrator] Follow the procedure as described in the Veeam Backup & Replication User Guide, starting from [Step 2. Specify Job Name and Description](https://helpcenter.veeam.com/docs/vbr/userguide/backup_job_name_vm_web.html).
 
@@ -34,4 +34,5 @@ For servers running Veeam Backup & Replication version 13.0.1 or later: Veeam Se
 
 For servers running Veeam Backup & Replication version 13 or earlier: Veeam Service Provider Console will open the New vSphere Backup Job wizard. Create a backup job as described in this procedure.
 
+Page updated 2026-07-23
 
