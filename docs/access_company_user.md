@@ -3,8 +3,8 @@ title: "Accessing Veeam Service Provider Console as Company User"
 product: "vspc"
 doc_type: "provider_admin"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_admin/access_company_user.html"
-last_updated: "5/4/2026"
-product_version: "9.2.0.33215"
+last_updated: "2026"
+product_version: "9.3.0.35057"
 ---
 
 # Accessing Veeam Service Provider Console as Company User
@@ -12,7 +12,7 @@ product_version: "9.2.0.33215"
 
 If you need to access the Reseller Portal or the Client Portal, you can log in to Veeam Service Provider Console as a company user or a Service Provider Administrator.
 
-For details on Veeam Service Provider Console features available in the Client Portal, see [Guide for End Users](https://helpcenter.veeam.com/docs/vac/provider_user/about.html?ver=9.2). For details on Veeam Service Provider Console features available in the Reseller Portal, see [Guide for Resellers](https://helpcenter.veeam.com/docs/vac/reseller/about.html?ver=9.2).
+For details on Veeam Service Provider Console features available in the Client Portal, see [Guide for End Users](https://helpcenter.veeam.com/docs/vac/provider_user/about.html?ver=9.3). For details on Veeam Service Provider Console features available in the Reseller Portal, see [Guide for Resellers](https://helpcenter.veeam.com/docs/vac/reseller/about.html?ver=9.3).
 
 Required Privileges
 
@@ -46,4 +46,5 @@ Veeam Service Provider Console will open the web portal for the selected user.
 1. At the top right corner of the Veeam Service Provider Console window, click the user name and select Log Out.
 2. Log in to Veeam Service Provider Console as a Portal Administrator.
 
+Page updated 2026-07-16
 
