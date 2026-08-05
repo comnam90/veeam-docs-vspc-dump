@@ -3,8 +3,8 @@ title: "Updating Appliances"
 product: "vspc"
 doc_type: "provider_admin"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_admin/clouds_upgrade_appliances.html"
-last_updated: "3/23/2026"
-product_version: "9.1.0.30636"
+last_updated: "2026"
+product_version: "9.3.0.35057"
 ---
 
 # Updating Appliances
@@ -15,7 +15,7 @@ In Veeam Service Provider Console plugin, you can initiate upgrade of Veeam Back
 |  |
 | --- |
 | Note: |
-| In Veeam Service Provider Console, you can upgrade only the Veeam Backup for Public Clouds appliances. For details about updating the operating system, see Veeam Backup for Public Clouds User Guides:   * [Amazon Web Services](https://helpcenter.veeam.com/docs/vbaws/guide/upgrade_appliance_ui.html) * [Microsoft Azure](https://helpcenter.veeam.com/docs/vbazure/guide/updating_ui.html) * [Google Cloud](https://helpcenter.veeam.com/docs/vbgc/guide/updating_vb.html) |
+| In Veeam Service Provider Console, you can upgrade only the Veeam Backup for Public Clouds appliances. For details about updating the operating system, see Veeam Backup for Public Clouds User Guides:   * [Amazon Web Services](https://helpcenter.veeam.com/docs/vbaws/guide/upgrade_appliance_ui.html) * [Microsoft Azure](https://helpcenter.veeam.com/docs/vbazure/guide/updating_ui.html) * [Google Cloud](https://helpcenter.veeam.com/docs/vbgc/guide/updates_install.html) |
 
 Upgrading Veeam Backup for Public Clouds Appliances
 
@@ -75,4 +75,5 @@ If upgrade was successful, the Deployment Status status must be Success.
 
 If the appliance was upgraded successfully but the Deployment Status status is Error, click Clear Logs to update the status.
 
+Page updated 2026-07-16
 
