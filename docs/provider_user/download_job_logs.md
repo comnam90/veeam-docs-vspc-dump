@@ -3,8 +3,8 @@ title: "Downloading Job Logs and Session Report"
 product: "vspc"
 doc_type: "provider_user"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_user/download_job_logs.html"
-last_updated: "6/16/2026"
-product_version: "9.2.1.33875"
+last_updated: "2026"
+product_version: "9.3.0.35057"
 ---
 
 # Downloading Job Logs and Session Report
@@ -41,4 +41,5 @@ Alternatively, you can right-click the necessary job, click Advanced > Download 
 
 The file with exported data will be saved to the default download location on your computer.
 
+Page updated 2026-08-04
 
