@@ -3,8 +3,8 @@ title: "Modifying Veeam Backup for Public Clouds Policies"
 product: "vspc"
 doc_type: "provider_user"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_user/edit_cloud_jobs.html"
-last_updated: "6/16/2026"
-product_version: "9.2.1.33875"
+last_updated: "2026"
+product_version: "9.3.0.35057"
 ---
 
 # Modifying Veeam Backup for Public Clouds Policies
@@ -39,4 +39,5 @@ For details on Veeam Backup for Veeam Backup for Public Clouds policies settings
 * [Performing Backup](https://helpcenter.veeam.com/docs/vbazure/guide/performing_backup.html) of the Veeam Backup for Microsoft Azure User Guide
 * [Performing Backup](https://helpcenter.veeam.com/docs/vbgc/guide/performing_backup.html) of the Veeam Backup for Google Cloud User Guide
 
+Page updated 2026-08-04
 
