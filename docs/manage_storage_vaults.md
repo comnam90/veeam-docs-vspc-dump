@@ -3,8 +3,8 @@ title: "Managing Storage Vaults"
 product: "vspc"
 doc_type: "provider_admin"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_admin/manage_storage_vaults.html"
-last_updated: "4/17/2026"
-product_version: "9.2.0.33215"
+last_updated: "2026"
+product_version: "9.3.0.35057"
 ---
 
 # Managing Storage Vaults
@@ -17,7 +17,7 @@ Note that when you create a new Vault tenant for a Veeam Service Provider Consol
 |  |
 | --- |
 | Note: |
-| * In Veeam Service Provider Console plugin, you can create and manage storage vaults only for tenants with Microsoft Azure edition subscriptions. * If you plan to allocate resources of a hosted Veeam Backup & Replication server to multiple client companies, you must create a separate storage vault or a separate repository for each company. Otherwise, Veeam Service Provider Console will not be able to display the repository storage usage for individual companies. |
+| If you plan to allocate resources of a hosted Veeam Backup & Replication server to multiple client companies, you must create a separate storage vault or a separate repository for each company. Otherwise, Veeam Service Provider Console will not be able to display the repository storage usage for individual companies. |
 
 Prerequisites
 
@@ -34,4 +34,5 @@ In This Section
 * [Managing Read-Only Access Mode](vault_storage_read_only.md)
 * [Removing Storage Vaults](vault_remove_storage.md)
 
+Page updated 2026-07-16
 
