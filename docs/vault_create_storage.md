@@ -3,8 +3,8 @@ title: "Creating Storage Vaults"
 product: "vspc"
 doc_type: "provider_admin"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_admin/vault_create_storage.html"
-last_updated: "3/17/2026"
-product_version: "9.2.0.33215"
+last_updated: "2026"
+product_version: "9.3.0.35057"
 ---
 
 # Creating Storage Vaults
@@ -23,9 +23,10 @@ For details, see [Accessing Veeam Service Provider Console](access_vac.md).
 5. Navigate to the Storage Vaults tab.
 6. At the top of the list, click New.
 
-Veeam Service Provider Console will open the New Storage Vault wizard.
+Veeam Service Provider Console will open the New Standard Vault wizard.
 
-1. At the Tenants step of the wizard, select Veeam Data Cloud subscription and tenant for which you want to create a vault.
+1. At the Platform step of the wizard, select platform where you want to create a vault (Microsoft Azure, Amazon Web Services).
+2. At the Tenants step of the wizard, select Veeam Data Cloud subscription and tenant for which you want to create a vault.
 
 [![Select Subscription and Tenant](images/vault_storage_tenant.webp)](images/vault_storage_tenant.webp "Select Subscription and Tenant")
 
@@ -45,4 +46,5 @@ To set storage quota as a hard quota, set the Enforce hard quota toggle to On. I
 
 1. At the Summary step of the wizard, review the storage vault settings and click Finish.
 
+Page updated 2026-06-11
 
