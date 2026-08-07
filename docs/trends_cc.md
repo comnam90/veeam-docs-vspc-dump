@@ -3,8 +3,8 @@ title: "Cloud Connect"
 product: "vspc"
 doc_type: "provider_admin"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_admin/trends_cc.html"
-last_updated: "2/20/2026"
-product_version: "9.2.0.33215"
+last_updated: "2026"
+product_version: "9.3.0.35057"
 ---
 
 # Cloud Connect
@@ -14,7 +14,7 @@ The Cloud Connect dashboard provides information about the Veeam Cloud Connect i
 
 [![Cloud Services Trends Dashboard](images/cloud_trends.webp)](images/cloud_trends.webp "Cloud Services Trends Dashboard")
 
-By default, the dashboard represents trends for each month. You can change that to Weekly option by selecting it from the Reporting period drop-down list.
+By default, the dashboard represents trends for each month. You can switch to the Weekly option by selecting it from the Reporting period drop-down list.
 
 The dashboard includes the following widgets:
 
@@ -27,4 +27,5 @@ The dashboard includes the following widgets:
 
 * Storage Usage widget shows how the amount of space used on scale-out backup repositories has been changing during the reporting period. The widget includes total usage data and usage data for performance, capacity and archive tiers, object storage and regular storage.
 
+Page updated 2026-06-01
 
