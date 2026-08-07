@@ -3,8 +3,8 @@ title: "Viewing and Exporting Organization Details"
 product: "vspc"
 doc_type: "provider_user"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_user/vbo_export_organization.html"
-last_updated: "6/16/2026"
-product_version: "9.2.1.33875"
+last_updated: "2026"
+product_version: "9.3.0.35057"
 ---
 
 # Viewing and Exporting Organization Details
@@ -46,4 +46,5 @@ Click a link in this column to drill down to the list of Microsoft Online servic
 * Registration Date — date and time when the organization was registered.
 * Status — organization status.
 
+Page updated 2026-08-04
 

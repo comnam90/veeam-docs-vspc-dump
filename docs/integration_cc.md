@@ -3,16 +3,16 @@ title: "Integration with Veeam Cloud Connect"
 product: "vspc"
 doc_type: "provider_admin"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_admin/integration_cc.html"
-last_updated: "7/1/2025"
-product_version: "9.1.0.30636"
+last_updated: "2026"
+product_version: "9.3.0.35057"
 ---
 
 # Integration with Veeam Cloud Connect
 
 
-Veeam Service Provider Console offers integration with Veeam Cloud Connect. Integration allows you to allocate Veeam Cloud Connect tenants and resources to client companies and resellers and allow companies to store Veeam Backup & Replication backups and replicas on cloud repositories.
+Veeam Service Provider Console offers integration with Veeam Cloud Connect. The integration allows you to allocate Veeam Cloud Connect tenants and resources to client companies and resellers and allow companies to store Veeam Backup & Replication backups and replicas on cloud repositories.
 
-Integration offers the following capabilities:
+The integration offers the following capabilities:
 
 * Configuring Veeam Cloud Connect resources. You can create Veeam Cloud Connect tenants and allocate to the tenants Veeam Cloud Connect backup and replication resources.
 * Assigning Veeam Cloud Connect tenants. You can assign cloud tenants to client companies to provide them Veeam Cloud Connect resources allocated to cloud tenants.
@@ -36,4 +36,5 @@ In This Section
 * [Managing Cloud Tenants](manage_cloud_tenants.md)
 * [Managing Reseller Cloud Resources](cloud_reseller_resources.md)
 
+Page updated 2026-06-05
 

@@ -3,8 +3,8 @@ title: "Deploying Windows Management Agents"
 product: "vspc"
 doc_type: "provider_admin"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_admin/deploy_management_agents_win.html"
-last_updated: "6/16/2026"
-product_version: "9.2.1.33875"
+last_updated: "2026"
+product_version: "9.3.0.35057"
 ---
 
 # Deploying Windows Management Agents
@@ -26,7 +26,7 @@ If you have downloaded the management agent setup file from the Veeam Service Pr
 |  |
 | --- |
 | Tip: |
-| You can install Veeam Service Provider Console management agent using the command line interface. For details on installation command-line syntax, see section [Veeam Service Provider Console Management Agent for Microsoft Windows](https://helpcenter.veeam.com/docs/vac/deployment/silent_install_agent.html?ver=9.2) of the Deployment Guide. |
+| You can install Veeam Service Provider Console management agent using the command line interface. For details on installation command-line syntax, see section [Veeam Service Provider Console Management Agent for Microsoft Windows](https://helpcenter.veeam.com/docs/vac/deployment/silent_install_agent.html?ver=9.3) of the Deployment Guide. |
 
 Configuring Management Agent
 
@@ -42,10 +42,7 @@ If the icon is hidden, display hidden icons, find Veeam.MBP.Agent.Configurator i
 
 1. In the Cloud gateway field, type FQDN or IP address of the cloud gateway.
 2. In the Port field, specify the port on the cloud gateway that is used to transfer data to Veeam Service Provider Console.
-
-By default, management agents deployed in the client infrastructure use port 6180.
-
-1. [Optional] In the Tag field, specify the tag that must be assigned to the management agent.
+3. [Optional] In the Label field, specify the label that must be assigned to the management agent.
 
 [![Configure Management Agent](images/configure_master_agent_01.webp)](images/configure_master_agent_01.webp "Configure Management Agent")
 
@@ -56,7 +53,7 @@ By default, management agents deployed in the client infrastructure use port 618
 
 By default, management agents deployed in the hosted infrastructure use port 9999.
 
-1. [Optional] In the Tag field, specify the tag that must be assigned to the management agent.
+1. [Optional] In the Label field, specify the label that must be assigned to the management agent.
 
 [![Configure Management Agent](images/configure_master_agent_hosted.webp)](images/configure_master_agent_hosted.webp "Configure Management Agent")
 
@@ -98,4 +95,5 @@ By default, all new management agents you install belong to the default company 
 
 For details on setting locations, see [Setting Locations](set_location_quotas.md#backup_agent).
 
+Page updated 2026-07-10
 

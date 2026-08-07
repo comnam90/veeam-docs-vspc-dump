@@ -3,8 +3,8 @@ title: "Session States"
 product: "vspc"
 doc_type: "provider_admin"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_admin/job_overview.html"
-last_updated: "3/4/2026"
-product_version: "9.2.0.33215"
+last_updated: "2026"
+product_version: "9.3.0.35057"
 ---
 
 # Session States
@@ -35,7 +35,7 @@ By default, the dashboard represents data for all job types for the last 30 days
 
 * Workload type — limits the list of represented jobs by workload type (Computer, VM, Cloud VM, Cloud database, Cloud file share, Cloud network, File share, Object storage, Files, Users).
 * Infrastructure — limits the list of represented jobs by infrastructure type (Cloud, Local).
-* Platform — limits the list of represented jobs by platform (Amazon Web Services, Microsoft Azure, Google Cloud, Microsoft 365, Cloud Director, vSphere, Hyper-V, AHV, Physical, oVirt KVM, Proxmox VE, SC HyperCore, HPE Morpheus VM Essentials).
+* Platform — limits the list of represented jobs by platform (Amazon Web Services, Microsoft Azure, Google Cloud, Microsoft 365, Cloud Director, vSphere, Hyper-V, AHV, Physical, oVirt KVM, Proxmox VE, SC HyperCore, HPE Morpheus VM Essentials, Xen, Sangfor aSV, Red Hat OpenShift Virtualization).
 * Job types — limits the list of represented jobs by type (Backup, Replication, Replica snapshot, Backup copy, Backup to tape, File to tape, Copy, SureBackup, Snapshot, Archive).
 
 To see detailed information on all job sessions on specific day, click the cell associated with that day. The Job Details window will open.
@@ -76,4 +76,5 @@ To get information on jobs that finished with errors and warnings, you can click
 
 ![Session States](images/heatmap_status.webp "Error Details")
 
+Page updated 2026-06-09
 

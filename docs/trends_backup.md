@@ -3,8 +3,8 @@ title: "Backup Services"
 product: "vspc"
 doc_type: "provider_admin"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_admin/trends_backup.html"
-last_updated: "2/20/2026"
-product_version: "9.2.0.33215"
+last_updated: "2026"
+product_version: "9.3.0.35057"
 ---
 
 # Backup Services
@@ -14,7 +14,7 @@ The Backup Services view provides summary information on managed Veeam backup ag
 
 [![Backup Services Trends Dashboard](images/backup_trends.webp)](images/backup_trends.webp "Backup Services Trends Dashboard")
 
-By default, the dashboard represents monthly trends for client and hosted infrastructures. You can change reporting period to Weekly option by selecting it from the Reporting period drop-down list and represented infrastructure by selecting Client or Hosted option from the Type drop-down list.
+By default, the dashboard represents monthly trends for client and hosted infrastructures. You can change the reporting period to the Weekly option by selecting it from the Reporting period drop-down list, and the represented infrastructure by selecting Client or Hosted option from the Type drop-down list.
 
 The dashboard includes the following widgets:
 
@@ -33,4 +33,5 @@ The dashboard includes the following widgets:
 
 * Storage Vault Data widget shows how the amount of protected data on managed Veeam Data Cloud storage vaults has been changing during the reporting period.
 
+Page updated 2026-06-11
 

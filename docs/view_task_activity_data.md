@@ -3,8 +3,8 @@ title: "Viewing and Exporting Task and Event Logs"
 product: "vspc"
 doc_type: "provider_admin"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_admin/view_task_activity_data.html"
-last_updated: "7/24/2025"
-product_version: "9.1.0.30636"
+last_updated: "2026"
+product_version: "9.3.0.35057"
 ---
 
 # Viewing and Exporting Task and Event Logs
@@ -106,4 +106,5 @@ Each event in the list is described with a set of properties.
 
 Note that the event description only provides information about the IP address of the latest proxy server in the network path, and does not include whether the user logged in with MFA.
 
+Page updated 2026-08-06
 

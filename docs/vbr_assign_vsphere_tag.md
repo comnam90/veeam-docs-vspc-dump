@@ -3,8 +3,8 @@ title: "Assigning Tags to Companies"
 product: "vspc"
 doc_type: "provider_admin"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_admin/vbr_assign_vsphere_tag.html"
-last_updated: "7/31/2025"
-product_version: "9.1.0.30636"
+last_updated: "2026"
+product_version: "9.3.0.35057"
 ---
 
 # Assigning Tags to Companies
@@ -19,7 +19,7 @@ For details, see [Accessing Veeam Service Provider Console](access_vac.md).
 1. At the top right corner of the Veeam Service Provider Console window, click Configuration.
 2. In the configuration menu on the left, click Catalog.
 3. Click the Veeam Backup & Replication plugin tile.
-4. In the menu on the left, click Resources.
+4. In the menu on the left, click Scope and navigate to VSphere Tags.
 5. Select the necessary company in the list.
 6. At the top of the list, click Assign vSphere Tag.
 7. In the Assign vSphere Tag window, select a VMware vSphere server connected to the Veeam Backup & Replication server and a tag that you want to assign to the company.
@@ -33,4 +33,5 @@ For details, see [Accessing Veeam Service Provider Console](access_vac.md).
 
 1. Click OK.
 
+Page updated 2026-06-22
 

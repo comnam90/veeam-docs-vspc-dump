@@ -3,8 +3,8 @@ title: "Removing Appliances"
 product: "vspc"
 doc_type: "provider_admin"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_admin/clouds_remove_appliances.html"
-last_updated: "6/16/2026"
-product_version: "9.2.1.33875"
+last_updated: "2026"
+product_version: "9.3.0.35057"
 ---
 
 # Removing Appliances
@@ -28,7 +28,6 @@ To narrow down the list of appliances, you can apply the following filters:
 * Status — limit the list of appliances by status (Healthy, Unavailable, Warning, Unknown).
 * Platform — limit the list of appliances by platform (Amazon Web Services, Microsoft Azure, Google Cloud).
 * Appliance deployment — limit the list of appliances by certificate status (Verified, Unverified).
-* Managed company — limit the list of appliances by configured client company (Assigned, Not assigned).
 
 1. Select the necessary appliances in the list.
 2. Click Remove.
@@ -37,4 +36,5 @@ To narrow down the list of appliances, you can apply the following filters:
 * [For hosted appliances] To remove the appliance and cloud infrastructure resources associated with the appliance, click Remove Appliance and Cloud Resources.
 * To disconnect the appliance from Veeam Service Provider Console and Veeam Cloud Connect without removing cloud infrastructure resources, click Remove Appliance.
 
+Page updated 2026-08-06
 
