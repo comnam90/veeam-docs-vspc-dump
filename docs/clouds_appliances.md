@@ -3,8 +3,8 @@ title: "Managing Veeam Backup for Public Clouds Appliances"
 product: "vspc"
 doc_type: "provider_admin"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_admin/clouds_appliances.html"
-last_updated: "3/23/2026"
-product_version: "9.1.0.30636"
+last_updated: "2026"
+product_version: "9.3.0.35057"
 ---
 
 # Managing Veeam Backup for Public Clouds Appliances
@@ -28,10 +28,10 @@ In This Section
 * [Modifying Appliances](clouds_edit_appliances.md)
 * [Removing Appliances](clouds_remove_appliances.md)
 * [Updating Appliances](clouds_upgrade_appliances.md)
-* [Verifying Appliances](clouds_verify_certificate.md)
 * [Assigning Company to Appliance](clouds_assign_company.md)
 * [Accessing Veeam Backup for Public Clouds Portals](clouds_access_ui.md)
 * [Collecting Data from Appliances](clouds_collect_data.md)
 * [Viewing and Exporting Appliance Details](clouds_view_export_appliances.md)
 
+Page updated 2026-06-11
 
