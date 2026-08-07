@@ -3,8 +3,8 @@ title: "Configuring API Keys"
 product: "vspc"
 doc_type: "provider_admin"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_admin/api_keys.html"
-last_updated: "5/4/2026"
-product_version: "9.2.0.33215"
+last_updated: "2026"
+product_version: "9.3.0.35057"
 ---
 
 # Configuring API Keys
@@ -14,7 +14,7 @@ To configure Veeam Service Provider Console integration with third party solutio
 
 In Veeam Service Provider Console, you can configure the following API keys:
 
-* [Simple Key](#simple) — this API key is recommended for configuring Veeam Service Provider Console REST API authentication. For details, see section [API Key-Based Authorization](https://helpcenter.veeam.com/references/vac/9.2/rest/3.6.2/tag/SectionAbout) of the REST API Reference.
+* [Simple Key](#simple) — this API key is recommended for configuring Veeam Service Provider Console REST API authentication. For details, see section [API Key-Based Authorization](https://helpcenter.veeam.com/references/vac/9.3/rest/3.6.2/tag/SectionOverview#section/Authorization-and-Security/API-Key-Based-Authorization) of the REST API Reference.
 * [Advanced Key](#rsa) — this API key is recommended for configuring Veeam Service Provider Console internal integrations. For details, see [Plugins and Integration](plugins.md).
 
 Required Privileges
@@ -89,4 +89,5 @@ Related Topics
 * [Disabling and Enabling API Keys](enable_disable_api_key.md)
 * [Deleting API Keys](delete_api_key.md)
 
+Page updated 2026-07-16
 
