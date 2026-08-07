@@ -3,8 +3,8 @@ title: "Monitoring"
 product: "vspc"
 doc_type: "provider_admin"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_admin/monitoring.html"
-last_updated: "2/20/2026"
-product_version: "9.2.0.33215"
+last_updated: "2026"
+product_version: "9.3.0.35057"
 ---
 
 # Monitoring
@@ -36,4 +36,5 @@ The dashboard collection provides information about top resource consumers among
 
 The dashboard collection provides information on managed and hosted infrastructure, backup and cloud services usage trends.
 
+Page updated 2026-06-11
 
