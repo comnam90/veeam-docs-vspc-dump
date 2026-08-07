@@ -3,8 +3,8 @@ title: "Creating Mac Backup Policies"
 product: "vspc"
 doc_type: "provider_user"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_user/create_backup_policies_mac.html"
-last_updated: "6/16/2026"
-product_version: "9.2.1.33875"
+last_updated: "2026"
+product_version: "9.3.0.35057"
 ---
 
 # Creating Mac Backup Policies
@@ -31,4 +31,5 @@ To create a backup policy, complete the following steps:
 13. [Configure backup schedule](configure_backup_schedule_mac.md).
 14. [Review backup job settings](review_backup_job_settings_mac.md).
 
+Page updated 2026-08-04
 
