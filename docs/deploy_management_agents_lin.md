@@ -3,8 +3,8 @@ title: "Deploying Linux Management Agents"
 product: "vspc"
 doc_type: "provider_admin"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_admin/deploy_management_agents_lin.html"
-last_updated: "6/16/2026"
-product_version: "9.2.1.33875"
+last_updated: "2026"
+product_version: "9.3.0.35057"
 ---
 
 # Deploying Linux Management Agents
@@ -68,8 +68,8 @@ For hosted management agents, specify FQDN or IP address of Veeam Service Provid
 
 By default, Linux management agents use the following ports:
 
-* For agents deployed in the client infrastructure: port 6180
-* For agents deployed in the hosted infrastructure: port 9999
+1. For agents deployed in the client infrastructure: port 6180
+2. For agents deployed in the hosted infrastructure: port 9999
 
 * [optional] <thumbprint> — thumbprint of the security certificate that is installed on the Veeam Service Provider Console server.
 
@@ -86,11 +86,12 @@ After you verify the certificate, management agent will restart and apply connec
 
 1. Wait for the agent to connect to Veeam Service Provider Console.
 
-After you have configured the management agent, it is recommended to specify a custom tag for the managed computer. For details, see [Assigning Custom Tags to Veeam Backup Agents](assign_vba_tag.md#unix).
+After you have configured the management agent, it is recommended to specify an agent label for the managed computer. For details, see [Assigning Agent Labels to Veeam Backup Agents](assign_vba_label.md#unix).
 
 |  |
 | --- |
 | Tip: |
 | To see all available actions for managing the agent, use the following command: veeamconsoleconfig -h. |
 
+Page updated 2026-07-21
 
