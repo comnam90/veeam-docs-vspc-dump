@@ -3,8 +3,8 @@ title: "Deploying Management Agents with Discovery Rules"
 product: "vspc"
 doc_type: "provider_user"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_user/install_agents_discovery.html"
-last_updated: "6/16/2026"
-product_version: "9.2.1.33875"
+last_updated: "2026"
+product_version: "9.3.0.35057"
 ---
 
 # Deploying Management Agents with Discovery Rules
@@ -64,4 +64,5 @@ In This Section
 * [Resetting Discovered Computers](reset_discovered_computers.md)
 * [Viewing and Exporting Discovery Results](view_discovery_results.md)
 
+Page updated 2026-08-04
 
