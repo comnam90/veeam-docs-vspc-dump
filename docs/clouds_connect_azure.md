@@ -3,8 +3,8 @@ title: "Connecting to Existing Veeam Backup for Microsoft Azure Appliances"
 product: "vspc"
 doc_type: "provider_admin"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_admin/clouds_connect_azure.html"
-last_updated: "11/14/2025"
-product_version: "9.1.0.30636"
+last_updated: "2026"
+product_version: "9.3.0.35057"
 ---
 
 # Connecting to Existing Veeam Backup for Microsoft Azure Appliances
@@ -68,8 +68,6 @@ To create a new Service Provider Administrator account, click New. In the New Ac
 * To view detailed information about the certificate, click View.
 * Click Connect to trust the certificate.
 
-After the appliance is deployed, you will have to verify the certificate manually. For details, see [Verifying Appliances](clouds_verify_certificate.md).
-
 * If you do not trust the certificate, click No. In this case, you will not be able to connect to the appliance.
 
 1. At the Summary step of the wizard, review the appliance settings and click Finish.
@@ -94,4 +92,5 @@ If deployment was successful, the Deployment Status status must be Success.
 
 If the appliance was connected successfully but the Deployment Status status is Error, click Clear Logs to update the status.
 
+Page updated 2026-07-21
 

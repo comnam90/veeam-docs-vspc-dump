@@ -3,8 +3,8 @@ title: "Managing Vault Tenants"
 product: "vspc"
 doc_type: "provider_admin"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_admin/vault_tenants.html"
-last_updated: "3/17/2026"
-product_version: "9.2.0.33215"
+last_updated: "2026"
+product_version: "9.3.0.35057"
 ---
 
 # Managing Vault Tenants
@@ -13,11 +13,6 @@ product_version: "9.2.0.33215"
 In Veeam Data Cloud, Vault tenants are used as a method to organize storage vaults, associate vaults with subscriptions, and manage access to storage vaults.
 
 Vault tenants can manage storage vaults under the assigned subscription. One tenant can be linked to only one subscription, but a single subscription can be assigned to multiple tenants.
-
-|  |
-| --- |
-| Note: |
-| In Veeam Service Provider Console plugin, you can create and manage only tenants with Microsoft Azure edition subscriptions. |
 
 Prerequisites
 
@@ -38,4 +33,5 @@ Use this method if you want to create Veeam Data Cloud Vault tenants and storage
 
 Use this method if you want to map existing Veeam Data Cloud Vault tenants to company accounts registered in Veeam Service Provider Console.
 
+Page updated 2026-05-05
 

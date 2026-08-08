@@ -3,8 +3,8 @@ title: "Deleting Invoices"
 product: "vspc"
 doc_type: "provider_admin"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_admin/delete_invoices.html"
-last_updated: "6/16/2026"
-product_version: "9.2.1.33875"
+last_updated: "2026"
+product_version: "9.3.0.35057"
 ---
 
 # Deleting Invoices
@@ -37,4 +37,5 @@ Alternatively, you can right-click the necessary invoice and choose Remove.
 
 1. In the displayed window, click Yes to confirm the operation.
 
+Page updated 2026-08-06
 

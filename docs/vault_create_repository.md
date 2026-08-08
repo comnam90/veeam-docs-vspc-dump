@@ -3,8 +3,8 @@ title: "Creating Backup Repositories"
 product: "vspc"
 doc_type: "provider_admin"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_admin/vault_create_repository.html"
-last_updated: "4/17/2026"
-product_version: "9.2.0.33215"
+last_updated: "2026"
+product_version: "9.3.0.35057"
 ---
 
 # Creating Backup Repositories
@@ -40,7 +40,8 @@ For details, see [Accessing Veeam Service Provider Console](access_vac.md).
 Veeam Service Provider Console will open the New Repository wizard.
 
 1. If at step 6 you selected one backup server, at the Creation Mode step of the wizard, select Simple.
-2. At the Server Review step of the wizard, review vault assignments for Veeam Backup & Replication servers.
+2. At the Platform step of the wizard, select platform to create backup repository (Microsoft Azure, Amazon Web Services).
+3. At the Server Review step of the wizard, review vault assignments for Veeam Backup & Replication servers.
 
 Note that repositories will be created only for backup servers that have a Ready status.
 
@@ -78,7 +79,8 @@ For details, see [Accessing Veeam Service Provider Console](access_vac.md).
 6. At the top of the list, click New Repository.
 7. Veeam Service Provider Console will open the New Repository wizard.
 8. At the Creation Mode step of the wizard, select Advanced.
-9. At the Name step of the wizard, specify backup repository name and description.
+9. At the Platform step of the wizard, select platform to create backup repository (Microsoft Azure, Amazon Web Services).
+10. At the Name step of the wizard, specify backup repository name and description.
 
 [![Specify Repository name and Description](images/vault_repository_name.webp)](images/vault_repository_name.webp "Specify Repository name and Description")
 
@@ -119,4 +121,5 @@ If the selected folder belongs to another backup server, select the Overwrite fo
 
 1. At the Summary step of the wizard, review repository settings and click Finish.
 
+Page updated 2026-07-16
 

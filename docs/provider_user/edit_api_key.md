@@ -3,8 +3,8 @@ title: "Modifying API Keys"
 product: "vspc"
 doc_type: "provider_user"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_user/edit_api_key.html"
-last_updated: "6/16/2026"
-product_version: "9.2.1.33875"
+last_updated: "2026"
+product_version: "9.3.0.35057"
 ---
 
 # Modifying API Keys
@@ -32,4 +32,5 @@ Alternatively, you can right-click the necessary API key and choose Edit.
 
 1. Modify API key description and click OK.
 
+Page updated 2026-08-04
 

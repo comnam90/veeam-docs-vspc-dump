@@ -3,8 +3,8 @@ title: "Computers Protected by Veeam Backup & Replication"
 product: "vspc"
 doc_type: "provider_user"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_user/export_unmanaged_agent_job_details.html"
-last_updated: "6/16/2026"
-product_version: "9.2.1.33875"
+last_updated: "2026"
+product_version: "9.3.0.35057"
 ---
 
 # Computers Protected by Veeam Backup & Replication
@@ -75,4 +75,5 @@ Click this property to view details for every restore point.
 
 For details on Veeam backup agents jobs managed by Veeam Backup & Replication, see section [Creating Veeam Agent Backup Jobs](https://helpcenter.veeam.com/docs/vbr/userguide/agent_job_create.html?ver=13) of the Veeam Agent Management Guide.
 
+Page updated 2026-08-04
 

@@ -3,8 +3,8 @@ title: "Step 6. Choose Folders to Back Up"
 product: "vspc"
 doc_type: "provider_user"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_user/choose_files.html"
-last_updated: "6/16/2026"
-product_version: "9.2.1.33875"
+last_updated: "2026"
+product_version: "9.3.0.35057"
 ---
 
 # Step 6. Choose Folders to Back Up
@@ -29,7 +29,7 @@ Repeat this step for all files and folders that you want to add to the backup.
 
 1. Select the Operating system check box to include in the backup data pertaining to the OS installed on a protected computer.
 
-With this option enabled, Veeam Agent for Microsoft Windows will include in the backup scope the Microsoft Windows system partition and boot partition of your computer. For GPT disks, Veeam backup agent will additionally back up the recovery partition. For details, see the [System State Data Backup](https://helpcenter.veeam.com/docs/agentforwindows/userguide/system_state_backup.html) section of the the Veeam Agent for Microsoft Windows User Guide.
+With this option enabled, Veeam Agent for Microsoft Windows will include in the backup scope the Microsoft Windows system partition and boot partition of your computer. For GPT disks, Veeam backup agent will additionally back up the recovery partition. For details, see the [System State Data Backup](https://helpcenter.veeam.com/docs/agentforwindows/userguide/system_state_backup.html) section of the Veeam Agent for Microsoft Windows User Guide.
 
 1. Select the Personal files check box to include in the backup the user profile folders, including all user settings and data.
 
@@ -62,4 +62,5 @@ Note that if you include an entire volume in the backup, Veeam backup agent will
 | Note: |
 | Veeam backup agent automatically adds to the list of exclusions the following Microsoft Windows objects for all computer users: temporary files folder, Recycle Bin, Microsoft Windows pagefile, hibernate file and VSS snapshot files from the System Volume Information folder. |
 
+Page updated 2026-08-04
 

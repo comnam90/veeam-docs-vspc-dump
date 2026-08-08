@@ -3,8 +3,8 @@ title: "Step 4. Review Restored Object Details"
 product: "vspc"
 doc_type: "provider_admin"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_admin/flr_audit_lin.html"
-last_updated: "6/16/2026"
-product_version: "9.2.1.33875"
+last_updated: "2026"
+product_version: "9.3.0.35057"
 ---
 
 # Step 4. Review Restored Object Details
@@ -57,4 +57,5 @@ Each restore action in the session log is described with the following propertie
 * End Time — date and time when the restore action finished.
 * Duration — duration of the restore session action.
 
+Page updated 2026-08-06
 
