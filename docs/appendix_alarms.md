@@ -3,8 +3,8 @@ title: "Alarms"
 product: "vspc"
 doc_type: "provider_admin"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_admin/appendix_alarms.html"
-last_updated: "3/3/2026"
-product_version: "9.2.0.33215"
+last_updated: "2026"
+product_version: "9.3.0.35057"
 ---
 
 # Alarms
@@ -109,6 +109,7 @@ Alarms
 | VCSP Pulse connection state | This alarm checks the connection status between VCSP Pulse and Veeam Service Provider Console. | Company | Yes |
 | Veeam Vault plugin connection state | This alarm checks the connection status between Veeam Service Provider Console and Veeam Data Cloud Vault. | Company | Yes |
 | Veeam Vault storage quota | This alarm checks whether a Veeam Data Cloud Vault tenant is running out of space on a storage vault. | Company | Yes |
+| Veeam Backup & Replication health check session state | This alarm checks whether a Veeam Backup & Replication health check session failed or finished with a warning. | Job | Yes |
 | Veeam Backup & Replication version is out-of-date | This alarm checks whether Veeam Service Provider Console no longer supports Veeam Backup & Replication or Veeam Cloud Connect server version and the server requires upgrade. | Backup server | Yes |
 | Veeam ONE license expiration | This alarm checks whether the Veeam ONE product license has expired. | Veeam ONE server | Yes |
 | Veeam ONE server connection state | This alarm checks the connection status between Veeam Service Provider Console and Veeam ONE server. | Veeam ONE server | Yes |
@@ -126,4 +127,5 @@ Alarms
 | WAN accelerator version is out-of-date | This alarm checks whether the version of a WAN accelerator matches the version of Veeam Backup & Replication installed on a backup server. | WAN accelerator | Yes |
 | Workstation agent backups stored in cloud repository | This alarm checks whether a company has exceeded the maximum allowed number of workstation agent backups stored in the cloud. | Cloud repository | Yes |
 
+Page updated 2026-06-03
 
