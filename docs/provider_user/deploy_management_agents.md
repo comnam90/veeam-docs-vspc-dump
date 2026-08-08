@@ -3,8 +3,8 @@ title: "Deploying Management Agents Manually"
 product: "vspc"
 doc_type: "provider_user"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_user/deploy_management_agents.html"
-last_updated: "6/16/2026"
-product_version: "9.2.1.33875"
+last_updated: "2026"
+product_version: "9.3.0.35057"
 ---
 
 # Deploying Management Agents Manually
@@ -45,4 +45,5 @@ In This Section
 * [Deploying Linux Management Agents](deploy_management_agents_lin.md)
 * [Deploying Mac Management Agents](deploy_management_agents_mac.md)
 
+Page updated 2026-08-04
 
