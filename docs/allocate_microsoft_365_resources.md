@@ -3,8 +3,8 @@ title: "Allocating Microsoft 365 Server Resources"
 product: "vspc"
 doc_type: "provider_admin"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_admin/allocate_microsoft_365_resources.html"
-last_updated: "8/25/2025"
-product_version: "9.1.0.30636"
+last_updated: "2026"
+product_version: "9.3.0.35057"
 ---
 
 # Allocating Microsoft 365 Server Resources
@@ -34,4 +34,5 @@ After you allocate Veeam Backup for Microsoft 365 servers to a company, you can 
 
 [![Allocate Microsoft 365 Server Resources](images/create_company_vbo_server.webp)](images/create_company_vbo_server.webp "Allocate Microsoft 365 Server Resources")
 
+Page updated 2026-08-06
 
