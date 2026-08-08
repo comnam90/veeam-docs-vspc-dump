@@ -3,8 +3,8 @@ title: "Enabling ConnectWise Manage Integration"
 product: "vspc"
 doc_type: "provider_admin"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_admin/cwm_enable_integration.html"
-last_updated: "6/16/2026"
-product_version: "9.2.1.33875"
+last_updated: "2026"
+product_version: "9.3.0.35057"
 ---
 
 # Enabling ConnectWise Manage Integration
@@ -20,4 +20,5 @@ To enable integration with ConnectWise Manage, perform the following steps:
 2. [Configure ConnectWise Manage plugin connection](cwm_connect_plugin.md).
 3. [Enable integration features](cwm_enable_features.md).
 
+Page updated 2026-08-06
 
