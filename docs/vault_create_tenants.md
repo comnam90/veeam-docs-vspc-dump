@@ -3,8 +3,8 @@ title: "Creating Vault Tenants"
 product: "vspc"
 doc_type: "provider_admin"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_admin/vault_create_tenants.html"
-last_updated: "3/17/2026"
-product_version: "9.2.0.33215"
+last_updated: "2026"
+product_version: "9.3.0.35057"
 ---
 
 # Creating Vault Tenants
@@ -27,7 +27,8 @@ For details, see [Accessing Veeam Service Provider Console](access_vac.md).
 
 Veeam Service Provider Console will open the New Tenants wizard.
 
-1. At the Company step of the wizard, select one or more companies for which you want to create Veeam Data Cloud Vault tenants.
+1. At the Platform step of the wizard, select platform to create Veeam Data Cloud Vault tenants (Microsoft Azure, Amazon Web Services).
+2. At the Company step of the wizard, select one or more companies for which you want to create Veeam Data Cloud Vault tenants.
 
 [![Select Company](images/vault_tenant_company.webp)](images/vault_tenant_company.webp "Select Company")
 
@@ -53,4 +54,5 @@ To set storage quota as a hard quota, set the Enforce hard quota toggle to On. I
 
 1. At the Summary step of the wizard, review the tenant account settings and click Finish.
 
+Page updated 2026-07-27
 
