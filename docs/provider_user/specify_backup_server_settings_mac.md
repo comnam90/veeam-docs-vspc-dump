@@ -3,8 +3,8 @@ title: "Step 8. Specify Backup Server Settings"
 product: "vspc"
 doc_type: "provider_user"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_user/specify_backup_server_settings_mac.html"
-last_updated: "6/16/2026"
-product_version: "9.2.1.33875"
+last_updated: "2026"
+product_version: "9.3.0.35057"
 ---
 
 # Step 8. Specify Backup Server Settings
@@ -29,4 +29,5 @@ By default, Veeam backup agent uses port 10006.
 
 [![Specify Backup Server Settings](images/job_template_backup_server_mac.webp)](images/job_template_backup_server_mac.webp "Specify Backup Server Settings")
 
+Page updated 2026-08-04
 
