@@ -3,8 +3,8 @@ title: "Installing Veeam Backup Agents"
 product: "vspc"
 doc_type: "provider_user"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_user/install_backup_agents.html"
-last_updated: "6/16/2026"
-product_version: "9.2.1.33875"
+last_updated: "2026"
+product_version: "9.3.0.35057"
 ---
 
 # Installing Veeam Backup Agents
@@ -26,4 +26,5 @@ You can use one of the following methods to deploy Veeam backup agent on compute
 * [Install Veeam Agent for Mac and management agent manually](deploy_management_agents_mac.md). You can use this method to install Veeam Service Provider Console management agent and Veeam Agent for Mac on selected computers. We recommend this method for the deployment of Veeam Agent for Mac software.
 * [Install Veeam backup agents manually](install_agents_manually.md). You can use this method to install Veeam backup agents on selected computers without running discovery rules.
 
+Page updated 2026-08-04
 
