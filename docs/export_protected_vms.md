@@ -3,8 +3,8 @@ title: "Virtual Machines"
 product: "vspc"
 doc_type: "provider_admin"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_admin/export_protected_vms.html"
-last_updated: "3/4/2026"
-product_version: "9.2.0.33215"
+last_updated: "2026"
+product_version: "9.3.0.35057"
 ---
 
 # Virtual Machines
@@ -28,7 +28,7 @@ To narrow down the list of VMs, you can apply the following filters:
 * Malware state — limit the list of VMs by restore point infection status (Clean, Infected, Suspicious, Unknown).
 * N. of job types — limit the list of VMs by the number of data protection job types (Single, Multiple).
 * Cloud copy — limit the list of VMs by cloud copy existence (Yes, No).
-* Platform — limit the list of VMs by type of platform on which VMs reside (vSphere, Hyper-V, AHV, oVirt KVM, Proxmox VE, SC HyperCore, HPE Morpheus VM Essentials).
+* Platform — limit the list of VMs by type of platform on which VMs reside (vSphere, Hyper-V, AHV, oVirt KVM, Proxmox VE, SC HyperCore, HPE Morpheus VM Essentials, Xen, Sangfor aSV, Red Hat OpenShift Virtualization).
 * Immutability — limit the list of VMs by immutability status (Yes, No).
 
 * Site/Reseller/Company/Location — limit the list of jobs by Veeam Cloud Connect site, reseller, company and location to which jobs belong. To limit the list of jobs by site, reseller, company and location, use filters at the top left corner of the Veeam Service Provider Console window.
@@ -52,9 +52,6 @@ Each VM in the list is described with a set of properties. By default, some prop
 * Location — name of a location to which a job belongs.
 * Guest OS — guest operation system installed on a VM.
 * Malware State — antivirus scan result of the created VM restore points.
-
-Note that to view the antivirus scan result, you must configure integration with the Veeam ONE server that monitors the backup server. For details, see [Integration with Veeam ONE](integration_one.md).
-
 * Immutability — immutability status of the created VM restore points.
 * Source Size — total size of the source data backed up.
 * Backups — number of backup jobs configured for a VM.
@@ -97,12 +94,12 @@ VM Job Details
 You can view and export the following details on VM jobs:
 
 * Job/Policy Name — name of a data protection job or policy.
+* Backup Status — backup operation status (Available, Removing, Failed to Remove).
+* Backup Type — backup operation type.
 * Last Run — amount of time since the latest data protection session completed.
 * Source Size — size of the source data backed up.
 
 * Malware State — antivirus scan result of the created VM restore points.
-
-Note that to view the antivirus scan result, you must configure integration with the Veeam ONE server that monitors the backup server. For details, see [Integration with Veeam ONE](integration_one.md).
 
 * Restore Points — number of restore points available in the backup chain for a VM.
 
@@ -127,8 +124,6 @@ You can view the following details on backed up data:
 
 * Malware State — antivirus scan result of the restore point.
 
-Note that to view the antivirus scan result, you must configure integration with the Veeam ONE server that monitors the backup server. For details, see [Integration with Veeam ONE](integration_one.md).
-
 * Backed Up Data — size of the data included in the backup increment.
 * Restore Point Size — size of the restore point.
 
@@ -139,4 +134,5 @@ You can export restore points details. To do this, click Export to and choose a 
 
 The file with exported data will be saved to the default download location on your computer.
 
+Page updated 2026-07-13
 

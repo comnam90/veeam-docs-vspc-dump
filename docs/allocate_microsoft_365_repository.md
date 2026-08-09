@@ -3,8 +3,8 @@ title: "Allocating Microsoft 365 Repository Resources"
 product: "vspc"
 doc_type: "provider_admin"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_admin/allocate_microsoft_365_repository.html"
-last_updated: "8/15/2025"
-product_version: "9.1.0.30636"
+last_updated: "2026"
+product_version: "9.3.0.35057"
 ---
 
 # Allocating Microsoft 365 Repository Resources
@@ -34,4 +34,5 @@ You can add multiple repositories for the company. Repeat steps 1–6 for all re
 
 [![Allocate Microsoft 365 Server Resources](images/create_company_vbo_repository.webp)](images/create_company_vbo_repository.webp "Allocate Microsoft 365 Server Resources")
 
+Page updated 2026-08-06
 

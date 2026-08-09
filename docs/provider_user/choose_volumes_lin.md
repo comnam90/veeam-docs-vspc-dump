@@ -3,8 +3,8 @@ title: "Step 5. Choose Volumes to Back Up"
 product: "vspc"
 doc_type: "provider_user"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_user/choose_volumes_lin.html"
-last_updated: "6/16/2026"
-product_version: "9.2.1.33875"
+last_updated: "2026"
+product_version: "9.3.0.35057"
 ---
 
 # Step 5. Choose Volumes to Back Up
@@ -44,4 +44,5 @@ If you have created several system partitions, for example, a separate partition
 
 [![Choose Volumes to Back Up](images/job_template_volumes_lin.webp)](images/job_template_volumes_lin.webp "Choose Volumes to Back Up")
 
+Page updated 2026-08-04
 

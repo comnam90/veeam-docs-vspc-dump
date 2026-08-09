@@ -3,8 +3,8 @@ title: "Downloading ConnectWise Manage Plugin Logs"
 product: "vspc"
 doc_type: "provider_admin"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_admin/cwm_logs.html"
-last_updated: "6/16/2026"
-product_version: "9.2.1.33875"
+last_updated: "2026"
+product_version: "9.3.0.35057"
 ---
 
 # Downloading ConnectWise Manage Plugin Logs
@@ -48,4 +48,5 @@ The file with exported data will be saved to the default download location on yo
 | Note: |
 | Alternatively, you can obtain ConnectWise Manage plugin logs from the machine hosting Veeam Service Provider Console Server component. The logs are located in the C:\ProgramData\Veeam\Veeam Availability Console\Plugins\ConnectWiseManage\Log folder. |
 
+Page updated 2026-08-06
 

@@ -3,8 +3,8 @@ title: "Billing"
 product: "vspc"
 doc_type: "provider_admin"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_admin/billing.html"
-last_updated: "6/16/2026"
-product_version: "9.2.1.33875"
+last_updated: "2026"
+product_version: "9.3.0.35057"
 ---
 
 # Billing
@@ -24,4 +24,5 @@ In This Section
 * [How Cost of Services is Calculated](how_service_cost_calculated.md)
 * [Measuring Amount of Consumed Services](measure_services.md)
 
+Page updated 2026-08-06
 

@@ -3,8 +3,8 @@ title: "Removing Veeam Backup & Replication Jobs"
 product: "vspc"
 doc_type: "provider_admin"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_admin/remove_vbr_job.html"
-last_updated: "1/27/2026"
-product_version: "9.2.0.33215"
+last_updated: "2026"
+product_version: "9.3.0.35057"
 ---
 
 # Removing Veeam Backup & Replication Jobs
@@ -34,4 +34,5 @@ After you remove a backup job configuration, all backups created by this job wil
 | Note: |
 | This functionality is available for Veeam Backup & Replication version 12.1 or later. |
 
+Page updated 2026-07-23
 

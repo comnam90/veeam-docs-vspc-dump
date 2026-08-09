@@ -3,8 +3,8 @@ title: "Step 1. Launch New Backup Policy Wizard"
 product: "vspc"
 doc_type: "provider_user"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_user/launch_template_wizard_lin.html"
-last_updated: "6/16/2026"
-product_version: "9.2.1.33875"
+last_updated: "2026"
+product_version: "9.3.0.35057"
 ---
 
 # Step 1. Launch New Backup Policy Wizard
@@ -25,4 +25,5 @@ Alternatively, you can right-click the backup policies list, choose New and sele
 
 Veeam Service Provider Console will launch the Create New Linux Backup Policy wizard.
 
+Page updated 2026-08-04
 

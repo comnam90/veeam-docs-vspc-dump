@@ -3,8 +3,8 @@ title: "Managing Veeam Backup for Public Clouds Repositories"
 product: "vspc"
 doc_type: "provider_admin"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_admin/clouds_repositories.html"
-last_updated: "3/6/2026"
-product_version: "9.2.0.33215"
+last_updated: "2026"
+product_version: "9.3.0.35057"
 ---
 
 # Managing Veeam Backup for Public Clouds Repositories
@@ -14,10 +14,7 @@ To create and manage Veeam Backup for Public Clouds repositories, you can access
 
 Prerequisites
 
-Before you start working with repositories, make sure that:
-
-* You have approved security certificate for the appliance on which you want to create a repository. For details, see [Verifying Appliances](clouds_verify_certificate.md).
-* You have configured guest OS credentials for the appliance on which you want to create a repository. For details, see [Adding Guest OS Accounts](clouds_guest_accounts.md).
+Before you sstart working with repositories, make sure that you have configured guest OS credentials for the appliance on which you want to create a repository. For details, see [Adding Guest OS Accounts](clouds_guest_accounts.md).
 
 Adding Repositories
 
@@ -140,4 +137,5 @@ Each repository in the list is described with the following properties:
 * Company — name of a company to which the appliance belongs.
 * Site — name of the Veeam Cloud Connect site on which the appliance is registered.
 
+Page updated 2026-07-21
 

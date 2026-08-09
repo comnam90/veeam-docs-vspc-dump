@@ -3,8 +3,8 @@ title: "Viewing and Exporting Veeam Backup for Microsoft 365 Server Details"
 product: "vspc"
 doc_type: "provider_admin"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_admin/export_vbo_details.html"
-last_updated: "4/23/2026"
-product_version: "9.2.0.33215"
+last_updated: "2026"
+product_version: "9.3.0.35057"
 ---
 
 # Viewing and Exporting Veeam Backup for Microsoft 365 Server Details
@@ -62,7 +62,8 @@ You can click the Not running link, to view error details.
 * Available Updates — update status of Veeam Backup for Microsoft 365 server (Up-to-date, Upgrade available, Patch available, Manual upgrade required).
 
 * Server Version — version of a Veeam Backup for Microsoft 365 server.
-* Tag — tag assigned to a Veeam Service Provider Console management agent installed on a Veeam Backup for Microsoft 365 server.
+* Agent Label — public label assigned to a Veeam Service Provider Console management agent installed on a Veeam Backup for Microsoft 365 server.
+* Label — provider label assigned to a Veeam Service Provider Console management agent installed on a Veeam Backup for Microsoft 365 server.
 * Last Heartbeat — time period since a Veeam Service Provider Console management agent sent the latest heartbeat to Veeam Service Provider Console.
 * Management Agent Status — Veeam Service Provider Console management agent status (Healthy, Warning, Error).
 
@@ -73,4 +74,5 @@ You can click the Error link, to view error details.
 * Activation Status — activation status of a Veeam Backup for Microsoft 365 server.
 * [For Portal Administrator] Description — description of a Veeam Backup for Microsoft 365 server.
 
+Page updated 2026-07-13
 
