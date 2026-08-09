@@ -3,8 +3,8 @@ title: "Step 2. Select Restore Point and Files to Restore"
 product: "vspc"
 doc_type: "provider_admin"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_admin/flr_select_restore_point_mac.html"
-last_updated: "6/16/2026"
-product_version: "9.2.1.33875"
+last_updated: "2026"
+product_version: "9.3.0.35057"
 ---
 
 # Step 2. Select Restore Point and Files to Restore
@@ -36,4 +36,5 @@ Note that you cannot add volumes to the restore list.
 
 [![Select Files to Restore](images/flr_select_files_mac.webp)](images/flr_select_files_mac.webp "Select Files to Restore")
 
+Page updated 2026-08-06
 
