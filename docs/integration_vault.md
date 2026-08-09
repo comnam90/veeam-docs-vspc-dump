@@ -3,8 +3,8 @@ title: "Integration with Veeam Data Cloud Vault"
 product: "vspc"
 doc_type: "provider_admin"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_admin/integration_vault.html"
-last_updated: "4/17/2026"
-product_version: "9.2.0.33215"
+last_updated: "2026"
+product_version: "9.3.0.35057"
 ---
 
 # Integration with Veeam Data Cloud Vault
@@ -33,7 +33,7 @@ This section assumes that you have a good understanding of Veeam Data Cloud Vaul
 |  |
 | --- |
 | Note: |
-| Veeam Data Cloud Vault integration is available for Veeam Backup & Replication version 13 (build #13.0.1.2067) or later. |
+| * Veeam Data Cloud Vault integration is available for Veeam Backup & Replication version 13 (build #13.0.1.2067) or later. * Amazon Web Services platform is supported only for Veeam Backup & Replication version 13.1 (build #13.1.0.411) or later. |
 
 In This Section
 
@@ -42,4 +42,5 @@ In This Section
 * [Managing Storage Vaults](manage_storage_vaults.md)
 * [Managing Backup Repositories](vault_backup_repositories.md)
 
+Page updated 2026-08-03
 
