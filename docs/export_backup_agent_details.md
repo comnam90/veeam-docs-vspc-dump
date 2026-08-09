@@ -3,8 +3,8 @@ title: "Viewing and Exporting Veeam Backup Agent Details"
 product: "vspc"
 doc_type: "provider_admin"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_admin/export_backup_agent_details.html"
-last_updated: "8/1/2025"
-product_version: "9.1.0.30636"
+last_updated: "2026"
+product_version: "9.3.0.35057"
 ---
 
 # Viewing and Exporting Veeam Backup Agent Details
@@ -66,7 +66,8 @@ You can click the Error link, to view error details.
 * Platform — computer platform on which Veeam backup agent is deployed (Physical, Virtual, Cloud).
 * Hostname — name of a managed computer on which Veeam backup agent is deployed.
 
-* Tag — tag assigned to a Veeam backup agent.
+* Agent Label — public label assigned to a Veeam backup agent.
+* Label — provider label assigned to a Veeam backup agent.
 
 * Operation Mode — backup job operation mode (Workstation, Server).
 * Backup Policy — backup policies assigned to Veeam backup agent.
@@ -83,4 +84,5 @@ You can click this property to view details of all backup policies assigned to V
 * CBT Driver — indicates whether CBT driver is installed.
 * Patch Level — level of Veeam backup agent patch.
 
+Page updated 2026-07-13
 
