@@ -3,8 +3,8 @@ title: "Removing Mapping"
 product: "vspc"
 doc_type: "provider_admin"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_admin/vault_remove_mapping.html"
-last_updated: "3/17/2026"
-product_version: "9.2.0.33215"
+last_updated: "2026"
+product_version: "9.3.0.35057"
 ---
 
 # Removing Mapping
@@ -30,8 +30,10 @@ To narrow down the list of tenants, you can search tenants by name, Veeam Servic
 * Status — limit the list of tenants by tenant status (Healthy, Warning, Error, Information, All).
 * Subscription type — limit the list of tenants by subscription type.
 * Mapping status — limit the list of tenants by mapping status (Mapped, Not mapped).
+* Platform — limit the list of tenants by platform (Microsoft Azure, Amazon Web Services).
 
 1. At the top of the list, click Remove Mapping.
 2. In the Remove Mapping window, click Yes.
 
+Page updated 2026-06-10
 
