@@ -3,8 +3,8 @@ title: "Managing VMware vSphere Tags"
 product: "vspc"
 doc_type: "provider_admin"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_admin/vbr_vsphere_tags.html"
-last_updated: "9/15/2025"
-product_version: "9.1.0.30636"
+last_updated: "2026"
+product_version: "9.3.0.35057"
 ---
 
 # Managing VMware vSphere Tags
@@ -28,9 +28,10 @@ Before you can assign a VMware vSphere tag to a company, make sure that:
 
 In This Section
 
-* [Assigning Custom Tags to Veeam Backup & Replication Servers](vbr_assign_vsphere_tag.md)
+* [Assigning Tags to Veeam Backup & Replication Servers](vbr_assign_vsphere_tag.md)
 
 * [Removing Tags from companies](vbr_remove_vsphere_tag.md)
 * [Viewing and Exporting VMware vSphere Tag Details](vbr_view_vsphere_tag.md)
 
+Page updated 2026-07-08
 
