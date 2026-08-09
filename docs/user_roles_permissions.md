@@ -3,8 +3,8 @@ title: "Company User Roles and Permissions"
 product: "vspc"
 doc_type: "provider_admin"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_admin/user_roles_permissions.html"
-last_updated: "2/11/2026"
-product_version: "9.1.0.30636"
+last_updated: "2026"
+product_version: "9.3.0.35057"
 ---
 
 # Company User Roles and Permissions
@@ -61,7 +61,7 @@ User Permissions
 | Functionality | Company Owner | Company Administrator | Company Tenant | Location Administrator | Location User | Subtenant | Company Invoice Auditor |
 | Configuration tasks (locations, portal users, backup policies, alarms, company info, plugin library) | Full | Full | Only portal users (can only create subtenants) | Only portal users | N/A | N/A | N/A |
 | Managed computers | Full | Full | Full | Full | Read | N/A | N/A |
-| Discovery rules | Full | Full | N/A | Full | N/A | N/A | N/A |
+| Discovery rules | Full | Full | N/A | Full | Read | N/A | N/A |
 | Veeam backup agents | Full | Full | Full | Full | Read | Read\* | N/A |
 | File-level restore | Full | Full | Full | Full | N/A | Full\* | N/A |
 | Veeam Backup & Replication | Full | Full | Full | Full | Read | N/A | N/A |
@@ -78,4 +78,5 @@ User Permissions
 
 \* Limited to computers protected with Veeam backup agents, with backups stored on a cloud repository under the account of a Subtenant.
 
+Page updated 2026-07-16
 
