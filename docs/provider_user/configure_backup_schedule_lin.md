@@ -3,8 +3,8 @@ title: "Step 16. Configure Backup Schedule"
 product: "vspc"
 doc_type: "provider_user"
 source_url: "https://helpcenter.veeam.com/docs/vac/provider_user/configure_backup_schedule_lin.html"
-last_updated: "6/16/2026"
-product_version: "9.2.1.33875"
+last_updated: "2026"
+product_version: "9.3.0.35057"
 ---
 
 # Step 16. Configure Backup Schedule
@@ -53,4 +53,5 @@ A repeatedly run job always starts counting defined intervals from 12:00 AM. For
 
 [![Specify Backup Schedule](images/job_template_schedule_linux.webp)](images/job_template_schedule_linux.webp "Specify Backup Schedule")
 
+Page updated 2026-08-04
 
